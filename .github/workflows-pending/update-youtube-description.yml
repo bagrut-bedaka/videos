@@ -1,3 +1,4 @@
+# PARKED + guarded (YOUTUBE_ENABLED). To switch on: move to .github/workflows/ and set the variable.
 name: Update YouTube description
 
 # Re-applies the youtube title / description / tags of a chapter's post.json to its ALREADY published video
@@ -26,6 +27,8 @@ concurrency:
 
 jobs:
   update:
+    # OFF-SWITCH: runs only when the owner has set the repo variable YOUTUBE_ENABLED=true (Settings > Variables).
+    if: ${{ vars.YOUTUBE_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

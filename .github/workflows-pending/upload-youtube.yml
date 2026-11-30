@@ -1,3 +1,4 @@
+# PARKED + guarded (YOUTUBE_ENABLED). To switch on: move to .github/workflows/ and set the variable.
 name: Upload to YouTube
 
 # Publishes ONE delivered chapter (meta.json has a `release` asset and post.json texts) to YouTube, Instagram (Reel)
@@ -57,6 +58,8 @@ concurrency:
 
 jobs:
   upload:
+    # OFF-SWITCH: runs only when the owner has set the repo variable YOUTUBE_ENABLED=true (Settings > Variables).
+    if: ${{ vars.YOUTUBE_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

@@ -32,8 +32,9 @@ for s in sorted(os.listdir(os.path.join(ROOT, 'content'))):
                 errs.append(f'{code}: release without a GitHub Release asset URL')
             if m.get('status') in ('ready', 'published') and m.get('type') and not rel:
                 errs.append(f'{code}: status {m["status"]} but no release asset')
-            if rel and not os.path.exists(os.path.join(os.path.dirname(p), 'post.json')):
-                errs.append(f'{code}: delivered without post.json')
+            # post.json (upload texts) is required once a chapter is ready/published; a delivered-but-pending chapter may still lack it
+            if rel and m.get('status') in ('ready', 'published') and not os.path.exists(os.path.join(os.path.dirname(p), 'post.json')):
+                errs.append(f'{code}: {m["status"]} without post.json')
     ypl = os.path.join(base, 'youtube-playlists.json')
     if os.path.exists(ypl):
         for k, v in json.load(open(ypl, encoding='utf-8')).items():

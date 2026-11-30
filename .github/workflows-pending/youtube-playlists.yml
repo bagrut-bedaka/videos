@@ -1,5 +1,6 @@
 name: YouTube playlists
 
+# PARKED + guarded (YOUTUBE_ENABLED). To switch on: move to .github/workflows/ and set the variable.
 # Keeps the 9 level x grade playlists on the channel in line with content/<subject>/subject.json (tools/youtube_playlists.py):
 # creates missing ones (private by default), refreshes titles/descriptions, adds uploaded videos in chapter order and removes
 # videos whose chapter left a playlist (a new mikud). Writes content/<subject>/youtube-playlists.json back to the branch.
@@ -35,6 +36,8 @@ concurrency:
 
 jobs:
   sync:
+    # OFF-SWITCH: runs only when the owner has set the repo variable YOUTUBE_ENABLED=true (Settings > Variables).
+    if: ${{ vars.YOUTUBE_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
