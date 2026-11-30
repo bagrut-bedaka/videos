@@ -12,3 +12,5 @@ YouTube (owner 2026-11-30: stays OFF until about 3 videos are reviewed): `upload
 To switch on: move the files to `.github/workflows/` AND set the repo variable `YOUTUBE_ENABLED=true`. Until then nothing can run.
 
 Active now (`.github/workflows/`): `deliver.yml` (mp4 -> unit Release via `inbox:` commit), `narrate.yml`, `voice-ab*.yml`, `check-data.yml`, `pages.yml`.
+
+Hourly auto-publish: `upload-youtube.yml` has a `schedule` that runs only with `YOUTUBE_ENABLED=true` AND `YOUTUBE_AUTO=true`; it uploads the chapter chosen by `next_chapter.py` (first not-uploaded chapter in course order, only if eligible), private unless `YOUTUBE_PUBLIC=true`. See skills `docs/AUTO-LOOP.md`.
