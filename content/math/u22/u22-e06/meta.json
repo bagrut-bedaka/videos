@@ -1,0 +1,38 @@
+{
+ "code": "u22-e06",
+ "id": "22.6",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "קיצון עם שורש",
+ "levels": {
+  "4": [
+   "10",
+   "11"
+  ],
+  "5": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:10",
+  "4:11"
+ ],
+ "playlists": [
+  "math-5-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

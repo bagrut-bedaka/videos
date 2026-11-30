@@ -1,0 +1,33 @@
+{
+ "code": "u22-e99",
+ "id": "22.99",
+ "subject": "math",
+ "unit": 22,
+ "type": "summary",
+ "title": "סיכום: בעיות קיצון",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-11"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

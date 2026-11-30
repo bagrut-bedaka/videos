@@ -1,0 +1,33 @@
+{
+ "code": "u01-e09",
+ "id": "1.9",
+ "subject": "math",
+ "unit": 1,
+ "type": "lesson",
+ "title": "בעיה מילולית שמובילה למשוואה ריבועית",
+ "levels": {
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u01",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

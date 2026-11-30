@@ -1,0 +1,33 @@
+{
+ "code": "u07-e12",
+ "id": "7.12",
+ "subject": "math",
+ "unit": 7,
+ "type": "lesson",
+ "title": "טבלה דו־ממדית",
+ "levels": {
+  "4": [
+   "10"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u07",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

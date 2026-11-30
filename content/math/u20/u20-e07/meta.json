@@ -1,0 +1,29 @@
+{
+ "code": "u20-e07",
+ "id": "20.7",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "משפחות של פונקציות עם פרמטר",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

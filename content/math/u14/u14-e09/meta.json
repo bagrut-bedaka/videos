@@ -1,0 +1,29 @@
+{
+ "code": "u14-e09",
+ "id": "14.9",
+ "subject": "math",
+ "unit": 14,
+ "type": "lesson",
+ "title": "ממד חסר לפי נפח, וליטרים",
+ "levels": {
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12"
+ ],
+ "release_tag": "math-u14",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

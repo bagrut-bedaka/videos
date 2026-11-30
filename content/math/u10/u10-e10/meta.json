@@ -1,0 +1,29 @@
+{
+ "code": "u10-e10",
+ "id": "10.10",
+ "subject": "math",
+ "unit": 10,
+ "type": "lesson",
+ "title": "מרובע חוסם מעגל",
+ "levels": {
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "5: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:10"
+ ],
+ "playlists": [],
+ "release_tag": "math-u10",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

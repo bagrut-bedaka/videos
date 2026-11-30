@@ -1,0 +1,29 @@
+{
+ "code": "u22-e07",
+ "id": "22.7",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "קיצון בתוך מעגל",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

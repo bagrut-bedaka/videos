@@ -1,0 +1,29 @@
+{
+ "code": "u05-e19",
+ "id": "5.19",
+ "subject": "math",
+ "unit": 5,
+ "type": "lesson",
+ "title": "מתאם הוא לא סיבתיות",
+ "levels": {
+  "4": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11"
+ ],
+ "release_tag": "math-u05",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,38 @@
+{
+ "code": "u07-e11",
+ "id": "7.11",
+ "subject": "math",
+ "unit": 7,
+ "type": "lesson",
+ "title": "ניסוי בשלושה שלבים",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "3 (35371), 4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "3:11",
+  "4:10"
+ ],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u07",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

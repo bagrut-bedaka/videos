@@ -1,0 +1,37 @@
+{
+ "code": "u07-e02",
+ "id": "7.2",
+ "subject": "math",
+ "unit": 7,
+ "type": "lesson",
+ "title": "הסתברות קלאסית",
+ "levels": {
+  "3": [
+   "10"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-4-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u07",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

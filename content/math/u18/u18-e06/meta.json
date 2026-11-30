@@ -1,0 +1,29 @@
+{
+ "code": "u18-e06",
+ "id": "18.6",
+ "subject": "math",
+ "unit": 18,
+ "type": "lesson",
+ "title": "ריבית דריבית",
+ "levels": {
+  "3": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11"
+ ],
+ "release_tag": "math-u18",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

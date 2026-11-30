@@ -1,0 +1,33 @@
+{
+ "code": "u15-e09",
+ "id": "15.9",
+ "subject": "math",
+ "unit": 15,
+ "type": "lesson",
+ "title": "מערכת צירים במרחב",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u15",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

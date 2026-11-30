@@ -1,0 +1,33 @@
+{
+ "code": "u22-e09",
+ "id": "22.9",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "קיצון בבעיות כלכליות ובגופים",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "4, 5: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:11",
+  "5:11"
+ ],
+ "playlists": [],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

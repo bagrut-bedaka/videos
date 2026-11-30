@@ -1,0 +1,29 @@
+{
+ "code": "u25-e01",
+ "id": "25.1",
+ "subject": "math",
+ "unit": 25,
+ "type": "lesson",
+ "title": "המספר i ומהו מספר מרוכב",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u25",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

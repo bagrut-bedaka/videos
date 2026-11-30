@@ -1,0 +1,33 @@
+{
+ "code": "u06-e08",
+ "id": "6.8",
+ "subject": "math",
+ "unit": 6,
+ "type": "lesson",
+ "title": "מאחוז למספר אנשים",
+ "levels": {
+  "3": [
+   "12"
+  ],
+  "4": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12",
+  "math-4-11"
+ ],
+ "release_tag": "math-u06",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

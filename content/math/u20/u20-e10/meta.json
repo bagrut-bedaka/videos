@@ -1,0 +1,33 @@
+{
+ "code": "u20-e10",
+ "id": "20.10",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "שטחים עם פונקציות מעריכיות ולוגריתמיות",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

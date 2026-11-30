@@ -1,0 +1,33 @@
+{
+ "code": "u23-e04",
+ "id": "23.4",
+ "subject": "math",
+ "unit": 23,
+ "type": "lesson",
+ "title": "פונקציה קדומה שעוברת בנקודה",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "35472: יורד בתשפ\"ז",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-11"
+ ],
+ "release_tag": "math-u23",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

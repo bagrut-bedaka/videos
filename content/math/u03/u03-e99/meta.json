@@ -1,0 +1,29 @@
+{
+ "code": "u03-e99",
+ "id": "3.99",
+ "subject": "math",
+ "unit": 3,
+ "type": "summary",
+ "title": "סיכום: תכנון לינארי",
+ "levels": {
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12"
+ ],
+ "release_tag": "math-u03",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

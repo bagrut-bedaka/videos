@@ -1,0 +1,33 @@
+{
+ "code": "u22-e00",
+ "id": "22.0",
+ "subject": "math",
+ "unit": 22,
+ "type": "intro",
+ "title": "פתיח: בעיות קיצון",
+ "levels": {
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

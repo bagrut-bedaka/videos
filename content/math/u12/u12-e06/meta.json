@@ -1,0 +1,37 @@
+{
+ "code": "u12-e06",
+ "id": "12.6",
+ "subject": "math",
+ "unit": 12,
+ "type": "lesson",
+ "title": "חיתוך שני ישרים",
+ "levels": {
+  "3": [
+   "12"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12",
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u12",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}
