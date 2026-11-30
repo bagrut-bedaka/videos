@@ -1,0 +1,28 @@
+{
+ "id": "1.1",
+ "title": "משוואה ממעלה ראשונה",
+ "lang": "he",
+ "backend": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "format": 2,
+ "wps": 2.3,
+ "lead": 0.15,
+ "tail": 0.5,
+ "example": "3x + 4 = 10, x = 2",
+ "lines": [
+  {"id": "hook", "text": "כמה זה איקס כאן?", "pause": 0.8, "tone": "hook", "stress": "כאן"},
+  {"id": "name", "text": "זו משוואה ממעלה ראשונה.", "pause": 0.4, "tone": "build", "stress": "ראשונה"},
+  {"id": "def", "text": "כלומר, החזקה הכי גבוהה של איקס היא אחת.", "pause": 0.8, "tone": "build", "stress": "אחת"},
+  {"id": "task", "text": "המשימה היא למצוא את איקס.", "pause": 0.6, "tone": "brisk", "stress": "איקס"},
+  {"id": "rule", "text": "מה שעושים לאגף אחד, עושים גם לאגף השני.", "pause": 1.0, "tone": "message", "stress": "גם"},
+  {"id": "sub", "text": "קודם מורידים ארבע משני האגפים.", "pause": 0.7, "tone": "brisk", "stress": "מורידים"},
+  {"id": "left", "text": "נשאר שלוש איקס שווה שש.", "pause": 0.8, "tone": "brisk", "stress": "שש"},
+  {"id": "div", "text": "עכשיו מחלקים את שני האגפים בשלוש.", "pause": 0.6, "tone": "build", "stress": "מחלקים"},
+  {"id": "ask", "text": "אז כמה זה איקס?", "pause": 0.6, "tone": "ask", "stress": "כמה"},
+  {"id": "ans", "text": "איקס שווה שתיים.", "say": "איקס שווה {p} שתיים.", "pause": 1.0, "tone": "reveal", "stress": "שתיים"},
+  {"id": "check", "text": "מציבים שתיים: שש ועוד ארבע זה עשר.", "say": "מציבים שתיים: {p} שש ועוד ארבע זה עשר.", "pause": 1.0, "tone": "build", "stress": "עשר"},
+  {"id": "recap", "text": "במשוואה ממעלה ראשונה עושים אותו דבר לשני האגפים.", "pause": 0.8, "tone": "recap", "stress": "אותו"},
+  {"id": "loop", "text": "ובפעם הבאה שמישהו שואל", "pause": 0.0, "tone": "loop"}
+ ]
+}
