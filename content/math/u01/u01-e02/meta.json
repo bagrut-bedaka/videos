@@ -38,7 +38,9 @@
  "youtube": {
   "url": "https://youtube.com/shorts/rS886Q_Okes",
   "id": "rS886Q_Okes",
-  "uploaded_at": "2026-11-30T22:32:52Z"
+  "uploaded_at": "2026-11-30T22:32:52Z",
+  "privacy": "private",
+  "updated_at": "2026-11-30T22:42:16Z"
  },
  "instagram": null,
  "tiktok": null,
