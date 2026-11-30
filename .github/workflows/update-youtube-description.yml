@@ -1,16 +1,14 @@
 name: Update YouTube description
 
-# Re-applies the youtube.description / title / tags of <video>.json to an ALREADY published video
-# (for example after a link changed). Uses the secret YT_TOKEN_JSON; videos.update needs a token with the
-# scope youtube or youtube.force-ssl (a token with only youtube.upload gets 403 and the description must be
-# edited in YouTube Studio instead). Does not change publish-state.json.
-# Rules: bagrut-bedaka/skills, bagrut-bedaka/PUBLISHING-DAKI.md.
+# Re-applies the youtube title / description / tags of a chapter's post.json to its ALREADY published video
+# (meta.json youtube.id), e.g. after a fix in the texts. Run it on the branch that holds the new post.json (normally dev).
+# Secret YT_TOKEN_JSON (scope youtube). Changes nothing in the repo.
 
 on:
   workflow_dispatch:
     inputs:
       video:
-        description: 'Video name: course-slug/uNN-eNN, e.g. math/u01-e99'
+        description: 'Chapter: subject/uNN-eMM, e.g. math/u01-e99'
         required: true
         type: string
       dry_run:
@@ -35,11 +33,10 @@ jobs:
         env:
           VIDEO: ${{ inputs.video }}
         run: |
-          echo "$VIDEO" | grep -Eq '^[a-z0-9-]+/u[0-9]{2}-e[0-9]{2}(-v[0-9]+)?$' || { echo "bad video name"; exit 1; }
+          echo "$VIDEO" | grep -Eq '^[a-z0-9-]+/u[0-9]{2}-e[0-9]{2}$' || { echo "bad video name"; exit 1; }
 
       - uses: actions/checkout@v4
         with:
-          ref: dev
           path: videos
 
       - uses: actions/checkout@v4

@@ -28,8 +28,17 @@ def build(subject):
             if c['has_script']:
                 c['script'] = open(os.path.join(d, 'script.md'), encoding='utf-8').read().strip()
             chapters[code] = c
+    yt = {}
+    ypath = os.path.join(base, 'youtube-playlists.json')
+    if os.path.exists(ypath):
+        yt = json.load(open(ypath, encoding='utf-8'))
+    playlists = []
+    for p in sj['playlists']:
+        r = yt.get(p['id']) or {}
+        # a private playlist is useless to viewers: link it only once it is unlisted or public
+        playlists.append(p | {'youtube': r['url'] if r.get('privacy') in ('public', 'unlisted') else None})
     return {'subject': {k: sj[k] for k in ('subject_id', 'name', 'header_label', 'exam_year', 'program', 'playlist_rule')},
-            'units': sj['units'], 'playlists': sj['playlists'], 'chapters': chapters}
+            'units': sj['units'], 'playlists': playlists, 'chapters': chapters}
 
 
 def main():

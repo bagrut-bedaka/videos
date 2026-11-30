@@ -20,7 +20,10 @@
 
 ## For maintainers
 - Structure (units, titles, levels, mikud) is edited in the private `skills` repo and pushed here with `tools/sync_to_videos.py`; state (status, URLs, scores) lives only here. See `skills/docs/DATA-MODEL.md`.
+- Work goes to `dev` by PR; `main` (the live site) is updated from `dev` when the owner asks.
 - `python tools/build_site_data.py` regenerates `docs/data/*.json`; CI (`check-data.yml`) fails when it is stale or when media files are committed.
-- `tools/release_asset.py <code> <mp4>` attaches a render to the unit Release and records its URL.
-- Publishing workflows adapted from the inherited pipeline are parked in `.github/workflows-pending/` (not active; they still assume an `mp4` in git and a `dev` branch). See `skills/docs/ADAPTATION.md`.
+- **Videos are never kept in git.** Each unit has a Release (tag `math-u04`); a chapter's mp4 is an asset of it, recorded in `meta.json` `release` (url, bytes, sha256). A Claude session hands an mp4 over with `skills/bagrut-bedaka/pipeline/deliver.py`: one `inbox:` commit on its own branch, then the workflow **Deliver to Release** uploads it (`tools/release_asset.py`) and drops that commit, so the file is in no branch history.
+- **Upload to YouTube** (`upload-youtube.yml`) publishes one delivered chapter (texts in `post.json`), places it in its playlists and commits the ids back. **Update YouTube description** re-applies `post.json` texts.
+- **YouTube playlists** (`youtube-playlists.yml`, `tools/youtube_playlists.py`): the 9 level × grade playlists follow `content/<subject>/subject.json` (map + current mikud); ids in `content/<subject>/youtube-playlists.json`. Runs on every structure change on `dev`. New playlists are private until the owner makes them public (Run workflow, privacy=public).
+- Parked: `.github/workflows-pending/` (narration, TikTok login).
 - Secrets and one-time setup: `skills/SETUP.md`. No secret ever goes into this public repo.
