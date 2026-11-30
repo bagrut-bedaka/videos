@@ -27,6 +27,19 @@ for s in sorted(os.listdir(os.path.join(ROOT, 'content'))):
                 if x not in pl: errs.append(f'{code}: unknown playlist {x}')
             if m.get('status') == 'published' and not (m.get('youtube') or m.get('instagram') or m.get('tiktok')):
                 errs.append(f'{code}: published without a platform URL')
+            rel = m.get('release')
+            if rel and not str(rel.get('url', '')).startswith('https://github.com/'):
+                errs.append(f'{code}: release without a GitHub Release asset URL')
+            if m.get('status') in ('ready', 'published') and m.get('type') and not rel:
+                errs.append(f'{code}: status {m["status"]} but no release asset')
+            # post.json (upload texts) is required once a chapter is ready/published; a delivered-but-pending chapter may still lack it
+            if rel and m.get('status') in ('ready', 'published') and not os.path.exists(os.path.join(os.path.dirname(p), 'post.json')):
+                errs.append(f'{code}: {m["status"]} without post.json')
+    ypl = os.path.join(base, 'youtube-playlists.json')
+    if os.path.exists(ypl):
+        for k, v in json.load(open(ypl, encoding='utf-8')).items():
+            if not (v.get('id') and v.get('privacy') in ('private', 'unlisted', 'public')):
+                errs.append(f'youtube-playlists.json: bad entry {k}')
     print(f'{s}: {n} chapters checked')
 if errs:
     print('\n'.join(errs)); sys.exit(1)
