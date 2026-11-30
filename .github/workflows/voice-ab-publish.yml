@@ -1,0 +1,43 @@
+name: Publish voice A/B samples
+
+# One-off: copies the WAV files of a finished "Voice A/B" run (its artifact `voice-ab`) to a public Release
+# `voice-ab`, one asset per file, so each sample can be played from its own link. No Gemini request is made.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Run id of the finished Voice A/B run'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check inputs
+        env:
+          R: ${{ inputs.run_id }}
+        run: echo "$R" | grep -Eq '^[0-9]+$' || { echo "bad run id"; exit 1; }
+      - uses: actions/download-artifact@v4
+        with:
+          name: voice-ab
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: out
+      - name: Upload to the voice-ab Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          find out -type f | sort
+          gh release view voice-ab >/dev/null 2>&1 || gh release create voice-ab --title "Voice A/B samples" --notes "One-off narration test (docs/NARRATION.md section 6). Not part of the course."
+          for f in $(find out -type f \( -name '*.wav' -o -name '*.md' -o -name '*.json' \)); do
+            n=$(echo "$f" | sed 's#^out/##; s#/#_#g')
+            cp "$f" "/tmp/$n"
+            gh release upload voice-ab "/tmp/$n" --clobber
+            echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/voice-ab/$n" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
