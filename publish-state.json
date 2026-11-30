@@ -1,0 +1,17 @@
+{
+  "videos": {
+    "math/u01-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-30",
+          "at": "2026-11-30T20:25:43Z",
+          "url": "https://youtube.com/shorts/MR6SExjq0sk",
+          "note": "uploaded by the cloud workflow (private test)"
+        }
+      },
+      "title": "פתיח: משוואות",
+      "ready": true
+    }
+  }
+}
