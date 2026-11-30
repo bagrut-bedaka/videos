@@ -25,14 +25,16 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
+ "status": "published",
  "script_score": null,
  "qa": null,
  "source_check": null,
  "youtube": {
   "url": "https://youtube.com/shorts/MR6SExjq0sk",
   "id": "MR6SExjq0sk",
-  "uploaded_at": "2026-11-30T20:25:43Z"
+  "uploaded_at": "2026-11-30T20:25:43Z",
+  "privacy": "public",
+  "updated_at": "2026-11-30T21:08:30Z"
  },
  "instagram": null,
  "tiktok": null,
