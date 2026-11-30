@@ -25,8 +25,14 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "type": "lesson",
+  "rubric": "b99c8355ec90ea5e9e59567d3fc19ce300e2f87d",
+  "script_sha": "e206e5ce5cfa2ab7bfede993dd5a96802fecc96371b06390d905438f674a3549"
+ },
  "qa": null,
  "source_check": null,
  "youtube": null,
