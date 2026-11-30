@@ -1,0 +1,29 @@
+{
+ "code": "u02-e00",
+ "id": "2.0",
+ "subject": "math",
+ "unit": 2,
+ "type": "intro",
+ "title": "פתיח: אחוזים ומודלים קוויים",
+ "levels": {
+  "3": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10"
+ ],
+ "release_tag": "math-u02",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

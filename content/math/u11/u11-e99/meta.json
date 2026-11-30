@@ -1,0 +1,37 @@
+{
+ "code": "u11-e99",
+ "id": "11.99",
+ "subject": "math",
+ "unit": 11,
+ "type": "summary",
+ "title": "סיכום: טריגונומטריה במשולש",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11",
+  "math-4-11",
+  "math-5-10"
+ ],
+ "release_tag": "math-u11",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,33 @@
+{
+ "code": "u06-e00",
+ "id": "6.0",
+ "subject": "math",
+ "unit": 6,
+ "type": "intro",
+ "title": "פתיח: התפלגות נורמלית",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12",
+  "math-4-11"
+ ],
+ "release_tag": "math-u06",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,33 @@
+{
+ "code": "u19-e99",
+ "id": "19.99",
+ "subject": "math",
+ "unit": 19,
+ "type": "summary",
+ "title": "סיכום: חזקות, מעריכיות ולוגריתמים",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u19",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

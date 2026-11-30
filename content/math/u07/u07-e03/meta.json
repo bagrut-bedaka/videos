@@ -1,0 +1,29 @@
+{
+ "code": "u07-e03",
+ "id": "7.3",
+ "subject": "math",
+ "unit": 7,
+ "type": "lesson",
+ "title": "הסתברות כשכיחות יחסית",
+ "levels": {
+  "3": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10"
+ ],
+ "release_tag": "math-u07",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

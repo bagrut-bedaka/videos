@@ -1,0 +1,37 @@
+{
+ "code": "u14-e00",
+ "id": "14.0",
+ "subject": "math",
+ "unit": 14,
+ "type": "intro",
+ "title": "פתיח: גאומטריה במרחב",
+ "levels": {
+  "3": [
+   "12"
+  ],
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12",
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u14",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

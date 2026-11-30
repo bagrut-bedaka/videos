@@ -1,0 +1,33 @@
+{
+ "code": "u05-e13",
+ "id": "5.13",
+ "subject": "math",
+ "unit": 5,
+ "type": "lesson",
+ "title": "רבעונים ועשירונים",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "10"
+  ]
+ },
+ "mikud": "3 (35371), 4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "3:11",
+  "4:10"
+ ],
+ "playlists": [],
+ "release_tag": "math-u05",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

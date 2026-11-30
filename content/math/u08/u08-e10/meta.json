@@ -1,0 +1,31 @@
+{
+ "code": "u08-e10",
+ "id": "8.10",
+ "subject": "math",
+ "unit": 8,
+ "type": "lesson",
+ "title": "מסלולים: שטח",
+ "levels": {
+  "3": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-3-11"
+ ],
+ "release_tag": "math-u08",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

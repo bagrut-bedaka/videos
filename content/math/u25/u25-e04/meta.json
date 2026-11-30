@@ -1,0 +1,29 @@
+{
+ "code": "u25-e04",
+ "id": "25.4",
+ "subject": "math",
+ "unit": 25,
+ "type": "lesson",
+ "title": "שוויון מרוכבים והצמוד כשיקוף",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u25",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,29 @@
+{
+ "code": "u23-e10",
+ "id": "23.10",
+ "subject": "math",
+ "unit": 23,
+ "type": "lesson",
+ "title": "אינטגרל של שורש",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:11"
+ ],
+ "playlists": [],
+ "release_tag": "math-u23",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

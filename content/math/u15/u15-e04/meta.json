@@ -1,0 +1,29 @@
+{
+ "code": "u15-e04",
+ "id": "15.4",
+ "subject": "math",
+ "unit": 15,
+ "type": "lesson",
+ "title": "תלות ליניארית",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u15",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,33 @@
+{
+ "code": "u11-e06",
+ "id": "11.6",
+ "subject": "math",
+ "unit": 11,
+ "type": "lesson",
+ "title": "טרפז ומלבן: פירוק למשולשים ישרי זווית",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11",
+  "math-4-10"
+ ],
+ "release_tag": "math-u11",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

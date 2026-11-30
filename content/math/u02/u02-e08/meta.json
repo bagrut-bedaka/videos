@@ -1,0 +1,31 @@
+{
+ "code": "u02-e08",
+ "id": "2.8",
+ "subject": "math",
+ "unit": 2,
+ "type": "lesson",
+ "title": "גרף דרך־זמן: מהירות מתוך הגרף",
+ "levels": {
+  "3": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-3-11"
+ ],
+ "release_tag": "math-u02",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

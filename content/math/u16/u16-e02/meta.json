@@ -1,0 +1,29 @@
+{
+ "code": "u16-e02",
+ "id": "16.2",
+ "subject": "math",
+ "unit": 16,
+ "type": "lesson",
+ "title": "הצגה פרמטרית של ישר",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u16",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

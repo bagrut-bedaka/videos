@@ -1,0 +1,29 @@
+{
+ "code": "u07-e15",
+ "id": "7.15",
+ "subject": "math",
+ "unit": 7,
+ "type": "lesson",
+ "title": "נוסחת ברנולי",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u07",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

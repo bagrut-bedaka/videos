@@ -1,0 +1,29 @@
+{
+ "code": "u25-e15",
+ "id": "25.15",
+ "subject": "math",
+ "unit": 25,
+ "type": "lesson",
+ "title": "מספרים מרוכבים וסדרות",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:12"
+ ],
+ "playlists": [],
+ "release_tag": "math-u25",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

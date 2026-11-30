@@ -1,0 +1,37 @@
+{
+ "code": "u04-e99",
+ "id": "4.99",
+ "subject": "math",
+ "unit": 4,
+ "type": "summary",
+ "title": "סיכום: פונקציות ופרבולה",
+ "levels": {
+  "3": [
+   "12"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12",
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u04",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

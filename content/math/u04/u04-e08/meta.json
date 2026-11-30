@@ -1,0 +1,29 @@
+{
+ "code": "u04-e08",
+ "id": "4.8",
+ "subject": "math",
+ "unit": 4,
+ "type": "lesson",
+ "title": "מודל ריבועי: זריקת כדור",
+ "levels": {
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12"
+ ],
+ "release_tag": "math-u04",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

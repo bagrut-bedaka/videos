@@ -1,0 +1,33 @@
+{
+ "code": "u22-e08",
+ "id": "22.8",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "קיצון עם פרמטר",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-11"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

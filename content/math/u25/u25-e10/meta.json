@@ -1,0 +1,29 @@
+{
+ "code": "u25-e10",
+ "id": "25.10",
+ "subject": "math",
+ "unit": 25,
+ "type": "lesson",
+ "title": "משפט דה־מואבר",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u25",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

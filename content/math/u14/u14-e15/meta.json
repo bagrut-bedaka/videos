@@ -1,0 +1,29 @@
+{
+ "code": "u14-e15",
+ "id": "14.15",
+ "subject": "math",
+ "unit": 14,
+ "type": "lesson",
+ "title": "פריסות וקוביות צבועות",
+ "levels": {
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12"
+ ],
+ "release_tag": "math-u14",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

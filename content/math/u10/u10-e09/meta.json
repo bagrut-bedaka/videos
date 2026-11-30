@@ -1,0 +1,34 @@
+{
+ "code": "u10-e09",
+ "id": "10.9",
+ "subject": "math",
+ "unit": 10,
+ "type": "lesson",
+ "title": "מעגל חסום במשולש",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:11"
+ ],
+ "playlists": [
+  "math-5-10"
+ ],
+ "release_tag": "math-u10",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

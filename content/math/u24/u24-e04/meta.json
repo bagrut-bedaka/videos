@@ -1,0 +1,31 @@
+{
+ "code": "u24-e04",
+ "id": "24.4",
+ "subject": "math",
+ "unit": 24,
+ "type": "lesson",
+ "title": "משוואות טריגונומטריות",
+ "levels": {
+  "5": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u24",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

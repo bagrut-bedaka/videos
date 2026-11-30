@@ -1,0 +1,29 @@
+{
+ "code": "u09-e01",
+ "id": "9.1",
+ "subject": "math",
+ "unit": 9,
+ "type": "lesson",
+ "title": "זוויות, ישרים מקבילים ומשולשים מיוחדים",
+ "levels": {
+  "3": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11"
+ ],
+ "release_tag": "math-u09",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,29 @@
+{
+ "code": "u24-e06",
+ "id": "24.6",
+ "subject": "math",
+ "unit": 24,
+ "type": "lesson",
+ "title": "זהויות טריגונומטריות",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u24",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

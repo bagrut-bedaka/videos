@@ -1,0 +1,29 @@
+{
+ "code": "u24-e01",
+ "id": "24.1",
+ "subject": "math",
+ "unit": 24,
+ "type": "lesson",
+ "title": "מעגל היחידה ורדיאנים",
+ "levels": {
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-10"
+ ],
+ "release_tag": "math-u24",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}
