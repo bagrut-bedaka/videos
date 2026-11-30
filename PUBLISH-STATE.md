@@ -6,3 +6,4 @@
 |---|---|---|---|---|---|
 | `math/u01-e00` | פתיח: משוואות | [✅](https://youtube.com/shorts/MR6SExjq0sk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow (private test) |
 | `math/u01-e01` | משוואה ממעלה ראשונה | [✅](https://youtube.com/shorts/Y74uU8OUkHQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e02` | משוואה עם שברים: מכנה משותף | [✅](https://youtube.com/shorts/rS886Q_Okes) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
