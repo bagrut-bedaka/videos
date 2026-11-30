@@ -1,0 +1,29 @@
+{
+ "code": "u03-e03",
+ "id": "3.3",
+ "subject": "math",
+ "unit": 3,
+ "type": "lesson",
+ "title": "ממגבלות מילוליות למערכת אילוצים",
+ "levels": {
+  "3": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-12"
+ ],
+ "release_tag": "math-u03",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

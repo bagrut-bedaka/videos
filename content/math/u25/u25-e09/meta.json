@@ -1,0 +1,29 @@
+{
+ "code": "u25-e09",
+ "id": "25.9",
+ "subject": "math",
+ "unit": 25,
+ "type": "lesson",
+ "title": "כפל וחילוק בהצגה קוטבית",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u25",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

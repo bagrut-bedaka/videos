@@ -1,0 +1,34 @@
+{
+ "code": "u09-e13",
+ "id": "9.13",
+ "subject": "math",
+ "unit": 9,
+ "type": "lesson",
+ "title": "משפט חוצה הזווית",
+ "levels": {
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:10"
+ ],
+ "playlists": [
+  "math-5-10"
+ ],
+ "release_tag": "math-u09",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

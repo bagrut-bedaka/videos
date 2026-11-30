@@ -1,0 +1,33 @@
+{
+ "code": "u18-e12",
+ "id": "18.12",
+ "subject": "math",
+ "unit": 18,
+ "type": "lesson",
+ "title": "קריאת גרף של גדילה ודעיכה",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11",
+  "math-4-12"
+ ],
+ "release_tag": "math-u18",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

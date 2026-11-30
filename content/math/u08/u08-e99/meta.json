@@ -1,0 +1,37 @@
+{
+ "code": "u08-e99",
+ "id": "8.99",
+ "subject": "math",
+ "unit": 8,
+ "type": "summary",
+ "title": "סיכום: מדידות במישור",
+ "levels": {
+  "3": [
+   "11"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-11",
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u08",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

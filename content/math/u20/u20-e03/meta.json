@@ -1,0 +1,29 @@
+{
+ "code": "u20-e03",
+ "id": "20.3",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "נגזרת של aˣ ושל logₐx",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

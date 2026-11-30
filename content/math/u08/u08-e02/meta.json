@@ -1,0 +1,29 @@
+{
+ "code": "u08-e02",
+ "id": "8.2",
+ "subject": "math",
+ "unit": 8,
+ "type": "lesson",
+ "title": "שטח של מצולעים",
+ "levels": {
+  "3": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10"
+ ],
+ "release_tag": "math-u08",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

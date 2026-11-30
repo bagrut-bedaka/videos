@@ -1,0 +1,33 @@
+{
+ "code": "u21-e06",
+ "id": "21.6",
+ "subject": "math",
+ "unit": 21,
+ "type": "lesson",
+ "title": "נגזרת של מכפלה ושל הרכבה",
+ "levels": {
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u21",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

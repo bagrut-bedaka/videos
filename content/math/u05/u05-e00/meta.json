@@ -1,0 +1,33 @@
+{
+ "code": "u05-e00",
+ "id": "5.0",
+ "subject": "math",
+ "unit": 5,
+ "type": "intro",
+ "title": "פתיח: סטטיסטיקה",
+ "levels": {
+  "3": [
+   "10"
+  ],
+  "4": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-4-10"
+ ],
+ "release_tag": "math-u05",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

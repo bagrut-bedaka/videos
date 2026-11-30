@@ -1,0 +1,29 @@
+{
+ "code": "u09-e05",
+ "id": "9.5",
+ "subject": "math",
+ "unit": 9,
+ "type": "lesson",
+ "title": "יחס דמיון: תיכונים, חוצים ורדיוסים",
+ "levels": {
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "5: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:10"
+ ],
+ "playlists": [],
+ "release_tag": "math-u09",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

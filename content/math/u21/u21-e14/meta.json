@@ -1,0 +1,37 @@
+{
+ "code": "u21-e14",
+ "id": "21.14",
+ "subject": "math",
+ "unit": 21,
+ "type": "lesson",
+ "title": "גרף הנגזרת: מה הוא מספר על f",
+ "levels": {
+  "4": [
+   "10",
+   "11",
+   "12"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-4-11",
+  "math-4-12",
+  "math-5-10"
+ ],
+ "release_tag": "math-u21",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

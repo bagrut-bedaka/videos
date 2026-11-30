@@ -1,0 +1,33 @@
+{
+ "code": "u10-e99",
+ "id": "10.99",
+ "subject": "math",
+ "unit": 10,
+ "type": "summary",
+ "title": "סיכום: גאומטריה של המעגל",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-10"
+ ],
+ "release_tag": "math-u10",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

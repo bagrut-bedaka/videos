@@ -1,0 +1,37 @@
+{
+ "code": "u01-e04",
+ "id": "1.4",
+ "subject": "math",
+ "unit": 1,
+ "type": "lesson",
+ "title": "מערכת שתי משוואות ליניאריות",
+ "levels": {
+  "3": [
+   "10"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u01",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

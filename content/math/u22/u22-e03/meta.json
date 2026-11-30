@@ -1,0 +1,35 @@
+{
+ "code": "u22-e03",
+ "id": "22.3",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "שטח מקסימלי של מלבן",
+ "levels": {
+  "4": [
+   "10",
+   "11"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-10",
+  "math-4-11",
+  "math-5-10"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

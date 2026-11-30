@@ -1,0 +1,35 @@
+{
+ "code": "u05-e08",
+ "id": "5.8",
+ "subject": "math",
+ "unit": 5,
+ "type": "lesson",
+ "title": "השלמת נתון חסר בעזרת הממוצע",
+ "levels": {
+  "3": [
+   "10",
+   "11"
+  ],
+  "4": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-3-11",
+  "math-4-10"
+ ],
+ "release_tag": "math-u05",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

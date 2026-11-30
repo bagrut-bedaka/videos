@@ -1,0 +1,29 @@
+{
+ "code": "u23-e09",
+ "id": "23.9",
+ "subject": "math",
+ "unit": 23,
+ "type": "lesson",
+ "title": "אינטגרל של פונקציה מורכבת",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u23",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

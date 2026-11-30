@@ -1,0 +1,29 @@
+{
+ "code": "u13-e01",
+ "id": "13.1",
+ "subject": "math",
+ "unit": 13,
+ "type": "lesson",
+ "title": "מהו מקום גאומטרי",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u13",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,33 @@
+{
+ "code": "u17-e08",
+ "id": "17.8",
+ "subject": "math",
+ "unit": 17,
+ "type": "lesson",
+ "title": "הקשר Sₙ − Sₙ₋₁ = aₙ",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-11"
+ ],
+ "release_tag": "math-u17",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

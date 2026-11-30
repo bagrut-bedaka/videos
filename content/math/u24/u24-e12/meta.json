@@ -1,0 +1,29 @@
+{
+ "code": "u24-e12",
+ "id": "24.12",
+ "subject": "math",
+ "unit": 24,
+ "type": "lesson",
+ "title": "אינטגרל של פונקציות טריגונומטריות",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "35572: בשילוב יורד בתשפ\"ז",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u24",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

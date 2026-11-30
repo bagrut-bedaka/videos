@@ -1,0 +1,39 @@
+{
+ "code": "u08-e08",
+ "id": "8.8",
+ "subject": "math",
+ "unit": 8,
+ "type": "lesson",
+ "title": "מרובעים: טרפז, מעוין ודלתון",
+ "levels": {
+  "3": [
+   "10",
+   "11"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10",
+  "math-3-11",
+  "math-4-10",
+  "math-5-10"
+ ],
+ "release_tag": "math-u08",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

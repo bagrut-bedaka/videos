@@ -1,0 +1,35 @@
+{
+ "code": "u22-e05",
+ "id": "22.5",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "אורך קטע מינימלי",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

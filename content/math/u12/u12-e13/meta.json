@@ -1,0 +1,29 @@
+{
+ "code": "u12-e13",
+ "id": "12.13",
+ "subject": "math",
+ "unit": 12,
+ "type": "lesson",
+ "title": "מיתר משותף לשני מעגלים",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u12",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

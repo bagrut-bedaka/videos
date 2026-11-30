@@ -1,0 +1,29 @@
+{
+ "code": "u16-e09",
+ "id": "16.9",
+ "subject": "math",
+ "unit": 16,
+ "type": "lesson",
+ "title": "מרחקים במרחב",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u16",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

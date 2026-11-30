@@ -1,0 +1,29 @@
+{
+ "code": "u02-e13",
+ "id": "2.13",
+ "subject": "math",
+ "unit": 2,
+ "type": "lesson",
+ "title": "התאמת גרף לסיפור",
+ "levels": {
+  "3": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10"
+ ],
+ "release_tag": "math-u02",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

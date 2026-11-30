@@ -1,0 +1,33 @@
+{
+ "code": "u15-e05",
+ "id": "15.5",
+ "subject": "math",
+ "unit": 15,
+ "type": "lesson",
+ "title": "וקטורים בפירמידה ובתיבה",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u15",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

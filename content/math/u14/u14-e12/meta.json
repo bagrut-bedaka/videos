@@ -1,0 +1,33 @@
+{
+ "code": "u14-e12",
+ "id": "14.12",
+ "subject": "math",
+ "unit": 14,
+ "type": "lesson",
+ "title": "טריגונומטריה בגופים: זוויות וגבהים",
+ "levels": {
+  "4": [
+   "12"
+  ],
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "35472: השילוב עם משפט הסינוסים יורד בתשפ\"ז",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
+ ],
+ "release_tag": "math-u14",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

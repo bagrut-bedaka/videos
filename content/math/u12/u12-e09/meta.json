@@ -1,0 +1,35 @@
+{
+ "code": "u12-e09",
+ "id": "12.9",
+ "subject": "math",
+ "unit": 12,
+ "type": "lesson",
+ "title": "משוואת המעגל",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10",
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-10",
+  "math-5-12"
+ ],
+ "release_tag": "math-u12",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

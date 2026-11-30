@@ -1,0 +1,33 @@
+{
+ "code": "u23-e99",
+ "id": "23.99",
+ "subject": "math",
+ "unit": 23,
+ "type": "summary",
+ "title": "סיכום: אינטגרלים ושטחים",
+ "levels": {
+  "5": [
+   "11"
+  ],
+  "4": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-11"
+ ],
+ "release_tag": "math-u23",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}
