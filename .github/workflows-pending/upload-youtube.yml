@@ -1,19 +1,20 @@
-# PARKED + guarded (YOUTUBE_ENABLED). To switch on: move to .github/workflows/ and set the variable.
 name: Upload to YouTube
 
-# Publishes ONE delivered chapter (meta.json has a `release` asset and post.json texts) to YouTube, Instagram (Reel)
-# and/or TikTok (a DRAFT in the owner's TikTok inbox). Run it on the branch that holds the delivered chapter (normally dev).
-# One tap from the GitHub mobile app (Actions > Upload to YouTube > Run workflow), or a Claude thread after the owner's OK.
-# Fixed: not made for kids, category Education, Hebrew. Guards: script score 95+ (else owner_approved), curriculum order,
-# one upload per hour 10:00-21:00 Israel time. All in skills/bagrut-bedaka/pipeline/publish_cloud.py.
-# The result (ids, URLs, playlist placement) is committed back to the same branch.
-# Secrets: YT_TOKEN_JSON; later IG_ACCESS_TOKEN + variable IG_USER_ID; TIKTOK_CLIENT_KEY + TIKTOK_CLIENT_SECRET.
+# Publishes ONE delivered chapter to YouTube. YouTube only: Instagram and TikTok are OFF (owner 2026-11-30).
+# The chapter is content/<subject>/uNN/uNN-eMM/ (meta.json with `release`, post.json texts, script.json, score.json).
+# The mp4 is downloaded from the chapter's Release asset (meta.release.url), never from git.
+# Fixed: not made for kids, category Education, Hebrew. Guards, all in skills/bagrut-bedaka/pipeline/publish_cloud.py:
+#   curriculum order (every earlier chapter uploaded), score.json PASS 95+ for exactly this script.json (else owner_approved),
+#   one upload per hour 10:00-21:00 Israel time. Start with dry_run (the default) and read docs/PUBLISH-ENABLE.md.
+# Triggers: workflow_dispatch only (one tap in the GitHub mobile app, or a Claude thread after the owner's OK).
+# The result (ids, URLs) is committed back to the same branch.
+# Secret: YT_TOKEN_JSON.   Variable: YOUTUBE_ENABLED=true.   Optional variable: SKILLS_REF (branch of bagrut-bedaka/skills, default dev).
 
 on:
   workflow_dispatch:
     inputs:
       video:
-        description: 'Chapter: subject/uNN-eMM, e.g. math/u01-e03'
+        description: 'Chapter: subject/uNN-eMM, e.g. math/u01-e01'
         required: true
         type: string
       privacy:
@@ -22,19 +23,13 @@ on:
         type: choice
         default: private
         options: [public, unlisted, private]
-      platforms:
-        description: 'Where to publish'
-        required: true
-        type: choice
-        default: youtube
-        options: [youtube, instagram, tiktok, 'youtube,instagram', 'youtube,tiktok', 'instagram,tiktok', 'youtube,instagram,tiktok']
       allow_out_of_order:
         description: 'Skip the curriculum-order guard (ONLY on the owner explicit word)'
         required: false
         type: boolean
         default: false
       owner_approved:
-        description: 'The owner approved this video in chat (needed when its script score is missing or below 95)'
+        description: 'The owner approved this video in chat (needed when score.json is missing, below 95 or not PASS)'
         required: false
         type: boolean
         default: false
@@ -44,10 +39,15 @@ on:
         type: boolean
         default: false
       dry_run:
-        description: 'Dry run: check login, files and texts, upload nothing'
+        description: 'Dry run: run every check, download the asset, test the login, upload nothing'
         required: true
         type: boolean
-        default: false
+        default: true
+  # HOURLY SCHEDULE (commercial pace): OFF. A cron run has no `video` input, so turning it on needs a small "pick the next chapter"
+  # step first (the first chapter in curriculum order that is not uploaded and has a PASS score.json), which does not exist yet.
+  # Do NOT just uncomment this block. The guards above already make an hourly run safe once that step exists.
+  # schedule:
+  #   - cron: '7 * * * *'      # every hour at :07 UTC; the script itself refuses outside 10:00-21:00 Israel time
 
 permissions:
   contents: write
@@ -79,7 +79,7 @@ jobs:
         with:
           repository: bagrut-bedaka/skills
           ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}   # read-only deploy key of bagrut-bedaka/skills (private repo)
-          ref: dev
+          ref: ${{ vars.SKILLS_REF || 'dev' }}
           path: skills
 
       - uses: actions/setup-python@v5
@@ -87,24 +87,19 @@ jobs:
           python-version: '3.12'
 
       - name: Install clients
-        run: pip install -q google-api-python-client google-auth google-auth-oauthlib cryptography requests
+        run: pip install -q google-api-python-client google-auth google-auth-oauthlib
 
       - name: Upload
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
-          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
-          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           VIDEO: ${{ inputs.video }}
           PRIVACY: ${{ inputs.privacy }}
-          PLATFORMS: ${{ inputs.platforms }}
           DRY_RUN: ${{ inputs.dry_run }}
           ALLOW_OOO: ${{ inputs.allow_out_of_order }}
           OWNER_OK: ${{ inputs.owner_approved }}
           ALLOW_HOURS: ${{ inputs.allow_outside_hours }}
         run: |
-          args=(--videos-dir videos --name "$VIDEO" --privacy "$PRIVACY" --platforms "$PLATFORMS")
+          args=(--videos-dir videos --name "$VIDEO" --privacy "$PRIVACY")
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           if [ "$ALLOW_OOO" = "true" ]; then args+=(--allow-out-of-order); fi
           if [ "$OWNER_OK" = "true" ]; then args+=(--owner-approved); fi
@@ -121,7 +116,7 @@ jobs:
           git config user.email "bagrut-uploader@users.noreply.github.com"
           python tools/build_site_data.py
           git add content docs/data
-          if [ -f tiktok-token.enc ]; then git add tiktok-token.enc; fi   # a rotated TikTok refresh token must never be lost
+          for f in publish-state.json PUBLISH-STATE.md; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing to record"; exit 0; fi
           git commit -q -m "Record publish of $VIDEO"
           # meta.json files are per chapter, so a rebase onto a moved branch does not conflict
