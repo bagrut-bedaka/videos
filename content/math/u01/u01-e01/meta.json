@@ -25,8 +25,14 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "type": "lesson",
+  "rubric": "77575c0",
+  "script_sha": "85ef62c0c4d73e17ca2522ecb8df27e83669fea153a733878970baffb8e294b2"
+ },
  "qa": null,
  "source_check": null,
  "youtube": null,
@@ -34,11 +40,11 @@
  "tiktok": null,
  "release": {
   "tag": "math-u01",
-  "asset": "u01-e01-v2.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e01-v2.mp4",
-  "version": 2,
-  "bytes": 26509431,
-  "sha256": "f3af891a406ffbfc5ccc7a25d73f87a52e580912ef33d1a51abda1d51ba18adc"
+  "asset": "u01-e01-v3.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e01-v3.mp4",
+  "version": 3,
+  "bytes": 27266702,
+  "sha256": "da0589c7868ac55f82ceb3165184b25d7713845b2704e2f3e9f38727cbee073f"
  },
  "published": null
 }
