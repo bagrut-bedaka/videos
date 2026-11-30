@@ -32,6 +32,7 @@ jobs:
       - name: Upload to the voice-ab Release
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           find out -type f | sort
           gh release view voice-ab >/dev/null 2>&1 || gh release create voice-ab --title "Voice A/B samples" --notes "One-off narration test (docs/NARRATION.md section 6). Not part of the course."
