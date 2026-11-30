@@ -1,8 +1,11 @@
 # Parked workflows (inactive)
 
-GitHub ignores this folder. These are the Dakademia workflows with only names and repo paths replaced. Do **not** move them into `.github/workflows/` before the changes in `skills/docs/ADAPTATION.md` (items 1, 2, 7, 8) are done:
+GitHub ignores this folder. Still parked after the 2026-11-30 adaptation:
 
-- they read `<course>/uNN-eNN.mp4` from git; here the mp4 is a Release asset (`tools/release_asset.py`);
-- they check out and push the `dev` branch;
-- `upload-youtube.yml` has a placeholder `IG_USER_ID`, and its guards (auto-release at score 95, one upload per hour 10:00-21:00 Israel, course order) are Dakademia decisions the owner has not yet confirmed for Bagrut Bedaka;
-- `narration.yml` needs `GEMINI_API_KEY`; `tiktok-login.yml` needs TikTok app keys.
+- `narration.yml` (Gemini voice): still commits `voice.wav` into git under `work/<id>/voice/`, which this repo forbids, and
+  still assumes `dev`. Needs a decision on where narration audio lives (a Release asset like the mp4 is the likely answer)
+  before it moves to `.github/workflows/`.
+- `tiktok-login.yml`: TikTok comes later (owner 2026-11-30); needs `TIKTOK_CLIENT_KEY` / `TIKTOK_CLIENT_SECRET`.
+
+Active now (`.github/workflows/`): `deliver.yml` (mp4 → unit Release), `upload-youtube.yml`, `update-youtube-description.yml`,
+`youtube-playlists.yml`, plus `check-data.yml` and `pages.yml`.

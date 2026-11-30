@@ -1,0 +1,74 @@
+name: Deliver to Release
+
+# Moves a rendered mp4 from a delivery branch into the unit's GitHub Release, so no video ever stays in git.
+# A Claude session cannot create releases, so it hands the file over this way (skills: bagrut-bedaka/pipeline/deliver.py):
+#   1. it commits the chapter's texts (meta.json state, post.json, script.md) on its branch,
+#   2. then ONE more commit whose message starts with "inbox:" and that only adds inbox/<subject>/uNN-eMM.mp4,
+#   3. pushes, and runs this workflow with branch=<its branch>.
+# This workflow uploads each inbox mp4 with tools/release_asset.py (meta.release = tag, asset, url, bytes, sha256),
+# DROPS the inbox commit (the branch is reset to its parent, so the mp4 is in no branch history) and pushes the
+# meta.json update instead. The session then fetches its branch again and opens the PR to dev.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Delivery branch whose last commit is the "inbox:" commit (never dev or main)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deliver-${{ inputs.branch }}
+  cancel-in-progress: false
+
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check inputs
+        env:
+          B: ${{ inputs.branch }}
+        run: |
+          echo "$B" | grep -Eq '^[A-Za-z0-9._/-]+$' || { echo "bad branch name"; exit 1; }
+          case "$B" in main|dev) echo "refusing to rewrite $B"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the inbox commit
+        run: |
+          git log -1 --format=%s | grep -q '^inbox:' || { echo "the last commit of the branch is not an inbox: commit"; exit 1; }
+          files=$(git diff --name-only HEAD~1 HEAD)
+          [ -n "$files" ] || { echo "the inbox commit is empty"; exit 1; }
+          for f in $files; do
+            echo "$f" | grep -Eq '^inbox/[a-z0-9-]+/u[0-9]{2}-e[0-9]{2}\.mp4$' || { echo "not an inbox mp4: $f"; exit 1; }
+          done
+          mkdir -p "$RUNNER_TEMP/inbox"
+          for f in $files; do s=$(echo "$f" | cut -d/ -f2); mkdir -p "$RUNNER_TEMP/inbox/$s"; cp "$f" "$RUNNER_TEMP/inbox/$s/"; done
+          echo "ORIG=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git reset -q --hard HEAD~1
+      - name: Upload to the unit Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in "$RUNNER_TEMP"/inbox/*/*.mp4; do
+            s=$(basename "$(dirname "$f")"); code=$(basename "$f" .mp4)
+            url=$(python tools/release_asset.py "$code" "$f" --subject "$s" | tail -1)
+            echo "- $s/$code: $url" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          python tools/build_site_data.py
+      - name: Replace the inbox commit with the release record
+        env:
+          B: ${{ inputs.branch }}
+        run: |
+          git config user.name "bagrut-uploader"
+          git config user.email "bagrut-uploader@users.noreply.github.com"
+          git add content docs/data
+          git commit -q -m "Release assets for $(ls "$RUNNER_TEMP"/inbox/*/ | grep mp4 | sed 's/\.mp4//' | tr '\n' ' ')"
+          git push --force-with-lease="refs/heads/$B:$ORIG" origin "HEAD:refs/heads/$B"

@@ -1,0 +1,73 @@
+name: YouTube playlists
+
+# Keeps the 9 level x grade playlists on the channel in line with content/<subject>/subject.json (tools/youtube_playlists.py):
+# creates missing ones (private by default), refreshes titles/descriptions, adds uploaded videos in chapter order and removes
+# videos whose chapter left a playlist (a new mikud). Writes content/<subject>/youtube-playlists.json back to the branch.
+# Runs by itself when the course structure on dev changes; by hand (Actions > YouTube playlists > Run workflow) to change
+# privacy, e.g. to make them public after the pilot. Secret: YT_TOKEN_JSON (full youtube scope).
+on:
+  push:
+    branches: [dev]
+    paths:
+      - 'content/*/subject.json'
+      - 'tools/youtube_playlists.py'
+      - '.github/workflows/youtube-playlists.yml'
+  workflow_dispatch:
+    inputs:
+      privacy:
+        description: 'keep = new playlists private, existing ones unchanged; or set all playlists to this'
+        required: true
+        type: choice
+        default: keep
+        options: [keep, private, unlisted, public]
+      dry_run:
+        description: 'Only print what would change'
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-playlists
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q google-api-python-client google-auth
+      - name: Sync playlists
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          PRIVACY: ${{ inputs.privacy || 'keep' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          for s in content/*/; do
+            s=$(basename "$s"); [ -f "content/$s/subject.json" ] || continue
+            args=(--subject "$s")
+            if [ "$PRIVACY" != "keep" ]; then args+=(--privacy "$PRIVACY"); fi
+            if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+            python -u tools/youtube_playlists.py "${args[@]}"
+          done
+      - name: Record playlist ids
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "bagrut-uploader"
+          git config user.email "bagrut-uploader@users.noreply.github.com"
+          git add content/*/youtube-playlists.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to record"; exit 0; fi
+          python tools/build_site_data.py
+          git add docs/data
+          git commit -m "Record YouTube playlist ids"
+          for i in 1 2 3 4; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5)); git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          exit 1
