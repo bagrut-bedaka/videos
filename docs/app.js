@@ -51,7 +51,7 @@ async function home(q) {
   }).join('');
   $app.innerHTML = `<h1>מתמטיקה</h1>
     <p class="muted">בחרו רמה וכיתה כדי לראות רק את הפרקים שלכם. כל פרק הוא סרטון קצר אחד. תוכנית ${esc(d.subject.exam_year)}.</p>
-    ${playlistChooser(d, sel)}<div class="wall">${cards}</div>`;
+    ${playlistChooser(d, sel)}${pl && safeUrl(pl.youtube) ? `<p><a href="${esc(pl.youtube)}" target="_blank" rel="noopener">לרשימת ההשמעה ביוטיוב: ${esc(pl.title)}</a></p>` : ''}<div class="wall">${cards}</div>`;
   $app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { location.hash = '#/' + qsOf(b.dataset.p); });
 }
 

@@ -1,0 +1,61 @@
+name: Publish voice A/B samples
+
+# One-off: copies the WAV files of a finished "Voice A/B" run (its artifact `voice-ab`) to a public Release
+# `voice-ab`, one asset per file, so each sample can be played from its own link. No Gemini request is made.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Run id of the finished run'
+        required: true
+        type: string
+      artifact:
+        description: 'Artifact name to copy (voice-ab or narrate-<chapter>)'
+        required: true
+        type: string
+        default: 'voice-ab'
+      tag:
+        description: 'Release tag for the listening copies (never the narration tag)'
+        required: true
+        type: string
+        default: 'voice-ab'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check inputs
+        env:
+          R: ${{ inputs.run_id }}
+          A: ${{ inputs.artifact }}
+          T: ${{ inputs.tag }}
+        run: |
+          echo "$R" | grep -Eq '^[0-9]+$' || { echo "bad run id"; exit 1; }
+          echo "$A" | grep -Eq '^[A-Za-z0-9._-]+$' || { echo "bad artifact"; exit 1; }
+          echo "$T" | grep -Eq '^[A-Za-z0-9._-]+$' || { echo "bad tag"; exit 1; }
+          [ "$T" != narration ] || { echo "listening copies never go to the narration release"; exit 1; }
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artifact }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: out
+      - name: Upload to the voice-ab Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          find out -type f | sort
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Listening copies $TAG" --notes "One-off narration test (docs/NARRATION.md section 6). Not part of the course."
+          for f in $(find out -type f \( -name '*.wav' -o -name '*.md' -o -name '*.json' \)); do
+            n=$(echo "$f" | sed 's#^out/##; s#/#_#g')
+            cp "$f" "/tmp/$n"
+            gh release upload "$TAG" "/tmp/$n" --clobber
+            echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/$TAG/$n" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
