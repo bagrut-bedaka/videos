@@ -1,0 +1,27 @@
+{
+ "id": "1.2",
+ "title": "שברים: מכנה משותף",
+ "lang": "he",
+ "backend": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "format": 2,
+ "wps": 2.3,
+ "lead": 0.15,
+ "tail": 0.5,
+ "example": "x/2 + x/3 = 5, x = 6",
+ "lines": [
+  {"id": "hook", "text": "איך נפטרים מהמכנים?", "pause": 1.0, "tone": "hook", "stress": "נפטרים"},
+  {"id": "show", "text": "איקס חלקי שתיים ועוד איקס חלקי שלוש שווה חמש.", "pause": 0.6, "tone": "build", "stress": "חמש"},
+  {"id": "def", "text": "מכנה משותף הוא מספר ששני המכנים מתחלקים בו.", "pause": 0.8, "tone": "brisk", "stress": "משותף"},
+  {"id": "plan", "text": "המשימה היא להיפטר מהשברים.", "pause": 1.0, "tone": "build", "stress": "להיפטר"},
+  {"id": "lcd", "text": "המכנים הם שתיים ושלוש, והמשותף הקטן הוא שש.", "pause": 0.6, "tone": "brisk", "stress": "שש"},
+  {"id": "rule", "text": "כופלים כל איבר בשש, בשני האגפים, והמכנים נעלמים.", "pause": 1.0, "tone": "message", "stress": "נעלמים"},
+  {"id": "mul", "text": "איקס חלקי שתיים הופך לשלוש איקס, ואיקס חלקי שלוש לשתיים איקס.", "pause": 0.7, "tone": "brisk", "stress": "שלוש"},
+  {"id": "five", "text": "יחד, חמש איקס שווה שלושים.", "pause": 0.7, "tone": "brisk", "stress": "שלושים"},
+  {"id": "ask", "text": "אז כמה זה איקס?", "pause": 0.6, "tone": "ask", "stress": "כמה"},
+  {"id": "ans", "text": "איקס שווה שש.", "say": "איקס שווה {p} שש.", "pause": 1.0, "tone": "reveal", "stress": "שש"},
+  {"id": "check", "text": "מציבים שש: שלוש ועוד שתיים הם חמש.", "say": "מציבים שש: {p} שלוש ועוד שתיים הם חמש.", "pause": 1.0, "tone": "recap", "stress": "חמש"},
+  {"id": "loop", "text": "ובפעם הבאה שתשאלו", "pause": 0.0, "tone": "loop"}
+ ]
+}
