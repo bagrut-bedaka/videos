@@ -25,13 +25,26 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "type": "lesson",
+  "rubric": "b99c8355ec90ea5e9e59567d3fc19ce300e2f87d",
+  "script_sha": "e206e5ce5cfa2ab7bfede993dd5a96802fecc96371b06390d905438f674a3549"
+ },
  "qa": null,
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u01",
+  "asset": "u01-e02.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e02.mp4",
+  "version": 1,
+  "bytes": 28411103,
+  "sha256": "9d6342fb8bba0b1361e8668d289aa5c62c162e8e81765eddcb0c827c7ab55870"
+ },
  "published": null
 }
