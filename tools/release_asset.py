@@ -7,9 +7,11 @@ Needs the `gh` CLI with a token that can write releases (in Actions: GITHUB_TOKE
 One release per unit, tag = meta.release_tag (e.g. math-u04). Asset name = <code>.mp4; a published asset is
 never overwritten: a re-render uploads <code>-v2.mp4 (-v3 ...). mp4 files are NEVER committed to git.
 The asset URL (https://github.com/<repo>/releases/download/<tag>/<asset>) is public and works for Instagram
-and TikTok URL pulls.
+and TikTok URL pulls. meta.release also keeps bytes and sha256, which publish_cloud.py checks after downloading.
+Claude sessions cannot create releases: they hand the mp4 over with skills/bagrut-bedaka/pipeline/deliver.py, and the
+workflow `Deliver to Release` (.github/workflows/deliver.yml) runs this script.
 """
-import argparse, json, os, subprocess, sys
+import argparse, hashlib, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -44,7 +46,8 @@ def main():
         import shutil; shutil.copyfile(a.mp4, tmp)
     gh('release', 'upload', tag, tmp, '-R', a.repo)
     url = f'https://github.com/{a.repo}/releases/download/{tag}/{name}'
-    meta['release'] = {'tag': tag, 'asset': name, 'url': url, 'version': v}
+    sha = hashlib.sha256(open(a.mp4, 'rb').read()).hexdigest()
+    meta['release'] = {'tag': tag, 'asset': name, 'url': url, 'version': v, 'bytes': os.path.getsize(a.mp4), 'sha256': sha}
     with open(mp, 'w', encoding='utf-8') as f:
         json.dump(meta, f, ensure_ascii=False, indent=1); f.write('\n')
     print(url)
