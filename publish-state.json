@@ -38,6 +38,19 @@
       },
       "title": "משוואה עם שברים: מכנה משותף",
       "ready": true
+    },
+    "math/u01-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T07:28:15Z",
+          "url": "https://youtube.com/shorts/aJMdO6oOjNw",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "נעלם במכנה: ערכים אסורים",
+      "ready": true
     }
   }
 }
