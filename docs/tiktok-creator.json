@@ -1,0 +1,14 @@
+{
+ "max_video_post_duration_sec": 600,
+ "privacy_level_options": [
+  "PUBLIC_TO_EVERYONE",
+  "MUTUAL_FOLLOW_FRIENDS",
+  "SELF_ONLY"
+ ],
+ "stitch_disabled": false,
+ "comment_disabled": false,
+ "creator_avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/fd721035f66285f4ce22e7bf1e65eae0~tplv-tiktokx-cropcenter:168:168.webp?dr=14577&refresh_token=e2415135&x-expires=1796292000&x-signature=7IviPU5vpUwQTo1os0TRinFt9SQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=bbadf38d&idc=my2",
+ "creator_nickname": "בגרות בדקה",
+ "creator_username": "bagrut_bedaka",
+ "duet_disabled": false
+}
