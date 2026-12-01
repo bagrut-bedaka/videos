@@ -5,12 +5,12 @@ name: Upload to YouTube
 # The mp4 is downloaded from the chapter's Release asset (meta.release.url), never from git.
 # Fixed: not made for kids, category Education, Hebrew. Guards, all in skills/bagrut-bedaka/pipeline/publish_cloud.py:
 #   curriculum order (every earlier chapter uploaded), score.json PASS 95+ for exactly this script.json (else owner_approved),
-#   one upload per hour 10:00-21:00 Israel time. Start with dry_run (the default) and read docs/PUBLISH-ENABLE.md.
+#   one upload per hour 10:00-23:00 Israel time. Start with dry_run (the default) and read docs/PUBLISH-ENABLE.md.
 # Triggers: workflow_dispatch (one tap in the GitHub mobile app, or a Claude thread after the owner's OK) and an hourly `schedule`.
 # SCHEDULED RUN (commercial pace, all default OFF): runs only when BOTH variables YOUTUBE_ENABLED=true and YOUTUBE_AUTO=true are set.
 # A step runs skills/bagrut-bedaka/pipeline/next_chapter.py: it picks the FIRST chapter in curriculum order that is not uploaded, and only
 # if it is eligible (release url, post.json, score.json PASS 95+ for this script.json); if the first one is not eligible it picks nothing
-# (never skips ahead). Outside 10:00-21:00 Israel time, or within an hour of the last upload, it also picks nothing: the run ends green.
+# (never skips ahead). Outside 10:00-23:00 Israel time, or within an hour of the last upload, it also picks nothing: the run ends green.
 # Scheduled uploads are PRIVATE until the variable YOUTUBE_PUBLIC=true is set. All publish_cloud.py guards still apply to the picked chapter.
 # The result (ids, URLs) is committed back to the same branch.
 # Secret: YT_TOKEN_JSON.   Variables: YOUTUBE_ENABLED=true (master), YOUTUBE_AUTO=true (hourly), YOUTUBE_PUBLIC=true (public instead of private).
@@ -40,7 +40,7 @@ on:
         type: boolean
         default: false
       allow_outside_hours:
-        description: 'Skip the active-hours (10:00-21:00 Israel) and one-per-hour guard (ONLY on the owner explicit word)'
+        description: 'Skip the active-hours (10:00-23:00 Israel) and one-per-hour guard (ONLY on the owner explicit word)'
         required: false
         type: boolean
         default: false
@@ -50,7 +50,7 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '7 * * * *'      # every hour at :07 UTC; next_chapter.py selects nothing outside 10:00-21:00 Israel time
+    - cron: '7 * * * *'      # every hour at :07 UTC; next_chapter.py selects nothing outside 10:00-23:00 Israel time
 
 permissions:
   contents: write

@@ -1,7 +1,7 @@
 name: Send to TikTok
 
 # Sends ONE delivered chapter to TikTok with the same gates as "Upload to YouTube": curriculum order (on TikTok), score.json
-# PASS 95+ for exactly this script.json (else owner_approved), 10:00-21:00 Israel time, at most one per hour. Code:
+# PASS 95+ for exactly this script.json (else owner_approved), 10:00-23:00 Israel time, at most one per hour. Code:
 # skills/bagrut-bedaka/pipeline/publish_tiktok.py (and next_chapter.py --platform tiktok for the hourly run).
 # MODES (variable TIKTOK_MODE): draft (default) = lands in the owner's TikTok app as a draft, the owner presses Publish; works for an
 #   unaudited app. direct = posts by itself; an unaudited app can only post SELF_ONLY, public needs TikTok's audit (docs/TIKTOK.md).
@@ -40,7 +40,7 @@ on:
         type: boolean
         default: false
       allow_outside_hours:
-        description: 'Skip the 10:00-21:00 Israel and one-per-hour guard (ONLY on the owner explicit word)'
+        description: 'Skip the 10:00-23:00 Israel and one-per-hour guard (ONLY on the owner explicit word)'
         required: false
         type: boolean
         default: false
@@ -50,7 +50,7 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '37 * * * *'     # every hour at :37 UTC; next_chapter.py selects nothing outside 10:00-21:00 Israel time
+    - cron: '37 * * * *'     # every hour at :37 UTC; next_chapter.py selects nothing outside 10:00-23:00 Israel time
 
 permissions:
   contents: write
