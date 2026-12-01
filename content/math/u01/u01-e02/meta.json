@@ -25,7 +25,7 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "ready",
+ "status": "published",
  "script_score": {
   "total": 100.0,
   "pass": true,
@@ -76,5 +76,17 @@
   "privacy": "private",
   "updated_at": "2026-11-30T22:42:16Z",
   "note": "גרסה ראשונה, הוסרה (פרטי); הוחלפה ב-v2 עם שבר אנכי"
- }
+ },
+ "youtube": {
+  "url": "https://youtube.com/shorts/CO-loMScLwk",
+  "id": "CO-loMScLwk",
+  "uploaded_at": "2026-12-01T07:17:06Z"
+ },
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/CO-loMScLwk",
+   "note": ""
+  }
+ ]
 }
