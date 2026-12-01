@@ -1,0 +1,144 @@
+name: Send to TikTok
+
+# Sends ONE delivered chapter to TikTok with the same gates as "Upload to YouTube": curriculum order (on TikTok), score.json
+# PASS 95+ for exactly this script.json (else owner_approved), 10:00-21:00 Israel time, at most one per hour. Code:
+# skills/bagrut-bedaka/pipeline/publish_tiktok.py (and next_chapter.py --platform tiktok for the hourly run).
+# MODES (variable TIKTOK_MODE): draft (default) = lands in the owner's TikTok app as a draft, the owner presses Publish; works for an
+#   unaudited app. direct = posts by itself; an unaudited app can only post SELF_ONLY, public needs TikTok's audit (docs/TIKTOK.md).
+# Needs: secrets TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, SKILLS_DEPLOY_KEY; the encrypted login file tiktok-token.enc (workflow "TikTok login").
+# OFF-SWITCHES: variable TIKTOK_ENABLED=true for any run; TIKTOK_AUTO=true as well for the hourly run (both default OFF).
+# Variables: TIKTOK_MODE (draft|direct), TIKTOK_PRIVACY (direct only, default SELF_ONLY), SKILLS_REF (branch of skills, default dev).
+# The result (ids, links) is committed back to the same branch.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: 'Chapter: subject/uNN-eMM, e.g. math/u01-e01'
+        required: true
+        type: string
+      mode:
+        description: 'draft = to the owner inbox; direct = post by itself (see docs/TIKTOK.md)'
+        required: true
+        type: choice
+        default: draft
+        options: [draft, direct]
+      privacy:
+        description: 'direct only. Unaudited app: SELF_ONLY. PUBLIC_TO_EVERYONE only after the audit and the owner word'
+        required: true
+        type: choice
+        default: SELF_ONLY
+        options: [SELF_ONLY, PUBLIC_TO_EVERYONE, MUTUAL_FOLLOW_FRIENDS, FOLLOWER_OF_CREATOR]
+      allow_out_of_order:
+        description: 'Skip the order guard (ONLY on the owner explicit word)'
+        required: false
+        type: boolean
+        default: false
+      owner_approved:
+        description: 'The owner approved this video in chat (needed when score.json is missing, below 95 or not PASS)'
+        required: false
+        type: boolean
+        default: false
+      allow_outside_hours:
+        description: 'Skip the 10:00-21:00 Israel and one-per-hour guard (ONLY on the owner explicit word)'
+        required: false
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Dry run: every check, download, login test; sends nothing'
+        required: true
+        type: boolean
+        default: true
+  schedule:
+    - cron: '37 * * * *'     # every hour at :37 UTC; next_chapter.py selects nothing outside 10:00-21:00 Israel time
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-upload
+  cancel-in-progress: false
+
+jobs:
+  send:
+    if: ${{ vars.TIKTOK_ENABLED == 'true' && (github.event_name != 'schedule' || vars.TIKTOK_AUTO == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out videos repo
+        uses: actions/checkout@v4
+        with:
+          path: videos
+
+      - name: Check out skills repo
+        uses: actions/checkout@v4
+        with:
+          repository: bagrut-bedaka/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          ref: ${{ vars.SKILLS_REF || 'dev' }}
+          path: skills
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -q cryptography
+
+      - name: Choose the chapter
+        id: sel
+        env:
+          EVENT: ${{ github.event_name }}
+          VIDEO_IN: ${{ inputs.video }}
+          MODE_IN: ${{ inputs.mode }}
+          PRIVACY_IN: ${{ inputs.privacy }}
+          DRY_IN: ${{ inputs.dry_run }}
+          VAR_MODE: ${{ vars.TIKTOK_MODE }}
+          VAR_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            python skills/bagrut-bedaka/pipeline/next_chapter.py --videos-dir videos --platform tiktok --github-output
+            m="${VAR_MODE:-draft}"; p="${VAR_PRIVACY:-SELF_ONLY}"
+            { echo "mode=$m"; echo "privacy=$p"; echo "dry=false"; } >> "$GITHUB_OUTPUT"
+          else
+            echo "$VIDEO_IN" | grep -Eq '^[a-z0-9-]+/u[0-9]{2}-e[0-9]{2}$' || { echo "bad video name (subject/uNN-eMM)"; exit 1; }
+            { echo "video=$VIDEO_IN"; echo "mode=$MODE_IN"; echo "privacy=$PRIVACY_IN"; echo "dry=$DRY_IN"; } >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Send
+        if: ${{ steps.sel.outputs.video != '' }}
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          VIDEO: ${{ steps.sel.outputs.video }}
+          MODE: ${{ steps.sel.outputs.mode }}
+          PRIVACY: ${{ steps.sel.outputs.privacy }}
+          DRY_RUN: ${{ steps.sel.outputs.dry }}
+          ALLOW_OOO: ${{ inputs.allow_out_of_order }}
+          OWNER_OK: ${{ inputs.owner_approved }}
+          ALLOW_HOURS: ${{ inputs.allow_outside_hours }}
+        run: |
+          args=(--videos-dir videos --name "$VIDEO" --mode "$MODE" --privacy "$PRIVACY")
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$ALLOW_OOO" = "true" ]; then args+=(--allow-out-of-order); fi
+          if [ "$OWNER_OK" = "true" ]; then args+=(--owner-approved); fi
+          if [ "$ALLOW_HOURS" = "true" ]; then args+=(--allow-outside-hours); fi
+          python -u skills/bagrut-bedaka/pipeline/publish_tiktok.py "${args[@]}"
+
+      - name: Commit the record (and a rotated login file)
+        if: ${{ always() && steps.sel.outputs.video != '' }}
+        working-directory: videos
+        env:
+          VIDEO: ${{ steps.sel.outputs.video }}
+        run: |
+          git config user.name "bagrut-uploader"
+          git config user.email "bagrut-uploader@users.noreply.github.com"
+          python tools/build_site_data.py
+          git add content docs/data tiktok-token.enc
+          for f in publish-state.json PUBLISH-STATE.md; do if [ -f "$f" ]; then git add "$f"; fi; done
+          if git diff --cached --quiet; then echo "nothing to record"; exit 0; fi
+          git commit -q -m "Record TikTok send of $VIDEO"
+          for i in 1 2 3 4; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5)); git pull -q --rebase origin "${GITHUB_REF_NAME}" || { git checkout --theirs docs/data; python tools/build_site_data.py; git add docs/data; GIT_EDITOR=true git rebase --continue; }
+          done
+          exit 1
