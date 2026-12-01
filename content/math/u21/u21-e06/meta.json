@@ -4,21 +4,26 @@
  "subject": "math",
  "unit": 21,
  "type": "lesson",
- "title": "נגזרת של מכפלה ושל הרכבה",
+ "title": "קיצון עם שורש",
  "levels": {
   "4": [
-   "10"
+   "10",
+   "11"
   ],
   "5": [
-   "10"
+   "10",
+   "11"
   ]
  },
- "mikud": "",
- "priority": "normal",
- "off": [],
+ "mikud": "4: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:10",
+  "4:11"
+ ],
  "playlists": [
-  "math-4-10",
-  "math-5-10"
+  "math-5-10",
+  "math-5-11"
  ],
  "release_tag": "math-u21",
  "status": "pending",

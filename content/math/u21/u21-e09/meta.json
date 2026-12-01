@@ -4,22 +4,22 @@
  "subject": "math",
  "unit": 21,
  "type": "lesson",
- "title": "פונקציה הופכית לביטוי ריבועי",
+ "title": "קיצון בבעיות כלכליות ובגופים",
  "levels": {
   "4": [
    "11"
   ],
   "5": [
-   "10"
+   "11"
   ]
  },
- "mikud": "",
- "priority": "normal",
- "off": [],
- "playlists": [
-  "math-4-11",
-  "math-5-10"
+ "mikud": "4, 5: יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "4:11",
+  "5:11"
  ],
+ "playlists": [],
  "release_tag": "math-u21",
  "status": "pending",
  "script_score": null,

@@ -4,9 +4,9 @@
  "subject": "math",
  "unit": 19,
  "type": "lesson",
- "title": "aˣ ו־logₐx בכל בסיס",
+ "title": "אי־שוויון: חזקה ולוגריתם",
  "levels": {
-  "5": [
+  "4": [
    "12"
   ]
  },
@@ -14,7 +14,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-5-12"
+  "math-4-12"
  ],
  "release_tag": "math-u19",
  "status": "pending",

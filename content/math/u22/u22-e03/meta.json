@@ -4,23 +4,21 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "שטח מקסימלי של מלבן",
+ "title": "אינטגרל של פולינום",
  "levels": {
   "4": [
-   "10",
    "11"
   ],
   "5": [
-   "10"
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-10",
   "math-4-11",
-  "math-5-10"
+  "math-5-11"
  ],
  "release_tag": "math-u22",
  "status": "pending",

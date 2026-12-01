@@ -4,17 +4,21 @@
  "subject": "math",
  "unit": 18,
  "type": "lesson",
- "title": "צעדי זמן שאינם שנה",
+ "title": "שתי אוכלוסיות: מתי הן שוות",
  "levels": {
   "3": [
    "11"
+  ],
+  "4": [
+   "12"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-11"
+  "math-3-11",
+  "math-4-12"
  ],
  "release_tag": "math-u18",
  "status": "pending",

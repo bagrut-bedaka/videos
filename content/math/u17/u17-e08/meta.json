@@ -4,7 +4,7 @@
  "subject": "math",
  "unit": 17,
  "type": "lesson",
- "title": "הקשר Sₙ − Sₙ₋₁ = aₙ",
+ "title": "הקשר: a(n) = S(n) − S(n−1)",
  "levels": {
   "4": [
    "12"

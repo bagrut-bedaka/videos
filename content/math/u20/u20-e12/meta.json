@@ -1,8 +1,8 @@
 {
- "code": "u21-e12",
- "id": "21.12",
+ "code": "u20-e12",
+ "id": "20.12",
  "subject": "math",
- "unit": 21,
+ "unit": 20,
  "type": "lesson",
  "title": "פונקציית שורש וכלל השרשרת",
  "levels": {
@@ -24,7 +24,7 @@
   "math-5-10",
   "math-5-11"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u20",
  "status": "pending",
  "script_score": null,
  "qa": null,

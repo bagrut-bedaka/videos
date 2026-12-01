@@ -4,17 +4,19 @@
  "subject": "math",
  "unit": 2,
  "type": "lesson",
- "title": "פונקציה קווית: שיפוע ונקודת התחלה",
+ "title": "גרף דרך־זמן: מהירות",
  "levels": {
   "3": [
-   "10"
+   "10",
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-10"
+  "math-3-10",
+  "math-3-11"
  ],
  "release_tag": "math-u02",
  "status": "pending",
