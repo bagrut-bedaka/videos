@@ -1,0 +1,56 @@
+name: Auto-merge episode PRs into dev
+
+# Owner rule (2026-12-01): no merge approvals. A PR from a claude/* branch of THIS repo into dev is squash-merged by this workflow
+# when (1) it touches only episode data (content/, docs/data/, production/, publish-state.json, PUBLISH-STATE.md) and
+# (2) the same checks as "Check data" pass on the PR head. Anything else (workflows, tools, docs) is left for a human.
+# Never targets main (dev -> main stays the per-unit sync).
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [dev]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: automerge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  automerge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only episode data files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          bad=$(gh api "repos/${{ github.repository }}/pulls/$PR/files" --paginate --jq '.[].filename' \
+            | grep -Ev '^(content/|docs/data/|production/|publish-state\.json$|PUBLISH-STATE\.md$)' || true)
+          if [ -n "$bad" ]; then echo "Not auto-merging, files outside episode data:"; echo "$bad"; echo "skip=1" >> "$GITHUB_ENV"; fi
+      - uses: actions/checkout@v4
+        if: env.skip != '1'
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        if: env.skip != '1'
+        with:
+          python-version: '3.12'
+      - name: Same checks as Check data
+        if: env.skip != '1'
+        run: |
+          if git ls-files | grep -Ei '\.(mp4|mov|wav|mp3|webm)$'; then echo "media in git"; exit 1; fi
+          python tools/build_site_data.py --check
+          python tools/validate_content.py
+      - name: Squash-merge into dev
+        if: env.skip != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh pr merge "$PR" --repo "${{ github.repository }}" --squash --match-head-commit "$SHA"
