@@ -1,0 +1,27 @@
+{
+ "id": "1.3",
+ "title": "נעלם במכנה: ערכים אסורים",
+ "lang": "he",
+ "backend": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "format": 2,
+ "wps": 2.3,
+ "lead": 0.15,
+ "tail": 0.5,
+ "example": "6/(x - 2) = 3, x = 4",
+ "lines": [
+  {"id": "hook", "text": "איזה איקס אסור כאן?", "pause": 0.8, "tone": "hook", "stress": "אסור"},
+  {"id": "name", "text": "כאן איקס במכנה.", "pause": 0.5, "tone": "brisk", "stress": "במכנה"},
+  {"id": "def", "text": "אי אפשר לחלק באפס, אז יש ערכים אסורים.", "pause": 1.0, "tone": "build", "stress": "אסורים"},
+  {"id": "plan", "text": "המשימה היא למצוא פתרון שלא מאפס את המכנה.", "pause": 0.8, "tone": "build", "stress": "למצוא"},
+  {"id": "forbid", "text": "המכנה איקס פחות שתיים, אז איקס לא שתיים.", "pause": 0.8, "tone": "brisk", "stress": "לא"},
+  {"id": "mult", "text": "מכפילים את שני הצדדים במכנה.", "pause": 0.5, "tone": "build", "stress": "מכפילים"},
+  {"id": "left", "text": "המכנה מתבטל, ונשאר שש שווה שלוש כפול הסוגריים איקס פחות שתיים.", "pause": 0.6, "tone": "brisk", "stress": "שש"},
+  {"id": "div", "text": "מחלקים בשלוש: איקס פחות שתיים שווה שתיים.", "pause": 0.7, "tone": "build", "stress": "מחלקים"},
+  {"id": "ans", "text": "מוסיפים שתיים: איקס שווה ארבע.", "say": "מוסיפים שתיים: איקס שווה {p} ארבע.", "pause": 1.0, "tone": "reveal", "stress": "ארבע"},
+  {"id": "check", "text": "מציבים ארבע: המכנה שתיים, ושש חלקי שתיים זה שלוש.", "pause": 1.0, "tone": "recap", "stress": "שלוש"},
+  {"id": "rule", "text": "פתרון שמאפס את המכנה נפסל.", "say": "פתרון {p} שמאפס את המכנה נפסל.", "pause": 1.2, "tone": "message", "stress": "נפסל"},
+  {"id": "loop", "text": "ולפני שפותרים משוואה כזאת, שואלים", "pause": 0.0, "tone": "loop"}
+ ]
+}
