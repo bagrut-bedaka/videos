@@ -67,7 +67,12 @@
   "uploaded_at": "2026-12-01T08:14:02Z"
  },
  "instagram": null,
- "tiktok": null,
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7714267783294617621",
+  "status": "draft",
+  "url": null,
+  "sent_at": "2026-12-01T09:40:52Z"
+ },
  "release": {
   "tag": "math-u01",
   "asset": "u01-e04-v2.mp4",
