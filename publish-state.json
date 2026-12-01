@@ -29,11 +29,11 @@
     "math/u01-e02": {
       "platforms": {
         "youtube": {
-          "status": "uploaded",
+          "status": "replaced",
           "date": "2026-11-30",
           "at": "2026-11-30T22:32:52Z",
           "url": "https://youtube.com/shorts/rS886Q_Okes",
-          "note": "uploaded by the cloud workflow"
+          "note": "first version, private; replaced by v2 (vertical fractions)"
         }
       },
       "title": "משוואה עם שברים: מכנה משותף",

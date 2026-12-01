@@ -25,7 +25,7 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "published",
+ "status": "ready",
  "script_score": {
   "total": 100.0,
   "pass": true,
@@ -58,13 +58,6 @@
   "problems": []
  },
  "source_check": null,
- "youtube": {
-  "url": "https://youtube.com/shorts/rS886Q_Okes",
-  "id": "rS886Q_Okes",
-  "uploaded_at": "2026-11-30T22:32:52Z",
-  "privacy": "private",
-  "updated_at": "2026-11-30T22:42:16Z"
- },
  "instagram": null,
  "tiktok": null,
  "release": {
@@ -75,5 +68,13 @@
   "bytes": 28912642,
   "sha256": "183e2fdf4579d137d7a03a163002f23a41b9ea727a5c58c016c2cf2188ad2c29"
  },
- "published": null
+ "published": null,
+ "youtube_previous": {
+  "url": "https://youtube.com/shorts/rS886Q_Okes",
+  "id": "rS886Q_Okes",
+  "uploaded_at": "2026-11-30T22:32:52Z",
+  "privacy": "private",
+  "updated_at": "2026-11-30T22:42:16Z",
+  "note": "גרסה ראשונה, הוסרה (פרטי); הוחלפה ב-v2 עם שבר אנכי"
+ }
 }
