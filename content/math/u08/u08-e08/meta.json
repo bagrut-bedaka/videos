@@ -4,16 +4,9 @@
  "subject": "math",
  "unit": 8,
  "type": "lesson",
- "title": "מרובעים: טרפז, מעוין ודלתון",
+ "title": "צורה מורכבת: היקף ושטח",
  "levels": {
   "3": [
-   "10",
-   "11"
-  ],
-  "4": [
-   "10"
-  ],
-  "5": [
    "10"
   ]
  },
@@ -21,10 +14,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-10",
-  "math-3-11",
-  "math-4-10",
-  "math-5-10"
+  "math-3-10"
  ],
  "release_tag": "math-u08",
  "status": "pending",
