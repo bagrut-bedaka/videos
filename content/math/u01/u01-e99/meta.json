@@ -65,6 +65,13 @@
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u01",
+  "asset": "u01-e99.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e99.mp4",
+  "version": 1,
+  "bytes": 30427110,
+  "sha256": "8015b5ac830836a34db45edc75a09da96fea2f17ea0f1edea107ac2354edf0a4"
+ },
  "published": null
 }
