@@ -120,6 +120,19 @@
       },
       "title": "משוואה ריבועית: פירוק לגורמים",
       "ready": true
+    },
+    "math/u01-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T16:58:34Z",
+          "url": "https://youtube.com/shorts/MySEqzQiA6g",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "נוסחת השורשים",
+      "ready": true
     }
   }
 }
