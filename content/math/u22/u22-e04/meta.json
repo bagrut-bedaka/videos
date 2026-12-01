@@ -4,22 +4,20 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "נקודה על גרף: שטח ואורך",
+ "title": "פונקציה קדומה שעוברת בנקודה",
  "levels": {
   "4": [
    "11"
   ],
   "5": [
-   "10",
    "11"
   ]
  },
- "mikud": "",
+ "mikud": "35472: יורד בתשפ\"ז",
  "priority": "normal",
  "off": [],
  "playlists": [
   "math-4-11",
-  "math-5-10",
   "math-5-11"
  ],
  "release_tag": "math-u22",

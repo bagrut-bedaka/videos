@@ -4,21 +4,17 @@
  "subject": "math",
  "unit": 20,
  "type": "lesson",
- "title": "שטחים: חזקה ולוגריתם",
+ "title": "אי־רציפות סליקה",
  "levels": {
-  "4": [
-   "12"
-  ],
   "5": [
-   "12"
+   "10"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12",
-  "math-5-12"
+  "math-5-10"
  ],
  "release_tag": "math-u20",
  "status": "pending",

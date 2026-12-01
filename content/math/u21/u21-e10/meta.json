@@ -4,18 +4,18 @@
  "subject": "math",
  "unit": 21,
  "type": "lesson",
- "title": "אי־רציפות סליקה",
+ "title": "קיצון עם אינטגרל",
  "levels": {
   "5": [
-   "10"
+   "11"
   ]
  },
- "mikud": "",
- "priority": "normal",
- "off": [],
- "playlists": [
-  "math-5-10"
+ "mikud": "יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:11"
  ],
+ "playlists": [],
  "release_tag": "math-u21",
  "status": "pending",
  "script_score": null,

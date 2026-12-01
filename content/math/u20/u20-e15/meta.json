@@ -1,22 +1,22 @@
 {
- "code": "u21-e16",
- "id": "21.16",
+ "code": "u20-e15",
+ "id": "20.15",
  "subject": "math",
- "unit": 21,
+ "unit": 20,
  "type": "lesson",
- "title": "נגזרת שנייה וקעירות",
+ "title": "חקירה איכותית בלי חישוב",
  "levels": {
   "5": [
-   "11"
+   "10"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-5-11"
+  "math-5-10"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u20",
  "status": "pending",
  "script_score": null,
  "qa": null,

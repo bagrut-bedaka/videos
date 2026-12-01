@@ -1,10 +1,10 @@
 {
- "code": "u23-e11",
- "id": "23.11",
+ "code": "u20-e13",
+ "id": "20.13",
  "subject": "math",
- "unit": 23,
+ "unit": 20,
  "type": "lesson",
- "title": "שטח מתחת לגרף הנגזרת",
+ "title": "חקירה עם פרמטר",
  "levels": {
   "4": [
    "11"
@@ -20,7 +20,7 @@
   "math-4-11",
   "math-5-11"
  ],
- "release_tag": "math-u23",
+ "release_tag": "math-u20",
  "status": "pending",
  "script_score": null,
  "qa": null,

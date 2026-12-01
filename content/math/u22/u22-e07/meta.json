@@ -4,8 +4,11 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "קיצון בתוך מעגל",
+ "title": "שטח בין שני גרפים",
  "levels": {
+  "4": [
+   "11"
+  ],
   "5": [
    "11"
   ]
@@ -14,6 +17,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-4-11",
   "math-5-11"
  ],
  "release_tag": "math-u22",
