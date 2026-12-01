@@ -38,6 +38,11 @@ on:
         required: true
         type: boolean
         default: false
+      owner_extra_take:
+        description: 'Owner approved ONE take above the cap of 3 for this chapter (use only on the owner word; the take is counted as take 3 again)'
+        required: false
+        type: boolean
+        default: false
       skills_ref:
         description: 'Branch of bagrut-bedaka/skills that holds bagrut-bedaka/hf/narrate.py and the chapter script'
         required: true
@@ -118,6 +123,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RETAKE: ${{ inputs.retake }}
+          EXTRA: ${{ inputs.owner_extra_take }}
         run: |
           assets=""
           if gh release view narration >/dev/null 2>&1; then
@@ -137,6 +143,10 @@ jobs:
             fi
           fi
           echo "$prior" | grep -Eq '^[0-9]+$' || { echo "bad takes_total in the published metrics: $prior"; exit 1; }
+          if [ "$prior" -ge 3 ] && [ "$EXTRA" = "true" ] && [ "$RETAKE" = "true" ]; then
+            echo "Owner-approved extra take for $CHAPTER (prior takes $prior, counted as 2 so the run may proceed)"
+            prior=2
+          fi
           if [ "$prior" -ge 3 ]; then
             echo "Chapter $CHAPTER already used $prior takes (max 3 per chapter). No request will be made."
             exit 1
