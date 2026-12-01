@@ -68,6 +68,7 @@ jobs:
       - name: Check out videos repo
         uses: actions/checkout@v4
         with:
+          ref: dev   # episode PRs merge into dev; a scheduled run would otherwise read main and not see them
           path: videos
 
       - name: Check out skills repo
@@ -128,6 +129,7 @@ jobs:
         if: ${{ always() && steps.sel.outputs.video != '' }}
         working-directory: videos
         env:
+          PUB_BRANCH: dev
           VIDEO: ${{ steps.sel.outputs.video }}
         run: |
           git config user.name "bagrut-uploader"
@@ -138,7 +140,7 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to record"; exit 0; fi
           git commit -q -m "Record TikTok send of $VIDEO"
           for i in 1 2 3 4; do
-            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
-            sleep $((i * 5)); git pull -q --rebase origin "${GITHUB_REF_NAME}" || { git checkout --theirs docs/data; python tools/build_site_data.py; git add docs/data; GIT_EDITOR=true git rebase --continue; }
+            git push origin "HEAD:${PUB_BRANCH}" && exit 0
+            sleep $((i * 5)); git pull -q --rebase origin "${PUB_BRANCH}" || { git checkout --theirs docs/data; python tools/build_site_data.py; git add docs/data; GIT_EDITOR=true git rebase --continue; }
           done
           exit 1
