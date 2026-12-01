@@ -33,10 +33,10 @@
  },
  "qa": {
   "pass": true,
-  "final_sha256": "74502b74f4928b6ecd72aadc00be69051b1b1c9269adbf94764c86395dd10afb",
+  "final_sha256": "83f2a1ab5c8b4f48c915c3803cfb987ce97c313b7bb914d8416757da3bd1a4a8",
   "script_sha": "c36aa357a8252cec318bf01ee1f1dd94be8a4cb3a9539f3fab36a8dab613ca6a",
   "timing_sha": "b51f08887e4a3bec44dd555d8eab9730c450924d4392e213286eb1b72155308e",
-  "scene_sha": "01b6633fa24ed8a7c9e7ac77450098419dd47571e53b1998b0317fa9110ef73b",
+  "scene_sha": "17f2382fa527986c25e769d916a1e22f3ac5a733097d2d034d123590c3742859",
   "checks": {
    "safezone": true,
    "cover_3x4": true,
@@ -46,16 +46,18 @@
    "reading_rate": true,
    "symbols": true,
    "captions": true,
+   "caption_symbols": true,
    "breadcrumb": true,
    "collision": true,
    "side_cards": true,
    "word_load": true,
    "motion": true,
+   "equation_set": true,
    "math_verify": true,
    "audio": true
   },
   "warnings": [
-   "no meaningful change for more than 4s: [(7.28, 14.69), (4.02, 36.12)]"
+   "no meaningful change for more than 4s: [(10.53, 15.24)]"
   ],
   "problems": []
  },
