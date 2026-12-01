@@ -25,32 +25,56 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "published",
+ "status": "ready",
  "script_score": {
   "total": 100.0,
   "pass": true,
-  "type": "lesson",
-  "rubric": "b99c8355ec90ea5e9e59567d3fc19ce300e2f87d",
-  "script_sha": "e206e5ce5cfa2ab7bfede993dd5a96802fecc96371b06390d905438f674a3549"
+  "script_sha": "4bb9cb3ae48e7b3e69d031dfced1e39126156818fbad05e0b8c98bafe2e114d4"
  },
- "qa": null,
+ "qa": {
+  "pass": true,
+  "final_sha256": "183e2fdf4579d137d7a03a163002f23a41b9ea727a5c58c016c2cf2188ad2c29",
+  "script_sha": "4bb9cb3ae48e7b3e69d031dfced1e39126156818fbad05e0b8c98bafe2e114d4",
+  "timing_sha": "b954da82b382a3f93ee06894081036ab8ce2bac7b56bbbd146dc01a21b806e15",
+  "scene_sha": "79e5ffe5e357d9f1d6d663083e41f4be96c5b0aeee4b7140ca5d2922f1d95728",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
- "youtube": {
-  "url": "https://youtube.com/shorts/rS886Q_Okes",
-  "id": "rS886Q_Okes",
-  "uploaded_at": "2026-11-30T22:32:52Z",
-  "privacy": "private",
-  "updated_at": "2026-11-30T22:42:16Z"
- },
  "instagram": null,
  "tiktok": null,
  "release": {
   "tag": "math-u01",
-  "asset": "u01-e02.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e02.mp4",
-  "version": 1,
-  "bytes": 28411103,
-  "sha256": "9d6342fb8bba0b1361e8668d289aa5c62c162e8e81765eddcb0c827c7ab55870"
+  "asset": "u01-e02-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e02-v2.mp4",
+  "version": 2,
+  "bytes": 28912642,
+  "sha256": "183e2fdf4579d137d7a03a163002f23a41b9ea727a5c58c016c2cf2188ad2c29"
  },
- "published": null
+ "published": null,
+ "youtube_previous": {
+  "url": "https://youtube.com/shorts/rS886Q_Okes",
+  "id": "rS886Q_Okes",
+  "uploaded_at": "2026-11-30T22:32:52Z",
+  "privacy": "private",
+  "updated_at": "2026-11-30T22:42:16Z",
+  "note": "גרסה ראשונה, הוסרה (פרטי); הוחלפה ב-v2 עם שבר אנכי"
+ }
 }
