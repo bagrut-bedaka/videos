@@ -1,7 +1,7 @@
 {
   "subject": "math",
-  "code": "u01-e07",
-  "id": "1.7",
+  "code": "u01-e08",
+  "id": "1.8",
   "unit": "משוואות",
   "keyword": "נוסחת השורשים",
   "question": "איך פותרים משוואה ריבועית עם נוסחת השורשים?",
@@ -23,7 +23,7 @@
       "נוסחה למשוואה ריבועית",
       "שני פתרונות למשוואה",
       "משוואות ריבועיות לבגרות",
-      "משוואות 1.7",
+      "משוואות 1.8",
       "פתרון משוואות",
       "x בריבוע",
       "משוואות",
@@ -44,6 +44,6 @@
   },
   "instagram": null,
   "tiktok": null,
-  "page_url": "https://bagrut-bedaka.github.io/videos/#/v/math/u01-e07",
+  "page_url": "https://bagrut-bedaka.github.io/videos/#/v/math/u01-e08",
   "sheet_url": null
 }
