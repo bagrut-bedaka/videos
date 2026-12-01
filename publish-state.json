@@ -94,6 +94,19 @@
       },
       "title": "מערכת שתי משוואות ליניאריות",
       "ready": true
+    },
+    "math/u01-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T12:08:47Z",
+          "url": "https://youtube.com/shorts/hk9_Dh1UQ4w",
+          "note": "uploaded by the cloud workflow (private test)"
+        }
+      },
+      "title": "בעיה מילולית עם שני נעלמים",
+      "ready": true
     }
   }
 }
