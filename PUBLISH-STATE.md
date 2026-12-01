@@ -10,3 +10,4 @@
 | `math/u01-e03` | נעלם במכנה: ערכים אסורים | [✅](https://youtube.com/shorts/aJMdO6oOjNw) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
 | `math/u01-e04` | מערכת שתי משוואות ליניאריות | [✅](https://youtube.com/shorts/ak3V7q6wyxA) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
 | `math/u01-e05` | בעיה מילולית עם שני נעלמים | [✅](https://youtube.com/shorts/hk9_Dh1UQ4w) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow (private test) |
+| `math/u01-e06` | משוואה ריבועית: פירוק לגורמים | [✅](https://youtube.com/shorts/cegt6lSzARQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

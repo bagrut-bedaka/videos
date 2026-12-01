@@ -107,6 +107,19 @@
       },
       "title": "בעיה מילולית עם שני נעלמים",
       "ready": true
+    },
+    "math/u01-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T13:35:17Z",
+          "url": "https://youtube.com/shorts/cegt6lSzARQ",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "משוואה ריבועית: פירוק לגורמים",
+      "ready": true
     }
   }
 }
