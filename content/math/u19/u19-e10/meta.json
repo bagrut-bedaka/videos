@@ -1,22 +1,22 @@
 {
- "code": "u21-e10",
- "id": "21.10",
+ "code": "u19-e10",
+ "id": "19.10",
  "subject": "math",
- "unit": 21,
+ "unit": 19,
  "type": "lesson",
- "title": "קיצון עם אינטגרל",
+ "title": "a^x ו־log בכל בסיס",
  "levels": {
   "5": [
-   "11"
+   "12"
   ]
  },
- "mikud": "יורד בתשפ\"ז",
- "priority": "low",
- "off": [
-  "5:11"
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
  ],
- "playlists": [],
- "release_tag": "math-u21",
+ "release_tag": "math-u19",
  "status": "pending",
  "script_score": null,
  "qa": null,
