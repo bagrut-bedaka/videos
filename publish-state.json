@@ -51,6 +51,19 @@
       },
       "title": "נעלם במכנה: ערכים אסורים",
       "ready": true
+    },
+    "math/u01-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T08:14:02Z",
+          "url": "https://youtube.com/shorts/ak3V7q6wyxA",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "מערכת שתי משוואות ליניאריות",
+      "ready": true
     }
   }
 }
