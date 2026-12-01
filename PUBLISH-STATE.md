@@ -8,4 +8,4 @@
 | `math/u01-e01` | משוואה ממעלה ראשונה | [✅](https://youtube.com/shorts/Y74uU8OUkHQ) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
 | `math/u01-e02` | משוואה עם שברים: מכנה משותף | [✅](https://youtube.com/shorts/CO-loMScLwk) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
 | `math/u01-e03` | נעלם במכנה: ערכים אסורים | [✅](https://youtube.com/shorts/aJMdO6oOjNw) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
-| `math/u01-e04` | מערכת שתי משוואות ליניאריות | [✅](https://youtube.com/shorts/ak3V7q6wyxA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e04` | מערכת שתי משוואות ליניאריות | [✅](https://youtube.com/shorts/ak3V7q6wyxA) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |

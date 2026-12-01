@@ -84,6 +84,12 @@
           "at": "2026-12-01T08:14:02Z",
           "url": "https://youtube.com/shorts/ak3V7q6wyxA",
           "note": "uploaded by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:40:52Z",
+          "note": "draft via the cloud workflow (draft)"
         }
       },
       "title": "מערכת שתי משוואות ליניאריות",
