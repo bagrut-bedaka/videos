@@ -22,7 +22,7 @@ on:
         description: 'The redirect URI registered in the TikTok app (only for exchange)'
         required: false
         type: string
-        default: 'https://dakademia.github.io/dakademia-videos/'
+        default: 'https://bagrut-bedaka.github.io/videos/'
 
 permissions:
   contents: write
