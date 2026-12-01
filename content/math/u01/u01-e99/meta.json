@@ -25,9 +25,42 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "70874cd84fc8b8075ed2791e3337db49aee60a39b12b261fc7d357e76d6d9574"
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "8015b5ac830836a34db45edc75a09da96fea2f17ea0f1edea107ac2354edf0a4",
+  "script_sha": "70874cd84fc8b8075ed2791e3337db49aee60a39b12b261fc7d357e76d6d9574",
+  "timing_sha": "25367ee7d55edaf4efbb7e7055668c7624fe1d2af186266d71feac5741623443",
+  "scene_sha": "2d6812834d90f10104d851d7087f78d288617351d9f91d2a634e252552417ab5",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "1 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(4.34, 23.06), (4.8, 37.78)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
