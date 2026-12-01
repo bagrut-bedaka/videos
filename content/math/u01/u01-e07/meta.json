@@ -25,13 +25,52 @@
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "c9f9c7efb90d2886503a40657fa9521ef453e4d9ceb35e1b8b9eafd9a4bed1ca"
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "27f8f6016944713c2e440a53bb0aca30560cbac2c8abe6ba65c312c2411df1d7",
+  "script_sha": "c9f9c7efb90d2886503a40657fa9521ef453e4d9ceb35e1b8b9eafd9a4bed1ca",
+  "timing_sha": "6eb9d7868e49a129339e33f7452ea219aacaa42dd4be7f6126ece6659717a9c0",
+  "scene_sha": "74d4de6c8017738eb3295b8337fce99bd2a00b9ef897e22ac862ea306e7560db",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "1 card(s) above 3 words/s"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u01",
+  "asset": "u01-e07-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e07-v2.mp4",
+  "version": 2,
+  "bytes": 28875540,
+  "sha256": "27f8f6016944713c2e440a53bb0aca30560cbac2c8abe6ba65c312c2411df1d7"
+ },
  "published": null
 }
