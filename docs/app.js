@@ -83,12 +83,14 @@ async function chapter(subject, code, q) {
   const i = seq.indexOf(code);
   const prev = i > 0 ? d.chapters[seq[i - 1]] : null, next = i >= 0 && i < seq.length - 1 ? d.chapters[seq[i + 1]] : null;
   const yt = safeUrl(c.youtube && (c.youtube.url || c.youtube));
+  const tt = safeUrl(c.tiktok && c.tiktok.url);
   const plNames = c.playlists.map(id => d.playlists.find(p => p.id === id)?.title).filter(Boolean);
   const unitHref = `#/math/u${String(u.number).padStart(2, '0')}${qsOf(sel)}`;
   $app.innerHTML = `<div class="crumbs"><a href="#/${qsOf(sel)}">מתמטיקה</a> › <a href="${unitHref}">יחידה ${u.number}: ${esc(u.name)}</a></div>
     <h1>${esc(c.title)}</h1>
     <p class="muted">${esc(c.id)} · ${statusBadge(c)}</p>
     <div class="hero">${yt ? `<a class="btn" href="${esc(yt)}">צפייה בסרטון</a>` : '<span class="note">הסרטון הזה עדיין בהכנה.</span>'}
+      ${tt ? `<a class="btn ghost" href="${esc(tt)}" target="_blank" rel="noopener">הסרטון בטיקטוק</a>` : ''}
       <button class="btn ghost" id="cp">העתקת קישור לפרק</button></div>
     <p><b>רמות וכיתות:</b> ${esc(levelsText(c))}</p>
     ${plNames.length ? `<p class="muted">נכלל ברשימות: ${plNames.map(esc).join(' · ')}</p>` : ''}
