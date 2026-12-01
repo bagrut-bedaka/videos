@@ -7,7 +7,7 @@
           "date": "2026-11-30",
           "at": "2026-11-30T20:25:43Z",
           "url": "https://youtube.com/shorts/MR6SExjq0sk",
-          "note": "uploaded by the cloud workflow (private test)"
+          "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
         },
         "tiktok": {
           "status": "under_review",
@@ -100,9 +100,9 @@
         "youtube": {
           "status": "uploaded",
           "date": "2026-12-01",
-          "at": "2026-12-01T12:08:47Z",
-          "url": "https://youtube.com/shorts/hk9_Dh1UQ4w",
-          "note": "uploaded by the cloud workflow (private test)"
+          "at": "2026-12-01T09:17:26Z",
+          "url": "https://youtube.com/shorts/29xazG9PUQc",
+          "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
         }
       },
       "title": "בעיה מילולית עם שני נעלמים",
