@@ -1,1 +1,1 @@
-{"total": 100.0, "raw": 100.0, "failed": [], "verdict": "PASS", "script_sha": "e206e5ce5cfa2ab7bfede993dd5a96802fecc96371b06390d905438f674a3549"}
+{"schema": 2, "total": 100.0, "raw": 100.0, "failed": [], "verdict": "PASS", "script_sha": "4bb9cb3ae48e7b3e69d031dfced1e39126156818fbad05e0b8c98bafe2e114d4", "grammar_ok": true, "grammar_reason": ""}
