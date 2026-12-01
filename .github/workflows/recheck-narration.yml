@@ -1,0 +1,120 @@
+name: Re-check a narration take (no Gemini request)
+
+# Re-scores audio that was ALREADY made (a Release listen-<chapter> with work_tts_voice.wav, work_tts_timing.json, work_tts_voice_stamp.json)
+# with the current checks of narrate.py. No GEMINI_API_KEY is given to this workflow, so no request is possible; if the script changed
+# since the take, narrate.py stops with "not ready". When every blocking check passes, the files are published to the Release `narration`
+# exactly as narrate.yml does (<chapter>-voice.wav, -timing.json, -metrics.json).
+
+on:
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: 'Chapter code, like 1.4'
+        required: true
+        type: string
+      source_tag:
+        description: 'Release that holds the take, like listen-1-4'
+        required: true
+        type: string
+      takes_total:
+        description: 'Takes already spent on this chapter (counts against the max of 3)'
+        required: true
+        type: string
+        default: '1'
+      skills_ref:
+        description: 'Branch of bagrut-bedaka/skills with narrate.py'
+        required: true
+        type: string
+        default: 'dev'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narration-recheck
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      CHAPTER: ${{ inputs.chapter }}
+      TAG: ${{ inputs.source_tag }}
+    steps:
+      - name: Check inputs and branch
+        env:
+          SKILLS_REF: ${{ inputs.skills_ref }}
+          TAKES: ${{ inputs.takes_total }}
+          REF_NAME: ${{ github.ref_name }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          echo "$SKILLS_REF" | grep -Eq '^[A-Za-z0-9._/-]+$' || { echo "bad skills_ref"; exit 1; }
+          echo "$CHAPTER" | grep -Eq '^[0-9]+\.[0-9]+$' || { echo "bad chapter"; exit 1; }
+          echo "$TAG" | grep -Eq '^listen-[0-9a-z.-]+$' || { echo "bad source_tag"; exit 1; }
+          echo "$TAKES" | grep -Eq '^[1-3]$' || { echo "bad takes_total"; exit 1; }
+          case "$REF_NAME" in dev|main|"$DEFAULT_BRANCH") ;; *) echo "only from dev/main"; exit 1 ;; esac
+
+      - uses: actions/checkout@v4
+        with:
+          repository: bagrut-bedaka/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          ref: ${{ inputs.skills_ref }}
+          path: skills
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1
+          pip install google-genai numpy soundfile scipy faster-whisper "av==16.0.1"
+
+      - name: Cache the Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-ivrit-large-v3-turbo-ct2
+
+      - name: Fetch the existing take
+        run: |
+          mkdir -p dl narrate-out/work/tts
+          gh release download "$TAG" --dir dl --clobber --pattern work_tts_voice.wav --pattern work_tts_timing.json --pattern work_tts_voice_stamp.json
+          cp dl/work_tts_voice.wav narrate-out/work/tts/voice.wav
+          cp dl/work_tts_timing.json narrate-out/work/tts/timing.json
+          cp dl/work_tts_voice_stamp.json narrate-out/work/tts/voice_stamp.json
+
+      - name: Re-score (no key, no request)
+        id: rescore
+        env:
+          TAKES: ${{ inputs.takes_total }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          unset GEMINI_API_KEY
+          rc=0
+          python -u skills/bagrut-bedaka/hf/narrate.py --chapter "$CHAPTER" --spend 1 --prior-takes "$TAKES" --out narrate-out || rc=$?
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          test -f narrate-out/metrics.json && jq '{chapter,request_made,passed,takes_total,coverage_overall,coverage_math_words,extra_words_heard,blocking_failed,advisory_failed,error}' narrate-out/metrics.json | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 0
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recheck-${{ inputs.chapter }}
+          path: narrate-out
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Publish when it passed
+        run: |
+          test "$(jq -r '.request_made' narrate-out/metrics.json)" = "false" || { echo "a request was made?!"; exit 1; }
+          if [ "$(jq -r '.passed' narrate-out/metrics.json)" != "true" ]; then echo "did not pass; nothing published"; exit 0; fi
+          gh release view narration >/dev/null 2>&1 || { echo "no narration release"; exit 1; }
+          mkdir -p pub
+          cp narrate-out/metrics.json "pub/${CHAPTER}-metrics.json"
+          cp narrate-out/voice.wav "pub/${CHAPTER}-voice.wav"
+          cp narrate-out/timing.json "pub/${CHAPTER}-timing.json"
+          gh release upload narration "pub/${CHAPTER}-metrics.json" "pub/${CHAPTER}-voice.wav" "pub/${CHAPTER}-timing.json" --clobber
