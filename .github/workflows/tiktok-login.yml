@@ -9,13 +9,17 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'exchange = save the login (needs code); check = test the saved login, upload nothing'
+        description: 'exchange = save the login (needs code); check = test the saved login, upload nothing; status = state of earlier uploads (needs publish_ids)'
         required: true
         type: choice
         default: check
-        options: [exchange, check]
+        options: [exchange, check, status]
       code:
         description: 'The code= value from the address bar after the TikTok login (only for exchange; valid ~10 minutes)'
+        required: false
+        type: string
+      publish_ids:
+        description: 'Space-separated publish_id values (only for status)'
         required: false
         type: string
       redirect_uri:
@@ -63,11 +67,17 @@ jobs:
           MODE: ${{ inputs.mode }}
           CODE: ${{ inputs.code }}
           REDIRECT_URI: ${{ inputs.redirect_uri }}
+          PIDS: ${{ inputs.publish_ids }}
         run: |
           py=skills/bagrut-bedaka/pipeline/tiktok_inbox.py
           if [ "$MODE" = "exchange" ]; then
             [ -n "$CODE" ] || { echo "mode exchange needs the code"; exit 1; }
             python -u "$py" exchange --code "$CODE" --redirect-uri "$REDIRECT_URI" --token-file videos/tiktok-token.enc
+          fi
+          if [ "$MODE" = "status" ]; then
+            args=""; for p in $PIDS; do args="$args --publish-id $p"; done
+            python -u "$py" status --token-file videos/tiktok-token.enc $args | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
           python -u "$py" check --token-file videos/tiktok-token.enc | tee -a "$GITHUB_STEP_SUMMARY"
 
