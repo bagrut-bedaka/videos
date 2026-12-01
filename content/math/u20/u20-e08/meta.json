@@ -4,21 +4,21 @@
  "subject": "math",
  "unit": 20,
  "type": "lesson",
- "title": "פרמטר מתוך שיפוע המשיק",
+ "title": "y=1/x ואסימפטוטות",
  "levels": {
   "4": [
-   "12"
+   "11"
   ],
   "5": [
-   "12"
+   "10"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12",
-  "math-5-12"
+  "math-4-11",
+  "math-5-10"
  ],
  "release_tag": "math-u20",
  "status": "pending",

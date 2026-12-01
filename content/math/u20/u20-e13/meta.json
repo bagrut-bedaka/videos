@@ -1,30 +1,26 @@
 {
- "code": "u21-e14",
- "id": "21.14",
+ "code": "u20-e13",
+ "id": "20.13",
  "subject": "math",
- "unit": 21,
+ "unit": 20,
  "type": "lesson",
- "title": "גרף הנגזרת: מה הוא מספר על f",
+ "title": "חקירה עם פרמטר",
  "levels": {
   "4": [
-   "10",
-   "11",
-   "12"
+   "11"
   ],
   "5": [
-   "10"
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-10",
   "math-4-11",
-  "math-4-12",
-  "math-5-10"
+  "math-5-11"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u20",
  "status": "pending",
  "script_score": null,
  "qa": null,

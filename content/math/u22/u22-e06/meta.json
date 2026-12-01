@@ -4,25 +4,20 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "קיצון עם שורש",
+ "title": "שטח בין גרף לציר x",
  "levels": {
   "4": [
-   "10",
    "11"
   ],
   "5": [
-   "10",
    "11"
   ]
  },
- "mikud": "4: יורד בתשפ\"ז",
- "priority": "low",
- "off": [
-  "4:10",
-  "4:11"
- ],
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
  "playlists": [
-  "math-5-10",
+  "math-4-11",
   "math-5-11"
  ],
  "release_tag": "math-u22",
