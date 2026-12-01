@@ -4,10 +4,10 @@
  "subject": "math",
  "unit": 21,
  "type": "summary",
- "title": "סיכום: נגזרות וחקירת פונקציה",
+ "title": "סיכום: בעיות קיצון",
  "levels": {
   "4": [
-   "12"
+   "11"
   ],
   "5": [
    "11"
@@ -17,7 +17,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12",
+  "math-4-11",
   "math-5-11"
  ],
  "release_tag": "math-u21",

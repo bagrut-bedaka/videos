@@ -1,30 +1,26 @@
 {
- "code": "u21-e12",
- "id": "21.12",
+ "code": "u22-e11",
+ "id": "22.11",
  "subject": "math",
- "unit": 21,
+ "unit": 22,
  "type": "lesson",
- "title": "פונקציית שורש וכלל השרשרת",
+ "title": "שטח מתחת לגרף הנגזרת",
  "levels": {
   "4": [
-   "10",
    "11"
   ],
   "5": [
-   "10",
    "11"
   ]
  },
- "mikud": "4: שורש של ביטוי לא ליניארי יורד בתשפ\"ז",
+ "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-10",
   "math-4-11",
-  "math-5-10",
   "math-5-11"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u22",
  "status": "pending",
  "script_score": null,
  "qa": null,
