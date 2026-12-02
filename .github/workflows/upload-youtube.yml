@@ -62,7 +62,8 @@ concurrency:
 jobs:
   upload:
     # OFF-SWITCHES: a manual run needs YOUTUBE_ENABLED=true; a scheduled run needs YOUTUBE_ENABLED=true AND YOUTUBE_AUTO=true.
-    if: ${{ vars.YOUTUBE_ENABLED == 'true' && (github.event_name != 'schedule' || vars.YOUTUBE_AUTO == 'true') }}
+    # PAUSED 2026-12-02 (owner): no uploads until the gold-standard video is approved. To resume, delete the 'false &&' below.
+    if: ${{ false && vars.YOUTUBE_ENABLED == 'true' && (github.event_name != 'schedule' || vars.YOUTUBE_AUTO == 'true') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
