@@ -11,4 +11,5 @@
 | `math/u01-e04` | מערכת שתי משוואות ליניאריות | [✅](https://youtube.com/shorts/ak3V7q6wyxA) | ⬜ | 🕓 | youtube: uploaded by the cloud workflow; tiktok: draft via the cloud workflow (draft) |
 | `math/u01-e05` | בעיה מילולית עם שני נעלמים | [✅](https://youtube.com/shorts/29xazG9PUQc) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used |
 | `math/u01-e06` | משוואה ריבועית: פירוק לגורמים | [✅](https://youtube.com/shorts/cegt6lSzARQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u01-e07` | נוסחת השורשים | [✅](https://youtube.com/shorts/MySEqzQiA6g) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e07` | דיסקרימיננטה: כמה פתרונות | [✅](https://youtube.com/shorts/_uUEMsFDvpk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e08` | נוסחת השורשים | ⬜ | ⬜ | ⬜ |  |

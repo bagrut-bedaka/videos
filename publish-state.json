@@ -1,136 +1,149 @@
 {
- "videos": {
-  "math/u01-e00": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-11-30",
-     "at": "2026-11-30T20:25:43Z",
-     "url": "https://youtube.com/shorts/MR6SExjq0sk",
-     "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
+  "videos": {
+    "math/u01-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-30",
+          "at": "2026-11-30T20:25:43Z",
+          "url": "https://youtube.com/shorts/MR6SExjq0sk",
+          "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:33:55Z",
+          "note": "draft via the cloud workflow (draft)"
+        }
+      },
+      "title": "פתיח: משוואות",
+      "ready": true
     },
-    "tiktok": {
-     "status": "under_review",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:33:55Z",
-     "note": "draft via the cloud workflow (draft)"
-    }
-   },
-   "title": "פתיח: משוואות",
-   "ready": true
-  },
-  "math/u01-e01": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-11-30",
-     "at": "2026-11-30T22:31:32Z",
-     "url": "https://youtube.com/shorts/Y74uU8OUkHQ",
-     "note": "uploaded by the cloud workflow"
+    "math/u01-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-11-30",
+          "at": "2026-11-30T22:31:32Z",
+          "url": "https://youtube.com/shorts/Y74uU8OUkHQ",
+          "note": "uploaded by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:37:41Z",
+          "note": "draft via the cloud workflow (draft)"
+        }
+      },
+      "title": "משוואה ממעלה ראשונה",
+      "ready": true
     },
-    "tiktok": {
-     "status": "under_review",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:37:41Z",
-     "note": "draft via the cloud workflow (draft)"
-    }
-   },
-   "title": "משוואה ממעלה ראשונה",
-   "ready": true
-  },
-  "math/u01-e02": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-12-01",
-     "at": "2026-12-01T07:17:06Z",
-     "url": "https://youtube.com/shorts/CO-loMScLwk",
-     "note": "uploaded by the cloud workflow"
+    "math/u01-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T07:17:06Z",
+          "url": "https://youtube.com/shorts/CO-loMScLwk",
+          "note": "uploaded by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:38:35Z",
+          "note": "draft via the cloud workflow (draft)"
+        }
+      },
+      "title": "משוואה עם שברים: מכנה משותף",
+      "ready": true
     },
-    "tiktok": {
-     "status": "under_review",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:38:35Z",
-     "note": "draft via the cloud workflow (draft)"
-    }
-   },
-   "title": "משוואה עם שברים: מכנה משותף",
-   "ready": true
-  },
-  "math/u01-e03": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-12-01",
-     "at": "2026-12-01T07:28:15Z",
-     "url": "https://youtube.com/shorts/aJMdO6oOjNw",
-     "note": "uploaded by the cloud workflow"
+    "math/u01-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T07:28:15Z",
+          "url": "https://youtube.com/shorts/aJMdO6oOjNw",
+          "note": "uploaded by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:39:51Z",
+          "note": "draft via the cloud workflow (draft)"
+        }
+      },
+      "title": "נעלם במכנה: ערכים אסורים",
+      "ready": true
     },
-    "tiktok": {
-     "status": "under_review",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:39:51Z",
-     "note": "draft via the cloud workflow (draft)"
-    }
-   },
-   "title": "נעלם במכנה: ערכים אסורים",
-   "ready": true
-  },
-  "math/u01-e04": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-12-01",
-     "at": "2026-12-01T08:14:02Z",
-     "url": "https://youtube.com/shorts/ak3V7q6wyxA",
-     "note": "uploaded by the cloud workflow"
+    "math/u01-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T08:14:02Z",
+          "url": "https://youtube.com/shorts/ak3V7q6wyxA",
+          "note": "uploaded by the cloud workflow"
+        },
+        "tiktok": {
+          "status": "under_review",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:40:52Z",
+          "note": "draft via the cloud workflow (draft)"
+        }
+      },
+      "title": "מערכת שתי משוואות ליניאריות",
+      "ready": true
     },
-    "tiktok": {
-     "status": "under_review",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:40:52Z",
-     "note": "draft via the cloud workflow (draft)"
+    "math/u01-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T09:17:26Z",
+          "url": "https://youtube.com/shorts/29xazG9PUQc",
+          "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
+        }
+      },
+      "title": "בעיה מילולית עם שני נעלמים",
+      "ready": true
+    },
+    "math/u01-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-01",
+          "at": "2026-12-01T13:35:17Z",
+          "url": "https://youtube.com/shorts/cegt6lSzARQ",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "משוואה ריבועית: פירוק לגורמים",
+      "ready": true
+    },
+    "math/u01-e08": {
+      "platforms": {},
+      "title": "נוסחת השורשים",
+      "ready": true,
+      "replaces_youtube": {
+        "id": "MySEqzQiA6g",
+        "url": "https://youtube.com/shorts/MySEqzQiA6g",
+        "action": "set private after the new version is uploaded",
+        "owner": "2026-12-01"
+      }
+    },
+    "math/u01-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-02",
+          "at": "2026-12-02T07:53:32Z",
+          "url": "https://youtube.com/shorts/_uUEMsFDvpk",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "דיסקרימיננטה: כמה פתרונות",
+      "ready": true
     }
-   },
-   "title": "מערכת שתי משוואות ליניאריות",
-   "ready": true
-  },
-  "math/u01-e05": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-12-01",
-     "at": "2026-12-01T09:17:26Z",
-     "url": "https://youtube.com/shorts/29xazG9PUQc",
-     "note": "uploaded by the cloud workflow; a duplicate private upload (hk9_Dh1UQ4w, 12:08Z) is kept private and not used"
-    }
-   },
-   "title": "בעיה מילולית עם שני נעלמים",
-   "ready": true
-  },
-  "math/u01-e06": {
-   "platforms": {
-    "youtube": {
-     "status": "uploaded",
-     "date": "2026-12-01",
-     "at": "2026-12-01T13:35:17Z",
-     "url": "https://youtube.com/shorts/cegt6lSzARQ",
-     "note": "uploaded by the cloud workflow"
-    }
-   },
-   "title": "משוואה ריבועית: פירוק לגורמים",
-   "ready": true
-  },
-  "math/u01-e08": {
-   "platforms": {},
-   "title": "נוסחת השורשים",
-   "ready": true,
-   "replaces_youtube": {
-    "id": "MySEqzQiA6g",
-    "url": "https://youtube.com/shorts/MySEqzQiA6g",
-    "action": "set private after the new version is uploaded",
-    "owner": "2026-12-01"
-   }
   }
- }
 }
