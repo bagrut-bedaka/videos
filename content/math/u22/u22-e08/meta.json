@@ -4,7 +4,7 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "קיצון עם פרמטר",
+ "title": "אינטגרל של 1/(ax+b)²",
  "levels": {
   "4": [
    "11"
@@ -13,7 +13,7 @@
    "11"
   ]
  },
- "mikud": "",
+ "mikud": "35472: בשילוב יורד בתשפ\"ז",
  "priority": "normal",
  "off": [],
  "playlists": [

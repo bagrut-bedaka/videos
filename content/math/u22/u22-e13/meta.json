@@ -1,26 +1,22 @@
 {
- "code": "u18-e11",
- "id": "18.11",
+ "code": "u22-e13",
+ "id": "22.13",
  "subject": "math",
- "unit": 18,
+ "unit": 22,
  "type": "lesson",
- "title": "זמן מחצית חיים",
+ "title": "קיצון עם אינטגרל",
  "levels": {
-  "4": [
-   "12"
-  ],
   "5": [
-   "12"
+   "11"
   ]
  },
- "mikud": "",
- "priority": "normal",
- "off": [],
- "playlists": [
-  "math-4-12",
-  "math-5-12"
+ "mikud": "יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:11"
  ],
- "release_tag": "math-u18",
+ "playlists": [],
+ "release_tag": "math-u22",
  "status": "pending",
  "script_score": null,
  "qa": null,

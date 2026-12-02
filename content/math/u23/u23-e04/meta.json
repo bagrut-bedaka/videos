@@ -4,21 +4,21 @@
  "subject": "math",
  "unit": 23,
  "type": "lesson",
- "title": "פונקציה קדומה שעוברת בנקודה",
+ "title": "חקירת פונקציה מעריכית",
  "levels": {
   "4": [
-   "11"
+   "12"
   ],
   "5": [
-   "11"
+   "12"
   ]
  },
- "mikud": "35472: יורד בתשפ\"ז",
+ "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-11",
-  "math-5-11"
+  "math-4-12",
+  "math-5-12"
  ],
  "release_tag": "math-u23",
  "status": "pending",

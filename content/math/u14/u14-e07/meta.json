@@ -4,11 +4,8 @@
  "subject": "math",
  "unit": 14,
  "type": "lesson",
- "title": "פירמידה שאינה ישרה",
+ "title": "פירמידה: אנך למישור וגובה",
  "levels": {
-  "3": [
-   "12"
-  ],
   "4": [
    "12"
   ],
@@ -20,7 +17,6 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-12",
   "math-4-12",
   "math-5-12"
  ],

@@ -4,23 +4,17 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "ארבעת השלבים של בעיית קיצון",
+ "title": "פונקציה צוברת שטח",
  "levels": {
-  "4": [
-   "10",
-   "11"
-  ],
   "5": [
-   "10"
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-10",
-  "math-4-11",
-  "math-5-10"
+  "math-5-11"
  ],
  "release_tag": "math-u22",
  "status": "pending",

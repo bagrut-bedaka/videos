@@ -1,0 +1,12 @@
+{
+ "schema": 2,
+ "total": 100.0,
+ "raw": 100.0,
+ "failed": [],
+ "verdict": "PASS",
+ "script_sha": "1f0efb695a4606eb422f1dc606a5ecef6e97a4073d2c80f4f8f57a2d5f160674",
+ "grammar_ok": true,
+ "grammar_reason": "",
+ "rebound_from": "3a5425033210715c212db5148799e0e117d8c4abdb527fcd7b109164c3a26820",
+ "rebound_note": "1.7/1.8 swap 2026-12-01: only the id field of script.json changed (1.8 -> 1.7); text identical, score and grammar review carry over"
+}

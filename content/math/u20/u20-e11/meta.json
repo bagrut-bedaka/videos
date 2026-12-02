@@ -1,12 +1,16 @@
 {
- "code": "u21-e16",
- "id": "21.16",
+ "code": "u20-e11",
+ "id": "20.11",
  "subject": "math",
- "unit": 21,
+ "unit": 20,
  "type": "lesson",
- "title": "נגזרת שנייה, קעירות ונקודת פיתול",
+ "title": "חקירת פונקציה רציונלית",
  "levels": {
+  "4": [
+   "11"
+  ],
   "5": [
+   "10",
    "11"
   ]
  },
@@ -14,9 +18,11 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-4-11",
+  "math-5-10",
   "math-5-11"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u20",
  "status": "pending",
  "script_score": null,
  "qa": null,

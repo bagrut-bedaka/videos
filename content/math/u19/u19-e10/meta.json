@@ -1,28 +1,22 @@
 {
- "code": "u21-e11",
- "id": "21.11",
+ "code": "u19-e10",
+ "id": "19.10",
  "subject": "math",
- "unit": 21,
+ "unit": 19,
  "type": "lesson",
- "title": "חקירה מלאה של פונקציה רציונלית",
+ "title": "a^x ו־log בכל בסיס",
  "levels": {
-  "4": [
-   "11"
-  ],
   "5": [
-   "10",
-   "11"
+   "12"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-11",
-  "math-5-10",
-  "math-5-11"
+  "math-5-12"
  ],
- "release_tag": "math-u21",
+ "release_tag": "math-u19",
  "status": "pending",
  "script_score": null,
  "qa": null,
