@@ -141,7 +141,15 @@
       }
     },
     "math/u01-e07": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-02",
+          "at": "2026-12-02T15:32:01Z",
+          "url": "https://youtube.com/shorts/mL-5kXlf-5s",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
       "title": "דיסקרימיננטה: כמה פתרונות",
       "ready": true,
       "replaces_youtube": {
