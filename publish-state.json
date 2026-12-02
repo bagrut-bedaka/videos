@@ -122,26 +122,26 @@
       "ready": true
     },
     "math/u01-e08": {
+      "platforms": {},
+      "title": "נוסחת השורשים",
+      "ready": true,
+      "replaces_youtube": {
+        "id": "fSl3dv6lD_Y",
+        "url": "https://youtube.com/shorts/fSl3dv6lD_Y",
+        "action": "set private; re-uploaded after new 1.7 to keep channel order",
+        "owner": "2026-12-02"
+      }
+    },
+    "math/u01-e07": {
       "platforms": {
         "youtube": {
           "status": "uploaded",
           "date": "2026-12-02",
-          "at": "2026-12-02T07:54:13Z",
-          "url": "https://youtube.com/shorts/fSl3dv6lD_Y",
+          "at": "2026-12-02T15:32:01Z",
+          "url": "https://youtube.com/shorts/mL-5kXlf-5s",
           "note": "uploaded by the cloud workflow"
         }
       },
-      "title": "נוסחת השורשים",
-      "ready": true,
-      "replaces_youtube": {
-        "id": "MySEqzQiA6g",
-        "url": "https://youtube.com/shorts/MySEqzQiA6g",
-        "action": "set private after the new version is uploaded",
-        "owner": "2026-12-01"
-      }
-    },
-    "math/u01-e07": {
-      "platforms": {},
       "title": "דיסקרימיננטה: כמה פתרונות",
       "ready": true,
       "replaces_youtube": {
