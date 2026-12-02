@@ -60,7 +60,13 @@
   "problems": []
  },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "id": "_uUEMsFDvpk",
+  "url": "https://youtube.com/shorts/_uUEMsFDvpk",
+  "privacy": "private",
+  "updated_at": "2026-12-02T18:34:35Z",
+  "uploaded_at": null
+ },
  "instagram": null,
  "tiktok": null,
  "release": {
