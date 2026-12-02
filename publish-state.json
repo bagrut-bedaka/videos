@@ -152,15 +152,17 @@
       }
     },
     "math/u01-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-02",
+          "at": "2026-12-02T18:55:39Z",
+          "url": "https://youtube.com/shorts/QOUp6l2r7MM",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
       "title": "בעיה מילולית שמובילה למשוואה ריבועית",
-      "ready": true,
-      "replaces_youtube": {
-        "id": "QOUp6l2r7MM",
-        "url": "https://youtube.com/shorts/QOUp6l2r7MM",
-        "action": "set private; re-uploaded after new 1.7 to keep channel order",
-        "owner": "2026-12-02"
-      }
+      "ready": true
     }
   }
 }
