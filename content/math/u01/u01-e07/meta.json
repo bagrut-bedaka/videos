@@ -25,15 +25,15 @@
  "script_score": {
   "total": 100.0,
   "pass": true,
-  "script_sha": "1f0efb695a4606eb422f1dc606a5ecef6e97a4073d2c80f4f8f57a2d5f160674",
-  "rubric_version": 1
+  "script_sha": "2661e74bd1ba611923b7dc02b5ce34778ad64290929f304031d5cd5b50599f65",
+  "rubric_version": 4
  },
  "qa": {
   "pass": true,
-  "final_sha256": "72d6da3c6e1eb1b6d480e230d9b135bfc7e5b1ff8571189c7925c345ca27702d",
-  "script_sha": "1f0efb695a4606eb422f1dc606a5ecef6e97a4073d2c80f4f8f57a2d5f160674",
-  "timing_sha": "4daba810e75c63e90b3afaedbc9d7ce6c49036ba8d56fd39508cdde24cb7bf0d",
-  "scene_sha": "fdf33341af36eb6b716322c283405a17eeaed2969d6c7e144b3d8c9f53f24a56",
+  "final_sha256": "1ff72979968bcdcfd0c85494b0c9c0af7877af4a2d7a16a2485658de25d1cf7e",
+  "script_sha": "2661e74bd1ba611923b7dc02b5ce34778ad64290929f304031d5cd5b50599f65",
+  "timing_sha": "951cc22a58cec2414f768e299e35a85e9b8d365f45297c798fde0874dd1b1789",
+  "scene_sha": "04301487fcf48254eb58ff74b75d5e070bd0e71809fa0154e4dddc43067a903f",
   "checks": {
    "safezone": true,
    "cover_3x4": true,
@@ -49,12 +49,13 @@
    "side_cards": true,
    "word_load": true,
    "motion": true,
+   "equation_set": true,
    "math_verify": true,
    "audio": true
   },
   "warnings": [
-   "1 card(s) above 3 words/s",
-   "no meaningful change for more than 4s: [(4.64, 27.06)]"
+   "6 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(6.31, 10.23), (5.6, 27.8)]"
   ],
   "problems": []
  },
