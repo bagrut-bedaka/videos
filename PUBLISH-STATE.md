@@ -13,3 +13,4 @@
 | `math/u01-e06` | משוואה ריבועית: פירוק לגורמים | [✅](https://youtube.com/shorts/cegt6lSzARQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e07` | דיסקרימיננטה: כמה פתרונות | [✅](https://youtube.com/shorts/mL-5kXlf-5s) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e08` | נוסחת השורשים | [✅](https://youtube.com/shorts/fSl3dv6lD_Y) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e09` | בעיה מילולית שמובילה למשוואה ריבועית | [✅](https://youtube.com/shorts/QOUp6l2r7MM) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

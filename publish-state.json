@@ -158,6 +158,19 @@
         "action": "set private after the new version is uploaded",
         "owner": "2026-12-02"
       }
+    },
+    "math/u01-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-02",
+          "at": "2026-12-02T18:55:39Z",
+          "url": "https://youtube.com/shorts/QOUp6l2r7MM",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "בעיה מילולית שמובילה למשוואה ריבועית",
+      "ready": true
     }
   }
 }
