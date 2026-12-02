@@ -122,7 +122,15 @@
       "ready": true
     },
     "math/u01-e08": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-02",
+          "at": "2026-12-02T19:58:30Z",
+          "url": "https://youtube.com/shorts/x4SoMOqGDXY",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
       "title": "נוסחת השורשים",
       "ready": true,
       "replaces_youtube": {
