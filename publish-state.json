@@ -122,22 +122,14 @@
       "ready": true
     },
     "math/u01-e08": {
-      "platforms": {
-        "youtube": {
-          "status": "uploaded",
-          "date": "2026-12-02",
-          "at": "2026-12-02T07:54:13Z",
-          "url": "https://youtube.com/shorts/fSl3dv6lD_Y",
-          "note": "uploaded by the cloud workflow"
-        }
-      },
+      "platforms": {},
       "title": "נוסחת השורשים",
       "ready": true,
       "replaces_youtube": {
-        "id": "MySEqzQiA6g",
-        "url": "https://youtube.com/shorts/MySEqzQiA6g",
-        "action": "set private after the new version is uploaded",
-        "owner": "2026-12-01"
+        "id": "fSl3dv6lD_Y",
+        "url": "https://youtube.com/shorts/fSl3dv6lD_Y",
+        "action": "set private; re-uploaded after new 1.7 to keep channel order",
+        "owner": "2026-12-02"
       }
     },
     "math/u01-e07": {
