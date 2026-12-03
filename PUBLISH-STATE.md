@@ -14,3 +14,4 @@
 | `math/u01-e07` | דיסקרימיננטה: כמה פתרונות | [✅](https://youtube.com/shorts/mL-5kXlf-5s) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e08` | נוסחת השורשים | [✅](https://youtube.com/shorts/x4SoMOqGDXY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e09` | בעיה מילולית שמובילה למשוואה ריבועית | [✅](https://youtube.com/shorts/vE3b_voQ6uM) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u01-e99` | סיכום: משוואות | [✅](https://youtube.com/shorts/wKcF0EFjcUU) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

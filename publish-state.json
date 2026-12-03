@@ -177,6 +177,19 @@
         "action": "set private; re-uploaded after new 1.7 to keep channel order",
         "owner": "2026-12-02"
       }
+    },
+    "math/u01-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-03",
+          "at": "2026-12-03T16:19:14Z",
+          "url": "https://youtube.com/shorts/wKcF0EFjcUU",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "סיכום: משוואות",
+      "ready": true
     }
   }
 }
