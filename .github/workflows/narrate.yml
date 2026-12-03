@@ -8,14 +8,14 @@ name: Narrate chapter (Gemini voice, Bagrut in a minute)
 # writes voice.wav, timing.json (the shape estimate_timing.py writes, what build_hf.py reads) and metrics.json.
 # Outputs: assets of the Release `narration` of THIS repo, named <code>-voice.wav, <code>-timing.json, <code>-metrics.json, where <code>
 # is the chapter (1.1). NOTHING is committed to git (no wav in git). A failed check publishes only <code>-metrics.json (it holds
-# takes_total, which counts the take against the budget of 3), never the audio; the audio of a failed take is in the run's artifact.
+# takes_total, which counts the take against the budget of 5), never the audio; the audio of a failed take is in the run's artifact.
 # Secrets: GEMINI_API_KEY (ONLY for TTS models, ONLY for narration) and SKILLS_DEPLOY_KEY (read-only deploy key of the private skills
 # repo), the same as voice-ab.yml.
 # dry_run (default true): no Gemini request at all. It checks the script, the voice text after to_spoken, the fixed style against the
 # document, the model names, the budget, the packages and that the key is present (never printed).
 # A real run (dry_run=false) is allowed only from dev, main or the default branch, so that a branch cannot change this file and then
 # spend the key. It refuses when <code> already has assets in the Release, unless retake=true; a retake is a new take (a new Gemini
-# request) counted against the budget of 3 per chapter (the count is read from the published <code>-metrics.json) and overwrites the
+# request) counted against the budget of 5 per chapter (the count is read from the published <code>-metrics.json) and overwrites the
 # assets with --clobber.
 # Launch: GitHub mobile app (Actions > Narrate chapter > Run workflow) or the Actions API. It appears there only once this file is on
 # the default branch of the repo.
@@ -34,12 +34,12 @@ on:
         type: boolean
         default: true
       retake:
-        description: 'Make a NEW take of a chapter that already has a narration (one more Gemini request, max 3 per chapter; overwrites the assets)'
+        description: 'Make a NEW take of a chapter that already has a narration (one more Gemini request, max 5 per chapter; overwrites the assets)'
         required: true
         type: boolean
         default: false
       owner_extra_take:
-        description: 'Owner approved ONE take above the cap of 3 for this chapter (use only on the owner word; the take is counted as take 3 again)'
+        description: 'Owner approved ONE take above the cap of 5 for this chapter (use only on the owner word; the take is counted as take 5 again)'
         required: false
         type: boolean
         default: false
@@ -132,7 +132,7 @@ jobs:
           prior=0
           if echo "$assets" | grep -Fxq -e "${CHAPTER}-voice.wav" -e "${CHAPTER}-timing.json" -e "${CHAPTER}-metrics.json"; then
             if [ "$RETAKE" != "true" ]; then
-              echo "Chapter $CHAPTER already has a narration in the Release 'narration'. Run again with retake=true for a new take (one more request, max 3)."
+              echo "Chapter $CHAPTER already has a narration in the Release 'narration'. Run again with retake=true for a new take (one more request, max 5)."
               exit 1
             fi
             prior=1
@@ -143,12 +143,12 @@ jobs:
             fi
           fi
           echo "$prior" | grep -Eq '^[0-9]+$' || { echo "bad takes_total in the published metrics: $prior"; exit 1; }
-          if [ "$prior" -ge 3 ] && [ "$EXTRA" = "true" ] && [ "$RETAKE" = "true" ]; then
-            echo "Owner-approved extra take for $CHAPTER (prior takes $prior, counted as 2 so the run may proceed)"
-            prior=2
+          if [ "$prior" -ge 5 ] && [ "$EXTRA" = "true" ] && [ "$RETAKE" = "true" ]; then
+            echo "Owner-approved extra take for $CHAPTER (prior takes $prior, counted as 4 so the run may proceed)"
+            prior=4
           fi
-          if [ "$prior" -ge 3 ]; then
-            echo "Chapter $CHAPTER already used $prior takes (max 3 per chapter). No request will be made."
+          if [ "$prior" -ge 5 ]; then
+            echo "Chapter $CHAPTER already used $prior takes (max 5 per chapter). No request will be made."
             exit 1
           fi
           echo "takes so far: $prior"
