@@ -22,11 +22,7 @@
  ],
  "release_tag": "math-u01",
  "status": "ready",
- "script_score": {
-  "total": 100.0,
-  "pass": true,
-  "script_sha": "59eb9699d66cbfd8a5d610d7a4c081e5c02f95f401cbd30513a2c2c25b2331d3"
- },
+ "script_score": null,
  "qa": {
   "pass": true,
   "final_sha256": "93406cb6875107f409cfe1e6f9051e406ac8b428c4e8c42f879af328566e1a9d",
@@ -62,11 +58,11 @@
  "tiktok": null,
  "release": {
   "tag": "math-u01",
-  "asset": "u01-e09.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e09.mp4",
-  "version": 1,
-  "bytes": 28109225,
-  "sha256": "93406cb6875107f409cfe1e6f9051e406ac8b428c4e8c42f879af328566e1a9d"
+  "asset": "u01-e09-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e09-v2.mp4",
+  "version": 2,
+  "bytes": 33952107,
+  "sha256": "8e9dd4097a356fd5cd78c4db82e1831dd0b1cf4240ff42eb91169498e2c7ac58"
  },
  "published": null,
  "social": []
