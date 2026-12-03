@@ -1,35 +1,63 @@
 {
-  "code": "u02-e01",
-  "id": "2.1",
-  "subject": "math",
-  "unit": 2,
-  "type": "lesson",
-  "title": "אחוזים: חלק, שלם ושינוי",
-  "levels": {
-    "3": [
-      "10"
-    ]
+ "code": "u02-e01",
+ "id": "2.1",
+ "subject": "math",
+ "unit": 2,
+ "type": "lesson",
+ "title": "אחוזים: חלק, שלם ושינוי",
+ "levels": {
+  "3": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-3-10"
+ ],
+ "release_tag": "math-u02",
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "1fdcc9b3492ab5c27ee80a205b91bbf0a3bb167755ef24d02d54cfe27d0b3dc7",
+  "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
+  "timing_sha": "15d2558c636720b650cb6bd2191a8cab64f9c789991aad95ae498f98b8f0ef07",
+  "scene_sha": "5de826f79d4cd28d455b1a529f7399d0f5923c80cea4dd975a09ccdd5f3309a6",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
   },
-  "mikud": "",
-  "priority": "normal",
-  "off": [],
-  "playlists": [
-    "math-3-10"
+  "warnings": [
+   "no meaningful change for more than 4s: [(5.86, 7.54), (7.83, 14.0)]"
   ],
-  "release_tag": "math-u02",
-  "status": "in_progress",
-  "script_score": {
-    "total": 100.0,
-    "pass": true,
-    "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
-    "rubric_version": 4
-  },
-  "qa": null,
-  "source_check": null,
-  "youtube": null,
-  "instagram": null,
-  "tiktok": null,
-  "release": null,
-  "published": null,
-  "replaces_unreleased_build": true
+  "problems": []
+ },
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null,
+ "replaces_unreleased_build": true
 }
