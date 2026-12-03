@@ -160,7 +160,15 @@
       }
     },
     "math/u01-e09": {
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-03",
+          "at": "2026-12-03T16:18:09Z",
+          "url": "https://youtube.com/shorts/vE3b_voQ6uM",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
       "title": "בעיה מילולית שמובילה למשוואה ריבועית",
       "ready": true,
       "replaces_youtube": {
