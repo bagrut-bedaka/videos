@@ -4,21 +4,17 @@
  "subject": "math",
  "unit": 23,
  "type": "lesson",
- "title": "שטח בין שני גרפים",
+ "title": "פונקציות עם פרמטר",
  "levels": {
-  "4": [
-   "11"
-  ],
   "5": [
-   "11"
+   "12"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-11",
-  "math-5-11"
+  "math-5-12"
  ],
  "release_tag": "math-u23",
  "status": "pending",

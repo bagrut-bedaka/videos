@@ -4,13 +4,13 @@
  "subject": "math",
  "unit": 20,
  "type": "summary",
- "title": "סיכום: חדו\"א של מעריכיות ולוגריתמים",
+ "title": "סיכום: נגזרות וחקירת פונקציה",
  "levels": {
   "4": [
    "12"
   ],
   "5": [
-   "12"
+   "11"
   ]
  },
  "mikud": "",
@@ -18,7 +18,7 @@
  "off": [],
  "playlists": [
   "math-4-12",
-  "math-5-12"
+  "math-5-11"
  ],
  "release_tag": "math-u20",
  "status": "pending",

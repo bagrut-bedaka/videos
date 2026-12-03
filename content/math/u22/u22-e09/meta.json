@@ -4,22 +4,18 @@
  "subject": "math",
  "unit": 22,
  "type": "lesson",
- "title": "קיצון בבעיות כלכליות ובגופים",
+ "title": "אינטגרל של פונקציה מורכבת",
  "levels": {
-  "4": [
-   "11"
-  ],
   "5": [
    "11"
   ]
  },
- "mikud": "4, 5: יורד בתשפ\"ז",
- "priority": "low",
- "off": [
-  "4:11",
-  "5:11"
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
  ],
- "playlists": [],
  "release_tag": "math-u22",
  "status": "pending",
  "script_score": null,

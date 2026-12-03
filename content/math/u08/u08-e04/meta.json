@@ -4,9 +4,15 @@
  "subject": "math",
  "unit": 8,
  "type": "lesson",
- "title": "השטח הגדול ביותר בהיקף נתון",
+ "title": "משפט פיתגורס ואלכסונים",
  "levels": {
   "3": [
+   "10"
+  ],
+  "4": [
+   "10"
+  ],
+  "5": [
    "10"
   ]
  },
@@ -14,7 +20,9 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-10"
+  "math-3-10",
+  "math-4-10",
+  "math-5-10"
  ],
  "release_tag": "math-u08",
  "status": "pending",

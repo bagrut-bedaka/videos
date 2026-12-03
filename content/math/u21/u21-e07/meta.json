@@ -4,21 +4,17 @@
  "subject": "math",
  "unit": 21,
  "type": "lesson",
- "title": "נגזרת של מנה",
+ "title": "קיצון בתוך מעגל",
  "levels": {
-  "4": [
-   "11"
-  ],
   "5": [
-   "10"
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-11",
-  "math-5-10"
+  "math-5-11"
  ],
  "release_tag": "math-u21",
  "status": "pending",

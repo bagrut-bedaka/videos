@@ -4,12 +4,9 @@
  "subject": "math",
  "unit": 14,
  "type": "lesson",
- "title": "ישר מאונך למישור וגובה בפירמידה",
+ "title": "מה קורה לנפח כשמשנים ממד",
  "levels": {
-  "4": [
-   "12"
-  ],
-  "5": [
+  "3": [
    "12"
   ]
  },
@@ -17,8 +14,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12",
-  "math-5-12"
+  "math-3-12"
  ],
  "release_tag": "math-u14",
  "status": "pending",

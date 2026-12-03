@@ -4,18 +4,22 @@
  "subject": "math",
  "unit": 23,
  "type": "lesson",
- "title": "אינטגרל של שורש",
+ "title": "שטחים: חזקה ולוגריתם",
  "levels": {
+  "4": [
+   "12"
+  ],
   "5": [
-   "11"
+   "12"
   ]
  },
- "mikud": "יורד בתשפ\"ז",
- "priority": "low",
- "off": [
-  "5:11"
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12",
+  "math-5-12"
  ],
- "playlists": [],
  "release_tag": "math-u23",
  "status": "pending",
  "script_score": null,

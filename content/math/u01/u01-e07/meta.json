@@ -4,11 +4,8 @@
  "subject": "math",
  "unit": 1,
  "type": "lesson",
- "title": "נוסחת השורשים",
+ "title": "דיסקרימיננטה: כמה פתרונות",
  "levels": {
-  "3": [
-   "12"
-  ],
   "4": [
    "10"
   ],
@@ -20,18 +17,75 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-12",
   "math-4-10",
   "math-5-10"
  ],
  "release_tag": "math-u01",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "2661e74bd1ba611923b7dc02b5ce34778ad64290929f304031d5cd5b50599f65",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "1ff72979968bcdcfd0c85494b0c9c0af7877af4a2d7a16a2485658de25d1cf7e",
+  "script_sha": "2661e74bd1ba611923b7dc02b5ce34778ad64290929f304031d5cd5b50599f65",
+  "timing_sha": "951cc22a58cec2414f768e299e35a85e9b8d365f45297c798fde0874dd1b1789",
+  "scene_sha": "04301487fcf48254eb58ff74b75d5e070bd0e71809fa0154e4dddc43067a903f",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "equation_set": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "6 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(6.31, 10.23), (5.6, 27.8)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/mL-5kXlf-5s",
+  "id": "mL-5kXlf-5s",
+  "uploaded_at": "2026-12-02T15:32:01Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u01",
+  "asset": "u01-e07-v5.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u01/u01-e07-v5.mp4",
+  "version": 5,
+  "bytes": 32909571,
+  "sha256": "1ff72979968bcdcfd0c85494b0c9c0af7877af4a2d7a16a2485658de25d1cf7e"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/_uUEMsFDvpk",
+   "note": ""
+  },
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/mL-5kXlf-5s",
+   "note": ""
+  }
+ ]
 }

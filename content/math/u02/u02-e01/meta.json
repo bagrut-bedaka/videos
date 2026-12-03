@@ -1,29 +1,35 @@
 {
- "code": "u02-e01",
- "id": "2.1",
- "subject": "math",
- "unit": 2,
- "type": "lesson",
- "title": "אחוזים: חלק, שלם ושינוי",
- "levels": {
-  "3": [
-   "10"
-  ]
- },
- "mikud": "",
- "priority": "normal",
- "off": [],
- "playlists": [
-  "math-3-10"
- ],
- "release_tag": "math-u02",
- "status": "pending",
- "script_score": null,
- "qa": null,
- "source_check": null,
- "youtube": null,
- "instagram": null,
- "tiktok": null,
- "release": null,
- "published": null
+  "code": "u02-e01",
+  "id": "2.1",
+  "subject": "math",
+  "unit": 2,
+  "type": "lesson",
+  "title": "אחוזים: חלק, שלם ושינוי",
+  "levels": {
+    "3": [
+      "10"
+    ]
+  },
+  "mikud": "",
+  "priority": "normal",
+  "off": [],
+  "playlists": [
+    "math-3-10"
+  ],
+  "release_tag": "math-u02",
+  "status": "in_progress",
+  "script_score": {
+    "total": 100.0,
+    "pass": true,
+    "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
+    "rubric_version": 4
+  },
+  "qa": null,
+  "source_check": null,
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null,
+  "release": null,
+  "published": null,
+  "replaces_unreleased_build": true
 }

@@ -4,17 +4,25 @@
  "subject": "math",
  "unit": 19,
  "type": "lesson",
- "title": "הזזות של גרף מעריכי ולוגריתמי",
+ "title": "מתי נגיע לערך מסוים",
  "levels": {
+  "3": [
+   "11"
+  ],
   "4": [
+   "12"
+  ],
+  "5": [
    "12"
   ]
  },
- "mikud": "",
+ "mikud": "3: בטבלה או בניסוי, בלי לוגריתם",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12"
+  "math-3-11",
+  "math-4-12",
+  "math-5-12"
  ],
  "release_tag": "math-u19",
  "status": "pending",
