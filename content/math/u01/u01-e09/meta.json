@@ -22,11 +22,7 @@
  ],
  "release_tag": "math-u01",
  "status": "ready",
- "script_score": {
-  "total": 100.0,
-  "pass": true,
-  "script_sha": "59eb9699d66cbfd8a5d610d7a4c081e5c02f95f401cbd30513a2c2c25b2331d3"
- },
+ "script_score": null,
  "qa": {
   "pass": true,
   "final_sha256": "93406cb6875107f409cfe1e6f9051e406ac8b428c4e8c42f879af328566e1a9d",
