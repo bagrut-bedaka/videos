@@ -15,6 +15,7 @@
 | `math/u01-e08` | נוסחת השורשים | [✅](https://youtube.com/shorts/x4SoMOqGDXY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e09` | בעיה מילולית שמובילה למשוואה ריבועית | [✅](https://youtube.com/shorts/vE3b_voQ6uM) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e99` | סיכום: משוואות | [✅](https://youtube.com/shorts/wKcF0EFjcUU) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u02-e00` | פתיח: אחוזים ומודלים קוויים | [staged](https://youtube.com/shorts/G0vabp0RJzA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e00` | פתיח: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/G0vabp0RJzA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e01` | אחוזים: חלק, שלם ושינוי | [staged](https://youtube.com/shorts/l51EVXDPSBE) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u02-e03` | יחס, פרופורציה וקנה מידה | [staged](https://youtube.com/shorts/O2oi94ipSwA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e04` | המרת יחידות: אורך, שטח ונפח | [staged](https://youtube.com/shorts/QeAPzNelTNA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
