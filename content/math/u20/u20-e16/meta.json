@@ -1,0 +1,29 @@
+{
+ "code": "u20-e16",
+ "id": "20.16",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "נגזרת שנייה וקעירות",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-11"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

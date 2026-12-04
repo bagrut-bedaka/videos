@@ -1,0 +1,29 @@
+{
+ "code": "u22-e12",
+ "id": "22.12",
+ "subject": "math",
+ "unit": 22,
+ "type": "lesson",
+ "title": "נפח גוף סיבוב",
+ "levels": {
+  "5": [
+   "11"
+  ]
+ },
+ "mikud": "יורד בתשפ\"ז",
+ "priority": "low",
+ "off": [
+  "5:11"
+ ],
+ "playlists": [],
+ "release_tag": "math-u22",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

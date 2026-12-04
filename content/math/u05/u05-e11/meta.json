@@ -4,11 +4,8 @@
  "subject": "math",
  "unit": 5,
  "type": "lesson",
- "title": "טווח וסטיית תקן",
+ "title": "שונות",
  "levels": {
-  "3": [
-   "11"
-  ],
   "4": [
    "10"
   ]
@@ -17,7 +14,6 @@
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-11",
   "math-4-10"
  ],
  "release_tag": "math-u05",

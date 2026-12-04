@@ -1,0 +1,29 @@
+{
+ "code": "u19-e09",
+ "id": "19.9",
+ "subject": "math",
+ "unit": 19,
+ "type": "lesson",
+ "title": "הזזות גרף: חזקה ולוגריתם",
+ "levels": {
+  "4": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-12"
+ ],
+ "release_tag": "math-u19",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

@@ -1,0 +1,29 @@
+{
+ "code": "u19-e10",
+ "id": "19.10",
+ "subject": "math",
+ "unit": 19,
+ "type": "lesson",
+ "title": "a^x ו־log בכל בסיס",
+ "levels": {
+  "5": [
+   "12"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-12"
+ ],
+ "release_tag": "math-u19",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

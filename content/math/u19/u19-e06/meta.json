@@ -4,17 +4,17 @@
  "subject": "math",
  "unit": 19,
  "type": "lesson",
- "title": "אי־שוויונות מעריכיים ולוגריתמיים",
+ "title": "צעדי זמן שאינם שנה",
  "levels": {
-  "4": [
-   "12"
+  "3": [
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-4-12"
+  "math-3-11"
  ],
  "release_tag": "math-u19",
  "status": "pending",

@@ -1,0 +1,29 @@
+{
+ "code": "u20-e15",
+ "id": "20.15",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "חקירה איכותית בלי חישוב",
+ "levels": {
+  "5": [
+   "10"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-5-10"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}

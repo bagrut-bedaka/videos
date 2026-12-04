@@ -4,7 +4,7 @@
  "subject": "math",
  "unit": 2,
  "type": "lesson",
- "title": "קריאת גרף: נקודות, עלייה וירידה",
+ "title": "קריאת גרף: עלייה וירידה",
  "levels": {
   "3": [
    "10"
@@ -17,13 +17,53 @@
   "math-3-10"
  ],
  "release_tag": "math-u02",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "script_sha": "62b672e77fa0bad972fa53fd0b280105a200b6b5a2a196704230389a7e1ed551",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "cb36020d3816038bc49bb3de2be80fbe4776efa9eb83a1f8e260b08419382aa3",
+  "script_sha": "62b672e77fa0bad972fa53fd0b280105a200b6b5a2a196704230389a7e1ed551",
+  "timing_sha": "473f44f2932b68e2468b1a401159ed7e09c7a0163a4a46916573ffdb77b8357a",
+  "scene_sha": "c430537deb18130cce94765c8df1304910a2151c2a6f7469c761c39b98eff132",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(5.8, 2.26), (5.78, 8.06), (4.0, 13.84), (7.29, 22.42)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u02",
+  "asset": "u02-e07.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u02/u02-e07.mp4",
+  "version": 1,
+  "bytes": 34269652,
+  "sha256": "cb36020d3816038bc49bb3de2be80fbe4776efa9eb83a1f8e260b08419382aa3"
+ },
  "published": null
 }

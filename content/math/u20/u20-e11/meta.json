@@ -1,0 +1,35 @@
+{
+ "code": "u20-e11",
+ "id": "20.11",
+ "subject": "math",
+ "unit": 20,
+ "type": "lesson",
+ "title": "חקירת פונקציה רציונלית",
+ "levels": {
+  "4": [
+   "11"
+  ],
+  "5": [
+   "10",
+   "11"
+  ]
+ },
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [
+  "math-4-11",
+  "math-5-10",
+  "math-5-11"
+ ],
+ "release_tag": "math-u20",
+ "status": "pending",
+ "script_score": null,
+ "qa": null,
+ "source_check": null,
+ "youtube": null,
+ "instagram": null,
+ "tiktok": null,
+ "release": null,
+ "published": null
+}
