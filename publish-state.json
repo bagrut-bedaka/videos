@@ -207,12 +207,11 @@
     "math/u02-e01": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-04",
-          "at": "2026-12-04T10:13:04Z",
-          "id": "l51EVXDPSBE",
+          "at": "2026-12-04T17:01:42Z",
           "url": "https://youtube.com/shorts/l51EVXDPSBE",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "אחוזים: חלק, שלם ושינוי",
@@ -244,6 +243,20 @@
         }
       },
       "title": "המרת יחידות: אורך, שטח ונפח",
+      "ready": true
+    },
+    "math/u02-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T17:01:46Z",
+          "id": "gBGd2c__Usw",
+          "url": "https://youtube.com/shorts/gBGd2c__Usw",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מבעיה מילולית לביטוי אלגברי",
       "ready": true
     }
   }
