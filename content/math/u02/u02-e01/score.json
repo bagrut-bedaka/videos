@@ -1,1 +1,1 @@
-{"schema": 3, "rubric": 4, "pass_min": 97.0, "total": 100.0, "raw": 100.0, "failed": [], "verdict": "PASS", "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f", "grammar_ok": true, "grammar_reason": ""}
+{"schema": 3, "rubric": 3, "pass_min": 97.0, "total": 98.0, "raw": 98.0, "failed": [], "verdict": "PASS", "script_sha": "daf20e08bdf04014e51c2eef453cca8dd65c500ac10595965104a0e719181b57", "grammar_ok": true, "grammar_reason": ""}
