@@ -190,6 +190,61 @@
       },
       "title": "סיכום: משוואות",
       "ready": true
+    },
+    "math/u02-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-04",
+          "at": "2026-12-04T15:04:42Z",
+          "url": "https://youtube.com/shorts/G0vabp0RJzA",
+          "note": "staged private earlier, made public by the cloud workflow"
+        }
+      },
+      "title": "פתיח: אחוזים ומודלים קוויים",
+      "ready": true
+    },
+    "math/u02-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T10:13:04Z",
+          "id": "l51EVXDPSBE",
+          "url": "https://youtube.com/shorts/l51EVXDPSBE",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "אחוזים: חלק, שלם ושינוי",
+      "ready": true
+    },
+    "math/u02-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T12:01:02Z",
+          "id": "O2oi94ipSwA",
+          "url": "https://youtube.com/shorts/O2oi94ipSwA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "יחס, פרופורציה וקנה מידה",
+      "ready": true
+    },
+    "math/u02-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T15:04:45Z",
+          "id": "QeAPzNelTNA",
+          "url": "https://youtube.com/shorts/QeAPzNelTNA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "המרת יחידות: אורך, שטח ונפח",
+      "ready": true
     }
   }
 }

@@ -66,5 +66,10 @@
   "sha256": "9803ab98bb6b1072ad919ac995e66bab88c9e76d076e29683b05e11a91331713"
  },
  "published": null,
- "replaces_unreleased_build": true
+ "replaces_unreleased_build": true,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/l51EVXDPSBE",
+  "id": "l51EVXDPSBE",
+  "uploaded_at": "2026-12-04T10:13:04Z"
+ }
 }

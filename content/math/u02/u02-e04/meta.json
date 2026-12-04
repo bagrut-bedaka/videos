@@ -65,5 +65,10 @@
   "bytes": 34881550,
   "sha256": "173bc5a63c44c0e562f6b5a3bf4c1ded7ef8b95bb85469c25fc3d28c382f673c"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/QeAPzNelTNA",
+  "id": "QeAPzNelTNA",
+  "uploaded_at": "2026-12-04T15:04:45Z"
+ }
 }
