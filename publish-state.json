@@ -204,6 +204,20 @@
       },
       "title": "פתיח: אחוזים ומודלים קוויים",
       "ready": true
+    },
+    "math/u02-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T10:13:04Z",
+          "id": "l51EVXDPSBE",
+          "url": "https://youtube.com/shorts/l51EVXDPSBE",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "אחוזים: חלק, שלם ושינוי",
+      "ready": true
     }
   }
 }
