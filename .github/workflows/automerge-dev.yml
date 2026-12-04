@@ -1,8 +1,10 @@
 name: Auto-merge episode PRs into dev
 
 # Owner rule (2026-12-01): no merge approvals. A PR from a claude/* branch of THIS repo into dev is squash-merged by this workflow
-# when (1) it touches only episode data (content/, docs/data/, production/, publish-state.json, PUBLISH-STATE.md) and
-# (2) the same checks as "Check data" pass on the PR head. Anything else (workflows, tools, docs) is left for a human.
+# when (1) it touches only episode data (content/, docs/data/, production/, publish-state.json, PUBLISH-STATE.md), the tools and the viewer
+# site (tools/*.py, docs/ site files, *.md; owner 2026-12-04: script, rule and tool updates must not wait for an approval) and
+# (2) the same checks as "Check data" pass on the PR head, plus a syntax check of the changed python. Anything else (.github/ workflows, which the
+# token may not change, and media) is left for a human. A PR with merge conflicts gets no workflow run from GitHub: merge dev into the branch first.
 # Never targets main (dev -> main stays the per-unit sync).
 on:
   pull_request:
@@ -31,7 +33,7 @@ jobs:
           PR: ${{ github.event.pull_request.number }}
         run: |
           bad=$(gh api "repos/${{ github.repository }}/pulls/$PR/files" --paginate --jq '.[].filename' \
-            | grep -Ev '^(content/|docs/data/|production/|publish-state\.json$|PUBLISH-STATE\.md$)' || true)
+            | grep -Ev '^(content/|docs/data/|production/|publish-state\.json$|PUBLISH-STATE\.md$|tools/[A-Za-z0-9_]+\.py$|docs/[A-Za-z0-9_.-]+\.(js|css|html|md|json|svg|txt)$|[A-Za-z0-9_-]+\.md$)' || true)
           if [ -n "$bad" ]; then echo "Not auto-merging, files outside episode data:"; echo "$bad"; echo "skip=1" >> "$GITHUB_ENV"; fi
       - uses: actions/checkout@v4
         if: env.skip != '1'
@@ -47,6 +49,7 @@ jobs:
           if git ls-files | grep -Ei '\.(mp4|mov|wav|mp3|webm)$'; then echo "media in git"; exit 1; fi
           python tools/build_site_data.py --check
           python tools/validate_content.py
+          python -m py_compile tools/*.py
       - name: Squash-merge into dev
         if: env.skip != '1'
         env:

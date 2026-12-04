@@ -1,0 +1,248 @@
+name: Re-record only the failed lines of a narration (patch take)
+
+# Owner approval 2026-12-04: a failed take is repaired by recording ONLY its incomplete lines in ONE request (skills repo:
+# bagrut-bedaka/hf/narrate_patch.py), splicing them into the failed take, and running the checks of a single run on the WHOLE chapter.
+# It counts as one take and one request (ledger: auto_loop.py record --chapter X). Input base_run = the run id of the failed
+# "Narrate chapter" (or this workflow) run: its artifact narrate-<chapter> (14 days) holds the take as Gemini made it.
+# Outputs: the same Release `narration` assets as narrate.yml. A real run is allowed only from dev, main or the default branch.
+
+on:
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: 'Chapter code, like 2.2'
+        required: true
+        type: string
+      base_run:
+        description: 'Run id of the failed narration run whose take is repaired (the number in its URL)'
+        required: true
+        type: string
+      lines:
+        description: 'Line ids to record again, comma separated (empty = the lines the failed take reports as incomplete)'
+        required: false
+        type: string
+        default: ''
+      dry_run:
+        description: 'Check only: NO Gemini request'
+        required: true
+        type: boolean
+        default: true
+      skills_ref:
+        description: 'Branch of bagrut-bedaka/skills that holds narrate_patch.py and the chapter script'
+        required: true
+        type: string
+        default: 'dev'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: narration
+  cancel-in-progress: false
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      publish: ${{ steps.evaluate.outputs.publish }}
+      passed: ${{ steps.evaluate.outputs.passed }}
+    env:
+      GH_REPO: ${{ github.repository }}
+      CHAPTER: ${{ inputs.chapter }}
+    steps:
+      - name: Check inputs
+        env:
+          SKILLS_REF: ${{ inputs.skills_ref }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          BASE_RUN: ${{ inputs.base_run }}
+          LINES: ${{ inputs.lines }}
+          REF_NAME: ${{ github.ref_name }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          echo "$SKILLS_REF" | grep -Eq '^[A-Za-z0-9._/-]+$' || { echo "bad skills_ref"; exit 1; }
+          echo "$CHAPTER" | grep -Eq '^[0-9]+\.[0-9]+$' || { echo "bad chapter (like 2.2)"; exit 1; }
+          echo "$BASE_RUN" | grep -Eq '^[0-9]+$' || { echo "bad base_run (the numeric run id)"; exit 1; }
+          echo "$LINES" | grep -Eq '^[A-Za-z0-9_,-]*$' || { echo "bad lines"; exit 1; }
+          if [ "$DRY_RUN" != "true" ]; then
+            case "$REF_NAME" in
+              dev|main|"$DEFAULT_BRANCH") ;;
+              *) echo "A real run (dry_run=false) is allowed only from dev, main or $DEFAULT_BRANCH, not from $REF_NAME"; exit 1 ;;
+            esac
+          fi
+
+      - name: Check out skills repo
+        uses: actions/checkout@v4
+        with:
+          repository: bagrut-bedaka/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          ref: ${{ inputs.skills_ref }}
+          path: skills
+
+      - name: The failed take (artifact of the base run)
+        uses: actions/download-artifact@v4
+        with:
+          name: narrate-${{ inputs.chapter }}
+          run-id: ${{ inputs.base_run }}
+          github-token: ${{ github.token }}
+          path: base
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1
+          pip install google-genai numpy soundfile scipy faster-whisper "av==16.0.1"
+
+      - name: Takes so far (from the Release)
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prior=0
+          if gh release view narration >/dev/null 2>&1 && gh release view narration --json assets --jq '.assets[].name' | grep -Fxq "${CHAPTER}-metrics.json"; then
+            mkdir -p prior; gh release download narration --pattern "${CHAPTER}-metrics.json" --dir prior --clobber
+            prior=$(jq -r '.takes_total // 1' "prior/${CHAPTER}-metrics.json")
+          fi
+          echo "$prior" | grep -Eq '^[0-9]+$' || { echo "bad takes_total"; exit 1; }
+          echo "takes so far: $prior"
+          echo "prior=$prior" >> "$GITHUB_OUTPUT"
+
+      - name: Dry run (no Gemini request)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}    # only to report present/missing; never printed
+          PRIOR: ${{ steps.guard.outputs.prior }}
+          LINES: ${{ inputs.lines }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python -u skills/bagrut-bedaka/hf/narrate_patch.py --chapter "$CHAPTER" --base base --lines "$LINES" --prior-takes "$PRIOR" --dry-run --out narrate-dry
+
+      - name: Cache the Whisper model
+        if: ${{ !inputs.dry_run }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-ivrit-large-v3-turbo-ct2
+
+      - name: Patch (ONE Gemini request, only the failed lines)
+        id: narrate
+        if: ${{ !inputs.dry_run }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}    # read from the environment by tts_he.py only; never printed
+          PRIOR: ${{ steps.guard.outputs.prior }}
+          LINES: ${{ inputs.lines }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          rc=0
+          python -u skills/bagrut-bedaka/hf/narrate_patch.py --chapter "$CHAPTER" --base base --lines "$LINES" --spend 1 --prior-takes "$PRIOR" --out narrate-out || rc=$?
+          echo "narrate_patch.py exit code: $rc (0 done, 2 not ready and no request, 3 a blocking check failed, 4 a step failed after the request)"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Decide what to publish and summarize
+        id: evaluate
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          publish=false
+          passed=false
+          if [ -f narrate-out/metrics.json ] && [ "$(jq -r '.request_made // false' narrate-out/metrics.json)" = "true" ]; then
+            publish=true
+            passed=$(jq -r '.passed // false' narrate-out/metrics.json)
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          echo "passed=$passed" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Narration $CHAPTER"
+            if [ -f narrate-out/metrics.json ]; then
+              jq -r '"- passed: \(.passed)  (stage: \(.stage // "-"))",
+                     "- Gemini requests in this run: \(.requests // "-"), takes in total: \(.takes_total)",
+                     "- duration: \(.duration_s // "-") s, words: \(.words // "-"), LUFS: \(.lufs_integrated // "-"), true peak: \(.true_peak_dbtp // "-") dBTP",
+                     "- coverage: \(.coverage_overall // "-"), number and operator words: \(.coverage_math_words // "-"), extra words heard: \(.extra_words_heard // "-")",
+                     "- blocking checks failed: \((.blocking_failed // []) | join(", "))",
+                     "- advisory checks failed: \((.advisory_failed // []) | join(", "))",
+                     "- error: \(.error // "-")"' narrate-out/metrics.json
+            else
+              echo "- no metrics.json: nothing was requested"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the results (artifact, 14 days; never git)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: narrate-${{ inputs.chapter }}
+          path: narrate-out
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Fail the run when the narration did not pass
+        if: ${{ !inputs.dry_run && steps.narrate.outcome == 'success' && steps.narrate.outputs.rc != '0' }}
+        env:
+          RC: ${{ steps.narrate.outputs.rc }}
+        run: |
+          echo "narrate.py exit code $RC: no audio is published (see the summary and the artifact)"
+          exit 1
+
+  publish:
+    needs: narrate
+    # runs even when the narrate job failed after the request, so the take is counted in the published metrics.json
+    if: ${{ always() && !inputs.dry_run && needs.narrate.outputs.publish == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_REPO: ${{ github.repository }}
+      CHAPTER: ${{ inputs.chapter }}
+    steps:
+      - name: Check the branch again
+        env:
+          REF_NAME: ${{ github.ref_name }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          echo "$CHAPTER" | grep -Eq '^[0-9]+\.[0-9]+$' || { echo "bad chapter"; exit 1; }
+          case "$REF_NAME" in
+            dev|main|"$DEFAULT_BRANCH") ;;
+            *) echo "Publishing is allowed only from dev, main or $DEFAULT_BRANCH, not from $REF_NAME"; exit 1 ;;
+          esac
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: narrate-${{ inputs.chapter }}
+          path: out
+
+      - name: Publish to the Release narration
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETAKE: 'true'
+          PASSED: ${{ needs.narrate.outputs.passed }}
+        run: |
+          find out -maxdepth 1 -type f | sort
+          test -f out/metrics.json || { echo "no metrics.json in the artifact"; exit 1; }
+          clobber=""
+          if [ "$RETAKE" = "true" ]; then clobber="--clobber"; fi
+          gh release view narration >/dev/null 2>&1 || gh release create narration --title "Narration (Gemini voice)" \
+            --notes "Real narration of the chapters of Bagrut in a minute (voice 2: Puck, gemini-3.8-flash-tts, style 2.1; docs/NARRATION.md in the skills repo). Assets: <chapter>-voice.wav, <chapter>-timing.json, <chapter>-metrics.json. Not committed to git."
+          mkdir -p pub
+          # the metrics first: it carries takes_total, so a take is counted even if a later upload fails
+          cp out/metrics.json "pub/${CHAPTER}-metrics.json"
+          gh release upload narration "pub/${CHAPTER}-metrics.json" $clobber
+          if [ "$PASSED" = "true" ]; then
+            test -f out/voice.wav && test -f out/timing.json || { echo "voice.wav or timing.json missing from the artifact"; exit 1; }
+            cp out/voice.wav "pub/${CHAPTER}-voice.wav"
+            cp out/timing.json "pub/${CHAPTER}-timing.json"
+            gh release upload narration "pub/${CHAPTER}-voice.wav" "pub/${CHAPTER}-timing.json" $clobber
+          else
+            echo "A blocking check failed: only the metrics were published; the audio stays in the run's artifact (14 days)."
+          fi
+          for n in voice.wav timing.json metrics.json; do
+            [ -f "pub/${CHAPTER}-${n}" ] && echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/narration/${CHAPTER}-${n}" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          exit 0
