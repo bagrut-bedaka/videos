@@ -190,6 +190,20 @@
       },
       "title": "סיכום: משוואות",
       "ready": true
+    },
+    "math/u02-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-04",
+          "at": "2026-12-04T09:06:16Z",
+          "id": "G0vabp0RJzA",
+          "url": "https://youtube.com/shorts/G0vabp0RJzA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פתיח: אחוזים ומודלים קוויים",
+      "ready": true
     }
   }
 }

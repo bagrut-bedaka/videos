@@ -15,3 +15,4 @@
 | `math/u01-e08` | נוסחת השורשים | [✅](https://youtube.com/shorts/x4SoMOqGDXY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e09` | בעיה מילולית שמובילה למשוואה ריבועית | [✅](https://youtube.com/shorts/vE3b_voQ6uM) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e99` | סיכום: משוואות | [✅](https://youtube.com/shorts/wKcF0EFjcUU) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e00` | פתיח: אחוזים ומודלים קוויים | [staged](https://youtube.com/shorts/G0vabp0RJzA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
