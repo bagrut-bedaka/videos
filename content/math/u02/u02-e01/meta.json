@@ -19,17 +19,17 @@
  "release_tag": "math-u02",
  "status": "ready",
  "script_score": {
-  "total": 100.0,
+  "total": 98.0,
   "pass": true,
-  "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
-  "rubric_version": 4
+  "script_sha": "daf20e08bdf04014e51c2eef453cca8dd65c500ac10595965104a0e719181b57",
+  "rubric_version": 3
  },
  "qa": {
   "pass": true,
-  "final_sha256": "f17851dc3f5d729f899cc3754044e7f3a7fd1f0244e4de048d34c4e63e7c0477",
-  "script_sha": "62d853a938239165d0db0971639677ba9a193efa4e67cbfc00b67d4e68a9490f",
-  "timing_sha": "bb7e2ad098e0bef5156c6d0ba4e90b05862e64b611f1e6176cac5444f6df1d9c",
-  "scene_sha": "53ef78be71fc67f0db6434171157803400d6b45efcaacdfeaae474bfd5d71115",
+  "final_sha256": "9803ab98bb6b1072ad919ac995e66bab88c9e76d076e29683b05e11a91331713",
+  "script_sha": "daf20e08bdf04014e51c2eef453cca8dd65c500ac10595965104a0e719181b57",
+  "timing_sha": "fd1b60b120c310aaa4ab15c1452d4218c02f2e47ef2106ce99f9a8efe4d5bc46",
+  "scene_sha": "6d8267adf54e2d9f01706e5beba9f5c16b91ac30da149859c1225365497805e8",
   "checks": {
    "safezone": true,
    "cover_3x4": true,
@@ -49,7 +49,7 @@
    "audio": true
   },
   "warnings": [
-   "no meaningful change for more than 4s: [(4.18, 3.6), (6.75, 11.36), (5.53, 18.11), (5.64, 23.64)]"
+   "no meaningful change for more than 4s: [(4.7, 3.4), (8.24, 8.1), (4.58, 16.34), (6.7, 20.92)]"
   ],
   "problems": []
  },
