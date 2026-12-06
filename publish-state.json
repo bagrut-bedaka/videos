@@ -311,12 +311,11 @@
     "math/u02-e09": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T12:55:24Z",
-          "id": "fGIuxkcU7w4",
+          "at": "2026-12-06T15:39:04Z",
           "url": "https://youtube.com/shorts/fGIuxkcU7w4",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "גרף דרך־זמן: מהירות",
