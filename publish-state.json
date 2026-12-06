@@ -359,6 +359,19 @@
       },
       "title": "נקודת האיזון: חיתוך שני ישרים",
       "ready": true
+    },
+    "math/u02-e13": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-06",
+          "at": "2026-12-06T19:52:58Z",
+          "url": "https://youtube.com/shorts/4XrW0TMe3SQ",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "התאמת גרף לסיפור",
+      "ready": true
     }
   }
 }
