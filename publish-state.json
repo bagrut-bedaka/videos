@@ -285,12 +285,11 @@
     "math/u02-e07": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T10:52:21Z",
-          "id": "-ztwYkfu9hs",
+          "at": "2026-12-06T13:30:57Z",
           "url": "https://youtube.com/shorts/-ztwYkfu9hs",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "קריאת גרף: עלייה וירידה",
