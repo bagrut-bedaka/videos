@@ -29,3 +29,4 @@
 | `math/u02-e11` | השוואה בין שתי תוכניות תשלום | [✅](https://youtube.com/shorts/FK4bwMB4mcg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e12` | נקודת האיזון: חיתוך שני ישרים | [✅](https://youtube.com/shorts/JHqMN3eS-Io) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e13` | התאמת גרף לסיפור | [✅](https://youtube.com/shorts/4XrW0TMe3SQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e14` | קנייה, מכירה ורווח | [staged](https://youtube.com/shorts/hUx6Cx8RQXM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
