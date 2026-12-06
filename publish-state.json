@@ -272,12 +272,11 @@
     "math/u02-e06": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T09:51:56Z",
-          "id": "NPWuFRw5j4o",
+          "at": "2026-12-06T12:26:55Z",
           "url": "https://youtube.com/shorts/NPWuFRw5j4o",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מבעיה מילולית למשוואה",
