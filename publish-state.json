@@ -337,15 +337,28 @@
     "math/u02-e11": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T14:48:15Z",
-          "id": "FK4bwMB4mcg",
+          "at": "2026-12-06T17:44:22Z",
           "url": "https://youtube.com/shorts/FK4bwMB4mcg",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "השוואה בין שתי תוכניות תשלום",
+      "ready": true
+    },
+    "math/u02-e12": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T17:44:26Z",
+          "id": "JHqMN3eS-Io",
+          "url": "https://youtube.com/shorts/JHqMN3eS-Io",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "נקודת האיזון: חיתוך שני ישרים",
       "ready": true
     }
   }
