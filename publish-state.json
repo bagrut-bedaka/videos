@@ -270,6 +270,20 @@
       },
       "title": "הנחה, ייקור ושינוי כפול",
       "ready": true
+    },
+    "math/u02-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T09:51:56Z",
+          "id": "NPWuFRw5j4o",
+          "url": "https://youtube.com/shorts/NPWuFRw5j4o",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מבעיה מילולית למשוואה",
+      "ready": true
     }
   }
 }
