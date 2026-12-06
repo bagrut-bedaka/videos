@@ -17,13 +17,53 @@
   "math-3-10"
  ],
  "release_tag": "math-u02",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "script_sha": "280fc3955960c11b958c4a923c04891d6e5a9b2832215902ba786a351d84bdf8",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "07afd709e0f49170f23111ff35e189db8f452e8e6a5a75d9649bf08cd1628514",
+  "script_sha": "280fc3955960c11b958c4a923c04891d6e5a9b2832215902ba786a351d84bdf8",
+  "timing_sha": "04da5316d60d486b227fbf6925a062b60846445b3b7880bb90258ac0099f7813",
+  "scene_sha": "a47bb1ed39886dad71fa31d60d37e39b232ea75dc330a6fa4eb9b39e81bd190b",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(5.74, 4.26), (4.28, 30.5), (4.24, 43.4)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u02",
+  "asset": "u02-e14.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u02/u02-e14.mp4",
+  "version": 1,
+  "bytes": 34245458,
+  "sha256": "07afd709e0f49170f23111ff35e189db8f452e8e6a5a75d9649bf08cd1628514"
+ },
  "published": null
 }
