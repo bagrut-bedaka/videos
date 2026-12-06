@@ -233,12 +233,11 @@
     "math/u02-e04": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-04",
-          "at": "2026-12-04T15:04:45Z",
-          "id": "QeAPzNelTNA",
+          "status": "uploaded",
+          "date": "2026-12-06",
+          "at": "2026-12-06T10:19:00Z",
           "url": "https://youtube.com/shorts/QeAPzNelTNA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "המרת יחידות: אורך, שטח ונפח",
