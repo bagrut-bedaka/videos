@@ -296,6 +296,20 @@
       },
       "title": "קריאת גרף: עלייה וירידה",
       "ready": true
+    },
+    "math/u02-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T11:47:54Z",
+          "id": "-JXurs2L8CU",
+          "url": "https://youtube.com/shorts/-JXurs2L8CU",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "שיפוע ונקודת התחלה",
+      "ready": true
     }
   }
 }

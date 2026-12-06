@@ -23,3 +23,4 @@
 | `math/u02-e05` | מבעיה מילולית לביטוי אלגברי | [✅](https://youtube.com/shorts/gBGd2c__Usw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e06` | מבעיה מילולית למשוואה | [staged](https://youtube.com/shorts/NPWuFRw5j4o) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u02-e07` | קריאת גרף: עלייה וירידה | [staged](https://youtube.com/shorts/-ztwYkfu9hs) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e08` | שיפוע ונקודת התחלה | [staged](https://youtube.com/shorts/-JXurs2L8CU) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
