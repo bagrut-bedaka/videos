@@ -309,6 +309,20 @@
       },
       "title": "שיפוע ונקודת התחלה",
       "ready": true
+    },
+    "math/u02-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T12:55:24Z",
+          "id": "fGIuxkcU7w4",
+          "url": "https://youtube.com/shorts/fGIuxkcU7w4",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "גרף דרך־זמן: מהירות",
+      "ready": true
     }
   }
 }

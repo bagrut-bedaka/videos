@@ -24,3 +24,4 @@
 | `math/u02-e06` | מבעיה מילולית למשוואה | [✅](https://youtube.com/shorts/NPWuFRw5j4o) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e07` | קריאת גרף: עלייה וירידה | [staged](https://youtube.com/shorts/-ztwYkfu9hs) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u02-e08` | שיפוע ונקודת התחלה | [staged](https://youtube.com/shorts/-JXurs2L8CU) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e09` | גרף דרך־זמן: מהירות | [staged](https://youtube.com/shorts/fGIuxkcU7w4) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
