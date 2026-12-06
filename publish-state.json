@@ -350,12 +350,11 @@
     "math/u02-e12": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T17:44:26Z",
-          "id": "JHqMN3eS-Io",
+          "at": "2026-12-06T18:48:34Z",
           "url": "https://youtube.com/shorts/JHqMN3eS-Io",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "נקודת האיזון: חיתוך שני ישרים",
