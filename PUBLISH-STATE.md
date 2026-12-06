@@ -20,6 +20,6 @@
 | `math/u02-e02` | הנחה, ייקור ושינוי כפול | [✅](https://youtube.com/shorts/RQx-r3ccZ6E) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u02-e03` | יחס, פרופורציה וקנה מידה | [✅](https://youtube.com/shorts/O2oi94ipSwA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e04` | המרת יחידות: אורך, שטח ונפח | [✅](https://youtube.com/shorts/QeAPzNelTNA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u02-e05` | מבעיה מילולית לביטוי אלגברי | [staged](https://youtube.com/shorts/gBGd2c__Usw) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e05` | מבעיה מילולית לביטוי אלגברי | [✅](https://youtube.com/shorts/gBGd2c__Usw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e06` | מבעיה מילולית למשוואה | [staged](https://youtube.com/shorts/NPWuFRw5j4o) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u02-e07` | קריאת גרף: עלייה וירידה | [staged](https://youtube.com/shorts/-ztwYkfu9hs) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
