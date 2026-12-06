@@ -28,3 +28,4 @@
 | `math/u02-e10` | מחיר קבוע או לפי שימוש | [✅](https://youtube.com/shorts/rO7vzvouOKk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e11` | השוואה בין שתי תוכניות תשלום | [✅](https://youtube.com/shorts/FK4bwMB4mcg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e12` | נקודת האיזון: חיתוך שני ישרים | [✅](https://youtube.com/shorts/JHqMN3eS-Io) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e13` | התאמת גרף לסיפור | [✅](https://youtube.com/shorts/4XrW0TMe3SQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
