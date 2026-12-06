@@ -57,6 +57,13 @@
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u02",
+  "asset": "u02-e12.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u02/u02-e12.mp4",
+  "version": 1,
+  "bytes": 34223865,
+  "sha256": "ced82206dd44e89d72be6dab4c0594bf8b779ede24374be2124aec6d77ae5395"
+ },
  "published": null
 }
