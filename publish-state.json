@@ -283,6 +283,20 @@
       },
       "title": "מבעיה מילולית למשוואה",
       "ready": true
+    },
+    "math/u02-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T10:52:21Z",
+          "id": "-ztwYkfu9hs",
+          "url": "https://youtube.com/shorts/-ztwYkfu9hs",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "קריאת גרף: עלייה וירידה",
+      "ready": true
     }
   }
 }
