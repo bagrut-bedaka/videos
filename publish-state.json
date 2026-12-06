@@ -258,6 +258,19 @@
       },
       "title": "מבעיה מילולית לביטוי אלגברי",
       "ready": true
+    },
+    "math/u02-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-06",
+          "at": "2026-12-06T08:12:15Z",
+          "url": "https://youtube.com/shorts/RQx-r3ccZ6E",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "הנחה, ייקור ושינוי כפול",
+      "ready": true
     }
   }
 }
