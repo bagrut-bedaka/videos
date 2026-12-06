@@ -324,12 +324,11 @@
     "math/u02-e10": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T13:59:57Z",
-          "id": "rO7vzvouOKk",
+          "at": "2026-12-06T16:43:21Z",
           "url": "https://youtube.com/shorts/rO7vzvouOKk",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מחיר קבוע או לפי שימוש",
