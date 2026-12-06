@@ -335,6 +335,20 @@
       },
       "title": "מחיר קבוע או לפי שימוש",
       "ready": true
+    },
+    "math/u02-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T14:48:15Z",
+          "id": "FK4bwMB4mcg",
+          "url": "https://youtube.com/shorts/FK4bwMB4mcg",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "השוואה בין שתי תוכניות תשלום",
+      "ready": true
     }
   }
 }
