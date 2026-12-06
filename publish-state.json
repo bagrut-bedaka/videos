@@ -298,12 +298,11 @@
     "math/u02-e08": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-06",
-          "at": "2026-12-06T11:47:54Z",
-          "id": "-JXurs2L8CU",
+          "at": "2026-12-06T14:35:16Z",
           "url": "https://youtube.com/shorts/-JXurs2L8CU",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "שיפוע ונקודת התחלה",
