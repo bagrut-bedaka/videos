@@ -220,12 +220,11 @@
     "math/u02-e03": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-04",
-          "at": "2026-12-04T12:01:02Z",
-          "id": "O2oi94ipSwA",
+          "status": "uploaded",
+          "date": "2026-12-06",
+          "at": "2026-12-06T09:15:02Z",
           "url": "https://youtube.com/shorts/O2oi94ipSwA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "יחס, פרופורציה וקנה מידה",

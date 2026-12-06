@@ -18,6 +18,6 @@
 | `math/u02-e00` | פתיח: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/G0vabp0RJzA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e01` | אחוזים: חלק, שלם ושינוי | [✅](https://youtube.com/shorts/l51EVXDPSBE) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e02` | הנחה, ייקור ושינוי כפול | [✅](https://youtube.com/shorts/RQx-r3ccZ6E) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u02-e03` | יחס, פרופורציה וקנה מידה | [staged](https://youtube.com/shorts/O2oi94ipSwA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e03` | יחס, פרופורציה וקנה מידה | [✅](https://youtube.com/shorts/O2oi94ipSwA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e04` | המרת יחידות: אורך, שטח ונפח | [staged](https://youtube.com/shorts/QeAPzNelTNA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u02-e05` | מבעיה מילולית לביטוי אלגברי | [staged](https://youtube.com/shorts/gBGd2c__Usw) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
