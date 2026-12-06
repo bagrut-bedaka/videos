@@ -322,6 +322,20 @@
       },
       "title": "גרף דרך־זמן: מהירות",
       "ready": true
+    },
+    "math/u02-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-06",
+          "at": "2026-12-06T13:59:57Z",
+          "id": "rO7vzvouOKk",
+          "url": "https://youtube.com/shorts/rO7vzvouOKk",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מחיר קבוע או לפי שימוש",
+      "ready": true
     }
   }
 }
