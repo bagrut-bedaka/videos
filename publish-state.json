@@ -437,6 +437,20 @@
       },
       "title": "פתיח: תכנון לינארי",
       "ready": true
+    },
+    "math/u03-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-07",
+          "at": "2026-12-07T19:11:19Z",
+          "id": "zGi1L2YGJJc",
+          "url": "https://youtube.com/shorts/zGi1L2YGJJc",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "טבלת משאבים",
+      "ready": true
     }
   }
 }

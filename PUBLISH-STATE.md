@@ -34,3 +34,4 @@
 | `math/u02-e16` | מע"מ ומחיר סופי | [✅](https://youtube.com/shorts/l24Wh835DRg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e99` | סיכום: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/kJZzS47lOhY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e00` | פתיח: תכנון לינארי | [✅](https://youtube.com/shorts/-A79mxQPxYk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u03-e02` | טבלת משאבים | [staged](https://youtube.com/shorts/zGi1L2YGJJc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
