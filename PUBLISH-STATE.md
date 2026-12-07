@@ -30,3 +30,4 @@
 | `math/u02-e12` | נקודת האיזון: חיתוך שני ישרים | [✅](https://youtube.com/shorts/JHqMN3eS-Io) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e13` | התאמת גרף לסיפור | [✅](https://youtube.com/shorts/4XrW0TMe3SQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u02-e14` | קנייה, מכירה ורווח | [✅](https://youtube.com/shorts/hUx6Cx8RQXM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e15` | שכר ושעות נוספות | [✅](https://youtube.com/shorts/4dNpqkC_EPw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
