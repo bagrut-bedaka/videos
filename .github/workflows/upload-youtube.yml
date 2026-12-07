@@ -59,7 +59,7 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '7 * * * *'      # every hour at :07 UTC; next_chapter.py selects nothing outside 07:00-11:00 and 17:00-22:00 Israel time
+    - cron: '7,27,47 * * * *'   # three tries an hour: GitHub drops or delays scheduled runs (2026-12-07 gap of 2.5h); the one-per-hour guard keeps it to one upload
 
 permissions:
   contents: write
