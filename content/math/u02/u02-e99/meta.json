@@ -7,6 +7,7 @@
  "title": "סיכום: אחוזים ומודלים קוויים",
  "levels": {
   "3": [
+   "10",
    "11"
   ]
  },
@@ -14,6 +15,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-3-10",
   "math-3-11"
  ],
  "release_tag": "math-u02",
