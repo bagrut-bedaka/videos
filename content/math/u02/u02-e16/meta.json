@@ -17,13 +17,53 @@
   "math-3-10"
  ],
  "release_tag": "math-u02",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "567e53acbfcd880e36d31cd209a61104338c1201047c7fc253bdcb346e083fc6",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "ce7aa7a6188b9647d7e45953500cddadf9d29bc88a81c10220b0acfbc0543375",
+  "script_sha": "567e53acbfcd880e36d31cd209a61104338c1201047c7fc253bdcb346e083fc6",
+  "timing_sha": "6b1d0b497158908ef32ef7f15218a7a343622ff075c045172a06636fe3e72d4e",
+  "scene_sha": "c28f73d8beab5774f8503a11cd8393fda176d6b1773c1654b0188dd9a5cc2cf1",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(4.9, 7.46), (4.83, 22.43), (4.22, 28.92), (6.48, 39.1)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u02",
+  "asset": "u02-e16.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u02/u02-e16.mp4",
+  "version": 1,
+  "bytes": 33818490,
+  "sha256": "ce7aa7a6188b9647d7e45953500cddadf9d29bc88a81c10220b0acfbc0543375"
+ },
  "published": null
 }
