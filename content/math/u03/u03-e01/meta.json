@@ -19,17 +19,17 @@
  "release_tag": "math-u03",
  "status": "ready",
  "script_score": {
-  "total": 99.0,
-  "pass": true,
-  "script_sha": "c4b34b8be43c0cd18e5c501fc2ec62037f2080b30eb30738252e5d921339c558",
+  "total": 96.5,
+  "pass": false,
+  "script_sha": "55f6689003a079bc1780abf49edd9afc1ec723bc2dffc375a5b1c3aac24d8d6f",
   "rubric_version": 4
  },
  "qa": {
-  "pass": true,
-  "final_sha256": "4835a744836be65ba3a7394e7cc235c6f1fed33dbf27bdc9bde9b04d0998fbc0",
-  "script_sha": "c4b34b8be43c0cd18e5c501fc2ec62037f2080b30eb30738252e5d921339c558",
-  "timing_sha": "45c21df812c145646f30bdab14dea24594a57abe903e151f99517e6314dc7cf7",
-  "scene_sha": "3946bbf5997b7ea6f1f099e3c94a231dbf1e15ac2b2d1fd16c5eb1f4d9989f37",
+  "pass": false,
+  "final_sha256": "d3ac2818dd63f7d233f723b287a693294193355c6d0f8cdb194c8fa55f8d0a82",
+  "script_sha": "55f6689003a079bc1780abf49edd9afc1ec723bc2dffc375a5b1c3aac24d8d6f",
+  "timing_sha": "2e8d4d9cba4b8d7f7c74512dc5cac6c7c690b0e0255967b89cca942572611af2",
+  "scene_sha": "d20869ca39a30f2130ed440b95fb5cf9f6aca1a3b3f67663dad4b949990951b3",
   "checks": {
    "safezone": true,
    "cover_3x4": true,
@@ -50,10 +50,15 @@
    "audio": true
   },
   "warnings": [
-   "1 card(s) above 3 words/s",
-   "no meaningful change for more than 4s: [(4.46, 6.4), (4.36, 10.86), (5.5, 21.14), (5.34, 26.64)]"
+   "3 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(4.7, 9.24), (5.08, 19.28), (4.98, 24.36)]"
   ],
-  "problems": []
+  "problems": [
+   "the mp4 is not the file the QA report describes (binding.final_sha256 differs or is missing): QA the finished file",
+   "the video was not built from this script.json (binding.script_sha differs or is missing)",
+   "the script score is 'REVISE' with failed []"
+  ],
+  "owner_approved": true
  },
  "source_check": null,
  "youtube": null,
