@@ -32,4 +32,5 @@
 | `math/u02-e14` | קנייה, מכירה ורווח | [✅](https://youtube.com/shorts/hUx6Cx8RQXM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e15` | שכר ושעות נוספות | [✅](https://youtube.com/shorts/4dNpqkC_EPw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u02-e16` | מע"מ ומחיר סופי | [✅](https://youtube.com/shorts/l24Wh835DRg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u02-e99` | סיכום: אחוזים ומודלים קוויים | [staged](https://youtube.com/shorts/kJZzS47lOhY) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u02-e99` | סיכום: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/kJZzS47lOhY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u03-e00` | פתיח: תכנון לינארי | [staged](https://youtube.com/shorts/-A79mxQPxYk) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |

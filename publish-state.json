@@ -415,15 +415,28 @@
     "math/u02-e99": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-07",
-          "at": "2026-12-07T13:12:50Z",
-          "id": "kJZzS47lOhY",
+          "at": "2026-12-07T15:02:23Z",
           "url": "https://youtube.com/shorts/kJZzS47lOhY",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "סיכום: אחוזים ומודלים קוויים",
+      "ready": true
+    },
+    "math/u03-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-07",
+          "at": "2026-12-07T15:02:30Z",
+          "id": "-A79mxQPxYk",
+          "url": "https://youtube.com/shorts/-A79mxQPxYk",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פתיח: תכנון לינארי",
       "ready": true
     }
   }
