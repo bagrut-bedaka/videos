@@ -402,12 +402,11 @@
     "math/u02-e16": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-07",
-          "at": "2026-12-07T08:43:32Z",
-          "id": "l24Wh835DRg",
+          "at": "2026-12-07T11:20:42Z",
           "url": "https://youtube.com/shorts/l24Wh835DRg",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מע\"מ ומחיר סופי",
