@@ -376,12 +376,11 @@
     "math/u02-e14": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-06",
-          "at": "2026-12-06T20:48:54Z",
-          "id": "hUx6Cx8RQXM",
+          "status": "uploaded",
+          "date": "2026-12-07",
+          "at": "2026-12-07T06:11:50Z",
           "url": "https://youtube.com/shorts/hUx6Cx8RQXM",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "קנייה, מכירה ורווח",
