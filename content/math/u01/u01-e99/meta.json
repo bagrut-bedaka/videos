@@ -7,6 +7,7 @@
  "title": "סיכום: משוואות",
  "levels": {
   "3": [
+   "10",
    "12"
   ],
   "4": [
@@ -20,6 +21,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-3-10",
   "math-3-12",
   "math-4-10",
   "math-5-10"
