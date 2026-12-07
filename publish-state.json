@@ -411,6 +411,20 @@
       },
       "title": "מע\"מ ומחיר סופי",
       "ready": true
+    },
+    "math/u02-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-07",
+          "at": "2026-12-07T13:12:50Z",
+          "id": "kJZzS47lOhY",
+          "url": "https://youtube.com/shorts/kJZzS47lOhY",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סיכום: אחוזים ומודלים קוויים",
+      "ready": true
     }
   }
 }
