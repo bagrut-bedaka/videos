@@ -107,24 +107,34 @@
   },
   {
    "chapter": "3.11",
-   "at": "2026-12-07T16:07:57Z"
+   "at": "2026-12-07T16:07:57Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
   },
   {
    "chapter": "3.12",
    "at": "2026-12-07T16:07:57Z",
-   "shared": true
+   "shared": true,
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
   },
   {
    "chapter": "3.11",
-   "at": "2026-12-07T16:29:35Z"
+   "at": "2026-12-07T16:29:35Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
   },
   {
    "chapter": "3.12",
-   "at": "2026-12-07T16:29:35Z"
+   "at": "2026-12-07T16:29:35Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
   },
   {
    "chapter": "3.12",
-   "at": "2026-12-07T16:42:32Z"
+   "at": "2026-12-07T16:42:32Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
   },
   {
    "chapter": "3.2",
