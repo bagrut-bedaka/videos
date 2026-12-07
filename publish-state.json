@@ -398,6 +398,20 @@
       },
       "title": "שכר ושעות נוספות",
       "ready": true
+    },
+    "math/u02-e16": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-07",
+          "at": "2026-12-07T08:43:32Z",
+          "id": "l24Wh835DRg",
+          "url": "https://youtube.com/shorts/l24Wh835DRg",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מע\"מ ומחיר סופי",
+      "ready": true
     }
   }
 }

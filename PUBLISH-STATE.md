@@ -31,3 +31,4 @@
 | `math/u02-e13` | התאמת גרף לסיפור | [✅](https://youtube.com/shorts/4XrW0TMe3SQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u02-e14` | קנייה, מכירה ורווח | [✅](https://youtube.com/shorts/hUx6Cx8RQXM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u02-e15` | שכר ושעות נוספות | [✅](https://youtube.com/shorts/4dNpqkC_EPw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e16` | מע"מ ומחיר סופי | [staged](https://youtube.com/shorts/l24Wh835DRg) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
