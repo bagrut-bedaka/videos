@@ -17,9 +17,42 @@
   "math-3-12"
  ],
  "release_tag": "math-u03",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "script_sha": "f40fee6c58914f0a5a7cc3dae0c60bb773312e3f2888da3438fc60524a24f2c8",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "59a94fdda9146c85b6504b869860ea2b7985e1acc0c09625c398bef251c19bc5",
+  "script_sha": "f40fee6c58914f0a5a7cc3dae0c60bb773312e3f2888da3438fc60524a24f2c8",
+  "timing_sha": "e08f03f6acca903de5a8cd77830f705465f661c51b3c4acbfcd5894edb145ac0",
+  "scene_sha": "40c7c78554c1494dcacb814b611e720fe45d1e150e5878ae37bd92051a4ce6da",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(5.57, 2.38), (4.36, 17.72), (4.08, 22.08), (4.74, 42.08)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
