@@ -15,3 +15,23 @@
 | `math/u01-e08` | נוסחת השורשים | [✅](https://youtube.com/shorts/x4SoMOqGDXY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e09` | בעיה מילולית שמובילה למשוואה ריבועית | [✅](https://youtube.com/shorts/vE3b_voQ6uM) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u01-e99` | סיכום: משוואות | [✅](https://youtube.com/shorts/wKcF0EFjcUU) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e00` | פתיח: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/G0vabp0RJzA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e01` | אחוזים: חלק, שלם ושינוי | [✅](https://youtube.com/shorts/l51EVXDPSBE) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e02` | הנחה, ייקור ושינוי כפול | [✅](https://youtube.com/shorts/RQx-r3ccZ6E) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e03` | יחס, פרופורציה וקנה מידה | [✅](https://youtube.com/shorts/O2oi94ipSwA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e04` | המרת יחידות: אורך, שטח ונפח | [✅](https://youtube.com/shorts/QeAPzNelTNA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e05` | מבעיה מילולית לביטוי אלגברי | [✅](https://youtube.com/shorts/gBGd2c__Usw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e06` | מבעיה מילולית למשוואה | [✅](https://youtube.com/shorts/NPWuFRw5j4o) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e07` | קריאת גרף: עלייה וירידה | [✅](https://youtube.com/shorts/-ztwYkfu9hs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e08` | שיפוע ונקודת התחלה | [✅](https://youtube.com/shorts/-JXurs2L8CU) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e09` | גרף דרך־זמן: מהירות | [✅](https://youtube.com/shorts/fGIuxkcU7w4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e10` | מחיר קבוע או לפי שימוש | [✅](https://youtube.com/shorts/rO7vzvouOKk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e11` | השוואה בין שתי תוכניות תשלום | [✅](https://youtube.com/shorts/FK4bwMB4mcg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e12` | נקודת האיזון: חיתוך שני ישרים | [✅](https://youtube.com/shorts/JHqMN3eS-Io) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e13` | התאמת גרף לסיפור | [✅](https://youtube.com/shorts/4XrW0TMe3SQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e14` | קנייה, מכירה ורווח | [✅](https://youtube.com/shorts/hUx6Cx8RQXM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e15` | שכר ושעות נוספות | [✅](https://youtube.com/shorts/4dNpqkC_EPw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u02-e16` | מע"מ ומחיר סופי | [✅](https://youtube.com/shorts/l24Wh835DRg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u02-e99` | סיכום: אחוזים ומודלים קוויים | [✅](https://youtube.com/shorts/kJZzS47lOhY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u03-e00` | פתיח: תכנון לינארי | [✅](https://youtube.com/shorts/-A79mxQPxYk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u03-e02` | טבלת משאבים | [staged](https://youtube.com/shorts/zGi1L2YGJJc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
