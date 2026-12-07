@@ -441,15 +441,27 @@
     "math/u03-e02": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-07",
-          "at": "2026-12-07T19:11:19Z",
-          "id": "zGi1L2YGJJc",
+          "at": "2026-12-07T20:13:50Z",
           "url": "https://youtube.com/shorts/zGi1L2YGJJc",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "טבלת משאבים",
+      "ready": true
+    },
+    "math/u03-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-07",
+          "at": "2026-12-07T20:11:58Z",
+          "url": "https://youtube.com/shorts/FwMigtx5MGs",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "אי־שוויון בשני משתנים",
       "ready": true
     }
   }
