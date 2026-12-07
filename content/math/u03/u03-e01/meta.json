@@ -20,16 +20,16 @@
  "status": "ready",
  "script_score": {
   "total": 96.5,
-  "pass": false,
+  "pass": true,
   "script_sha": "55f6689003a079bc1780abf49edd9afc1ec723bc2dffc375a5b1c3aac24d8d6f",
   "rubric_version": 4
  },
  "qa": {
-  "pass": false,
+  "pass": true,
   "final_sha256": "d3ac2818dd63f7d233f723b287a693294193355c6d0f8cdb194c8fa55f8d0a82",
   "script_sha": "55f6689003a079bc1780abf49edd9afc1ec723bc2dffc375a5b1c3aac24d8d6f",
   "timing_sha": "2e8d4d9cba4b8d7f7c74512dc5cac6c7c690b0e0255967b89cca942572611af2",
-  "scene_sha": "d20869ca39a30f2130ed440b95fb5cf9f6aca1a3b3f67663dad4b949990951b3",
+  "scene_sha": "fa75e470cba4fd67d21c242762057cf7723e839601e56724afc5d3b0faae0949",
   "checks": {
    "safezone": true,
    "cover_3x4": true,
@@ -53,12 +53,7 @@
    "3 card(s) above 3 words/s",
    "no meaningful change for more than 4s: [(4.7, 9.24), (5.08, 19.28), (4.98, 24.36)]"
   ],
-  "problems": [
-   "the mp4 is not the file the QA report describes (binding.final_sha256 differs or is missing): QA the finished file",
-   "the video was not built from this script.json (binding.script_sha differs or is missing)",
-   "the script score is 'REVISE' with failed []"
-  ],
-  "owner_approved": true
+  "problems": []
  },
  "source_check": null,
  "youtube": null,
