@@ -463,6 +463,20 @@
       },
       "title": "אי־שוויון בשני משתנים",
       "ready": true
+    },
+    "math/u03-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-07",
+          "at": "2026-12-07T21:57:17Z",
+          "id": "bbtBK3qU7dc",
+          "url": "https://youtube.com/shorts/bbtBK3qU7dc",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מילים למערכת אילוצים",
+      "ready": true
     }
   }
 }

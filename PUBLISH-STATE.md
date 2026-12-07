@@ -36,3 +36,4 @@
 | `math/u03-e00` | פתיח: תכנון לינארי | [✅](https://youtube.com/shorts/-A79mxQPxYk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e01` | אי־שוויון בשני משתנים | [✅](https://youtube.com/shorts/FwMigtx5MGs) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u03-e02` | טבלת משאבים | [✅](https://youtube.com/shorts/zGi1L2YGJJc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u03-e03` | מילים למערכת אילוצים | [staged](https://youtube.com/shorts/bbtBK3qU7dc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
