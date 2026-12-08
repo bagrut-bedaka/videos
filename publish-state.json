@@ -493,12 +493,11 @@
     "math/u03-e05": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-08",
-          "at": "2026-12-08T09:02:55Z",
-          "id": "MwPxJnC182M",
+          "at": "2026-12-08T10:23:43Z",
           "url": "https://youtube.com/shorts/MwPxJnC182M",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "תחום פתוח",

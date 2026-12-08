@@ -38,5 +38,5 @@
 | `math/u03-e02` | טבלת משאבים | [✅](https://youtube.com/shorts/zGi1L2YGJJc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e03` | מילים למערכת אילוצים | [✅](https://youtube.com/shorts/bbtBK3qU7dc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e04` | התחום האפשרי | [✅](https://youtube.com/shorts/4EUlUBHgrHI) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u03-e05` | תחום פתוח | [staged](https://youtube.com/shorts/MwPxJnC182M) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u03-e05` | תחום פתוח | [✅](https://youtube.com/shorts/MwPxJnC182M) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e06` | פונקציית המטרה | [staged](https://youtube.com/shorts/KpkMURlRlGc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
