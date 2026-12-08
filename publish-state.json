@@ -467,12 +467,11 @@
     "math/u03-e03": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-07",
-          "at": "2026-12-07T21:57:17Z",
-          "id": "bbtBK3qU7dc",
+          "status": "uploaded",
+          "date": "2026-12-08",
+          "at": "2026-12-08T05:05:24Z",
           "url": "https://youtube.com/shorts/bbtBK3qU7dc",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מילים למערכת אילוצים",
