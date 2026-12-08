@@ -542,6 +542,33 @@
       },
       "title": "יותר מארבעה אילוצים",
       "ready": true
+    },
+    "math/u03-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-08",
+          "at": "2026-12-08T17:08:19Z",
+          "url": "https://youtube.com/shorts/l4bvmSuqCaA",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "שיטת ישר המטרה",
+      "ready": true
+    },
+    "math/u03-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-08",
+          "at": "2026-12-08T17:08:23Z",
+          "id": "Fj2gZ93Xmd0",
+          "url": "https://youtube.com/shorts/Fj2gZ93Xmd0",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פתרון במספרים שלמים",
+      "ready": true
     }
   }
 }
