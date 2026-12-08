@@ -558,12 +558,11 @@
     "math/u03-e10": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-08",
-          "at": "2026-12-08T17:08:23Z",
-          "id": "Fj2gZ93Xmd0",
+          "at": "2026-12-08T19:14:32Z",
           "url": "https://youtube.com/shorts/Fj2gZ93Xmd0",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "פתרון במספרים שלמים",
