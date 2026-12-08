@@ -17,13 +17,20 @@
   "math-3-12"
  ],
  "release_tag": "math-u03",
- "status": "pending",
+ "status": "ready",
  "script_score": null,
  "qa": null,
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u03",
+  "asset": "u03-e12.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u03/u03-e12.mp4",
+  "version": 1,
+  "bytes": 35902267,
+  "sha256": "bcc8391fa596bef3415c6ffbcfaf29de83966b8ef0dcaa32be8e539681c044de"
+ },
  "published": null
 }
