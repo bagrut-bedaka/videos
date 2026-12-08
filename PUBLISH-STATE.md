@@ -42,5 +42,5 @@
 | `math/u03-e06` | פונקציית המטרה | [✅](https://youtube.com/shorts/KpkMURlRlGc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e07` | למה המקסימום נמצא בקודקוד | [✅](https://youtube.com/shorts/MwaL4MOBOgg) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u03-e08` | שיטת ישר המטרה | [✅](https://youtube.com/shorts/l4bvmSuqCaA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u03-e09` | יותר מארבעה אילוצים | [staged](https://youtube.com/shorts/CluxbE6aJVw) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u03-e09` | יותר מארבעה אילוצים | [✅](https://youtube.com/shorts/CluxbE6aJVw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e10` | פתרון במספרים שלמים | [staged](https://youtube.com/shorts/Fj2gZ93Xmd0) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
