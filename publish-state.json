@@ -528,6 +528,20 @@
       },
       "title": "למה המקסימום נמצא בקודקוד",
       "ready": true
+    },
+    "math/u03-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-08",
+          "at": "2026-12-08T16:02:08Z",
+          "id": "CluxbE6aJVw",
+          "url": "https://youtube.com/shorts/CluxbE6aJVw",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "יותר מארבעה אילוצים",
+      "ready": true
     }
   }
 }
