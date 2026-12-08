@@ -66,5 +66,10 @@
   "bytes": 34575972,
   "sha256": "e40a809013e7ff8fb27d2e5df65c83eb995824f3f49897fe6ec0f2b14ef12727"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/KpkMURlRlGc",
+  "id": "KpkMURlRlGc",
+  "uploaded_at": "2026-12-08T10:10:25Z"
+ }
 }

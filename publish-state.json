@@ -503,6 +503,20 @@
       },
       "title": "תחום פתוח",
       "ready": true
+    },
+    "math/u03-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-08",
+          "at": "2026-12-08T10:10:25Z",
+          "id": "KpkMURlRlGc",
+          "url": "https://youtube.com/shorts/KpkMURlRlGc",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פונקציית המטרה",
+      "ready": true
     }
   }
 }
