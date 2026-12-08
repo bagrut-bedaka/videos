@@ -515,6 +515,19 @@
       },
       "title": "פונקציית המטרה",
       "ready": true
+    },
+    "math/u03-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-08",
+          "at": "2026-12-08T10:25:17Z",
+          "url": "https://youtube.com/shorts/MwaL4MOBOgg",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "למה המקסימום נמצא בקודקוד",
+      "ready": true
     }
   }
 }

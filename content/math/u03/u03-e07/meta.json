@@ -17,7 +17,7 @@
   "math-3-12"
  ],
  "release_tag": "math-u03",
- "status": "ready",
+ "status": "published",
  "script_score": {
   "total": 98.0,
   "pass": true,
@@ -55,7 +55,11 @@
   "problems": []
  },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/MwaL4MOBOgg",
+  "id": "MwaL4MOBOgg",
+  "uploaded_at": "2026-12-08T10:25:17Z"
+ },
  "instagram": null,
  "tiktok": null,
  "release": {
@@ -66,5 +70,12 @@
   "bytes": 33299498,
   "sha256": "f14893b0b0739b206e7fbfc11ffa278661fc78b0587d2f2a1288d476b200ce4f"
  },
- "published": null
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/MwaL4MOBOgg",
+   "note": ""
+  }
+ ]
 }
