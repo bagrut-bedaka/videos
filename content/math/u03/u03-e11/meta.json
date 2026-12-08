@@ -67,5 +67,10 @@
   "bytes": 36310982,
   "sha256": "052772dec45d56d536dac7fe1684bc92d6f9010161d3865ee45a98c57489f378"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/EbkaMj6MHTA",
+  "id": "EbkaMj6MHTA",
+  "uploaded_at": "2026-12-08T20:04:16Z"
+ }
 }

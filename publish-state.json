@@ -567,6 +567,20 @@
       },
       "title": "פתרון במספרים שלמים",
       "ready": true
+    },
+    "math/u03-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-08",
+          "at": "2026-12-08T20:04:16Z",
+          "id": "EbkaMj6MHTA",
+          "url": "https://youtube.com/shorts/EbkaMj6MHTA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "בעיית ייצור מלאה",
+      "ready": true
     }
   }
 }
