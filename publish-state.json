@@ -594,6 +594,20 @@
       },
       "title": "כשהמחיר משתנה",
       "ready": true
+    },
+    "math/u03-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-09",
+          "at": "2026-12-09T09:52:32Z",
+          "id": "AhgAUBxhdrg",
+          "url": "https://youtube.com/shorts/AhgAUBxhdrg",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סיכום: תכנון לינארי",
+      "ready": true
     }
   }
 }
