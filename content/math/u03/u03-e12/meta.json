@@ -67,5 +67,10 @@
   "bytes": 35913912,
   "sha256": "f7b06c51448612a8af5a31bc8967abd257c1855be215654d704bf7acd49c7d20"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/oHRllGla_4g",
+  "id": "oHRllGla_4g",
+  "uploaded_at": "2026-12-09T07:44:59Z"
+ }
 }

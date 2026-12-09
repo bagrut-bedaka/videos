@@ -580,6 +580,20 @@
       },
       "title": "בעיית ייצור מלאה",
       "ready": true
+    },
+    "math/u03-e12": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-09",
+          "at": "2026-12-09T07:44:59Z",
+          "id": "oHRllGla_4g",
+          "url": "https://youtube.com/shorts/oHRllGla_4g",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "כשהמחיר משתנה",
+      "ready": true
     }
   }
 }
