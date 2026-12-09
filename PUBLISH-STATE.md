@@ -44,4 +44,4 @@
 | `math/u03-e08` | שיטת ישר המטרה | [✅](https://youtube.com/shorts/l4bvmSuqCaA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u03-e09` | יותר מארבעה אילוצים | [✅](https://youtube.com/shorts/CluxbE6aJVw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e10` | פתרון במספרים שלמים | [✅](https://youtube.com/shorts/Fj2gZ93Xmd0) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u03-e11` | בעיית ייצור מלאה | [staged](https://youtube.com/shorts/EbkaMj6MHTA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u03-e11` | בעיית ייצור מלאה | [✅](https://youtube.com/shorts/EbkaMj6MHTA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |

@@ -571,12 +571,11 @@
     "math/u03-e11": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-08",
-          "at": "2026-12-08T20:04:16Z",
-          "id": "EbkaMj6MHTA",
+          "status": "uploaded",
+          "date": "2026-12-09",
+          "at": "2026-12-09T05:29:25Z",
           "url": "https://youtube.com/shorts/EbkaMj6MHTA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "בעיית ייצור מלאה",
