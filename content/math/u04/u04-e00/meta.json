@@ -76,5 +76,10 @@
   "bytes": 31827935,
   "sha256": "86e5bbfa4303a65c1a7aeedfad4436b9b907ba3acdff6999e9f3ae2f37465058"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/g2HlomCupDg",
+  "id": "g2HlomCupDg",
+  "uploaded_at": "2026-12-09T11:41:08Z"
+ }
 }
