@@ -584,12 +584,11 @@
     "math/u03-e12": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-09",
-          "at": "2026-12-09T07:44:59Z",
-          "id": "oHRllGla_4g",
+          "status": "uploaded",
+          "date": "2026-12-10",
+          "at": "2026-12-10T05:43:22Z",
           "url": "https://youtube.com/shorts/oHRllGla_4g",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "כשהמחיר משתנה",
