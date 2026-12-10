@@ -26,7 +26,12 @@
  ],
  "release_tag": "math-u04",
  "status": "ready",
- "script_score": null,
+ "script_score": {
+  "total": 97.5,
+  "pass": true,
+  "script_sha": "aee04dac347703e26c092df246126232689fd8439b1db594e0abf999b6d2a73a",
+  "rubric_version": 4
+ },
  "qa": null,
  "source_check": null,
  "youtube": null,
