@@ -25,13 +25,25 @@
   "math-5-10"
  ],
  "release_tag": "math-u04",
- "status": "pending",
- "script_score": null,
+ "status": "ready",
+ "script_score": {
+  "total": 97.5,
+  "pass": true,
+  "script_sha": "aee04dac347703e26c092df246126232689fd8439b1db594e0abf999b6d2a73a",
+  "rubric_version": 4
+ },
  "qa": null,
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u04",
+  "asset": "u04-e01.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u04/u04-e01.mp4",
+  "version": 1,
+  "bytes": 34837210,
+  "sha256": "8a688a119aa82194b76f1e1694eb653abfadbd71736a9d5c28e074fc887f0f59"
+ },
  "published": null
 }
