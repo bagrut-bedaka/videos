@@ -47,4 +47,4 @@
 | `math/u03-e11` | בעיית ייצור מלאה | [✅](https://youtube.com/shorts/EbkaMj6MHTA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e12` | כשהמחיר משתנה | [✅](https://youtube.com/shorts/oHRllGla_4g) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e99` | סיכום: תכנון לינארי | [✅](https://youtube.com/shorts/AhgAUBxhdrg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u04-e00` | פתיח: פונקציות ופרבולה | [staged](https://youtube.com/shorts/g2HlomCupDg) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u04-e00` | פתיח: פונקציות ופרבולה | [✅](https://youtube.com/shorts/g2HlomCupDg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
