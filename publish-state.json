@@ -597,12 +597,11 @@
     "math/u03-e99": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-09",
-          "at": "2026-12-09T09:52:32Z",
-          "id": "AhgAUBxhdrg",
+          "status": "uploaded",
+          "date": "2026-12-10",
+          "at": "2026-12-10T06:45:29Z",
           "url": "https://youtube.com/shorts/AhgAUBxhdrg",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "סיכום: תכנון לינארי",
