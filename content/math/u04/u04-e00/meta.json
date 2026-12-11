@@ -66,11 +66,9 @@
  },
  "source_check": null,
  "youtube": {
-  "url": "https://youtube.com/shorts/g2HlomCupDg",
-  "id": "g2HlomCupDg",
-  "uploaded_at": "2026-12-10T07:54:02Z",
-  "privacy": "private",
-  "updated_at": "2026-12-11T16:56:44Z"
+  "url": "https://youtube.com/shorts/3mPVRfghwuY",
+  "id": "3mPVRfghwuY",
+  "uploaded_at": "2026-12-11T17:02:00Z"
  },
  "instagram": null,
  "tiktok": null,
@@ -88,6 +86,22 @@
    "network": "youtube",
    "url": "https://youtube.com/shorts/g2HlomCupDg",
    "note": ""
+  },
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/3mPVRfghwuY",
+   "note": ""
+  }
+ ],
+ "youtube_replaced": [
+  {
+   "url": "https://youtube.com/shorts/g2HlomCupDg",
+   "id": "g2HlomCupDg",
+   "uploaded_at": "2026-12-10T07:54:02Z",
+   "privacy": "private",
+   "updated_at": "2026-12-11T16:56:44Z",
+   "replaced_by": "v2",
+   "reason": "2026-12-11 remake after owner feedback (unclear hook)"
   }
  ]
 }
