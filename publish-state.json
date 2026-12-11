@@ -610,8 +610,11 @@
     "math/u04-e00": {
       "platforms": {
         "youtube": {
-          "status": "replaced",
-          "note": "v1 g2HlomCupDg made private 2026-12-11; v2 to be uploaded"
+          "status": "uploaded",
+          "date": "2026-12-11",
+          "at": "2026-12-11T17:02:00Z",
+          "url": "https://youtube.com/shorts/3mPVRfghwuY",
+          "note": "uploaded by the cloud workflow"
         }
       },
       "title": "פתיח: פונקציות ופרבולה",

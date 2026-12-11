@@ -47,6 +47,6 @@
 | `math/u03-e11` | בעיית ייצור מלאה | [✅](https://youtube.com/shorts/EbkaMj6MHTA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e12` | כשהמחיר משתנה | [✅](https://youtube.com/shorts/oHRllGla_4g) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u03-e99` | סיכום: תכנון לינארי | [✅](https://youtube.com/shorts/AhgAUBxhdrg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u04-e00` | פתיח: פונקציות ופרבולה | [✅](https://youtube.com/shorts/g2HlomCupDg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u04-e00` | פתיח: פונקציות ופרבולה | [✅](https://youtube.com/shorts/3mPVRfghwuY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e02` | נקודות חיתוך עם הצירים | [staged](https://youtube.com/shorts/toVDGNtXnqM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u04-e03` | תחומי חיוביות ושליליות | [staged](https://youtube.com/shorts/akUiOf21wso) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
