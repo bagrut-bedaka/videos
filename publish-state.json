@@ -619,6 +619,20 @@
       },
       "title": "פתיח: פונקציות ופרבולה",
       "ready": true
+    },
+    "math/u04-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-11",
+          "at": "2026-12-11T13:31:19Z",
+          "id": "toVDGNtXnqM",
+          "url": "https://youtube.com/shorts/toVDGNtXnqM",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "נקודות חיתוך עם הצירים",
+      "ready": true
     }
   }
 }
