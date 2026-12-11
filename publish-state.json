@@ -636,12 +636,11 @@
     "math/u04-e03": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-11",
-          "at": "2026-12-11T15:33:41Z",
-          "id": "akUiOf21wso",
+          "at": "2026-12-11T18:38:56Z",
           "url": "https://youtube.com/shorts/akUiOf21wso",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "תחומי חיוביות ושליליות",
