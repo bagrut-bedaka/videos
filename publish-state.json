@@ -671,6 +671,20 @@
       },
       "title": "תחומי עלייה וירידה מגרף",
       "ready": true
+    },
+    "math/u04-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-11",
+          "at": "2026-12-11T19:16:51Z",
+          "id": "83_jJmSxON8",
+          "url": "https://youtube.com/shorts/83_jJmSxON8",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "הפרבולה y=ax²+bx+c",
+      "ready": true
     }
   }
 }
