@@ -662,12 +662,11 @@
     "math/u04-e04": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-11",
-          "at": "2026-12-11T17:24:46Z",
-          "id": "twnx-M0B8Qc",
+          "at": "2026-12-11T19:08:49Z",
           "url": "https://youtube.com/shorts/twnx-M0B8Qc",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "תחומי עלייה וירידה מגרף",

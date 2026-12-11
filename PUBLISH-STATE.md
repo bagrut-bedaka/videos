@@ -51,4 +51,4 @@
 | `math/u04-e01` | מהי פונקציה ותחום הגדרה | [✅](https://youtube.com/shorts/sKJc6fSrXYs) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e02` | נקודות חיתוך עם הצירים | [✅](https://youtube.com/shorts/toVDGNtXnqM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e03` | תחומי חיוביות ושליליות | [✅](https://youtube.com/shorts/akUiOf21wso) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u04-e04` | תחומי עלייה וירידה מגרף | [staged](https://youtube.com/shorts/twnx-M0B8Qc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u04-e04` | תחומי עלייה וירידה מגרף | [✅](https://youtube.com/shorts/twnx-M0B8Qc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
