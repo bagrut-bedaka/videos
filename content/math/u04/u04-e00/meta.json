@@ -27,7 +27,7 @@
     "math-5-10"
   ],
   "release_tag": "math-u04",
-  "status": "published",
+  "status": "ready",
   "script_score": {
     "total": 100.0,
     "pass": true,
