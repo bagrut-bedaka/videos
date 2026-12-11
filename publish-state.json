@@ -623,12 +623,11 @@
     "math/u04-e02": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-11",
-          "at": "2026-12-11T13:31:19Z",
-          "id": "toVDGNtXnqM",
+          "at": "2026-12-11T17:55:55Z",
           "url": "https://youtube.com/shorts/toVDGNtXnqM",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "נקודות חיתוך עם הצירים",

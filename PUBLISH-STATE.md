@@ -49,6 +49,6 @@
 | `math/u03-e99` | סיכום: תכנון לינארי | [✅](https://youtube.com/shorts/AhgAUBxhdrg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e00` | פתיח: פונקציות ופרבולה | [✅](https://youtube.com/shorts/3mPVRfghwuY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e01` | מהי פונקציה ותחום הגדרה | [✅](https://youtube.com/shorts/sKJc6fSrXYs) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u04-e02` | נקודות חיתוך עם הצירים | [staged](https://youtube.com/shorts/toVDGNtXnqM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u04-e02` | נקודות חיתוך עם הצירים | [✅](https://youtube.com/shorts/toVDGNtXnqM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e03` | תחומי חיוביות ושליליות | [staged](https://youtube.com/shorts/akUiOf21wso) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u04-e04` | תחומי עלייה וירידה מגרף | [staged](https://youtube.com/shorts/twnx-M0B8Qc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
