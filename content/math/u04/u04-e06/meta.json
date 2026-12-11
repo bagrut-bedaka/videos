@@ -25,13 +25,55 @@
   "math-5-10"
  ],
  "release_tag": "math-u04",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "faed17d492e1eb4244ab07cd83760eb021fac8b83c14a6814392edda8be501f0",
+  "rubric_version": 5
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "68ba287c03ebf36ed51c44804a535f53bba4acc0098039a0fea3a94c7a85b58a",
+  "script_sha": "faed17d492e1eb4244ab07cd83760eb021fac8b83c14a6814392edda8be501f0",
+  "timing_sha": "8a2ef774e172bc3fe27666677683e91698ae56e32e992ff6edc6c0aa8f35737c",
+  "scene_sha": "d016b88338a788f6be102e3800b289830b84a5722583de9b0183d1fd699f391d",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "2 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(5.15, 5.3), (5.33, 22.2), (4.08, 46.82)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u04",
+  "asset": "u04-e06.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u04/u04-e06.mp4",
+  "version": 1,
+  "bytes": 34075047,
+  "sha256": "68ba287c03ebf36ed51c44804a535f53bba4acc0098039a0fea3a94c7a85b58a"
+ },
  "published": null
 }
