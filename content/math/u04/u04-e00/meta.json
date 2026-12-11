@@ -68,7 +68,9 @@
  "youtube": {
   "url": "https://youtube.com/shorts/g2HlomCupDg",
   "id": "g2HlomCupDg",
-  "uploaded_at": "2026-12-10T07:54:02Z"
+  "uploaded_at": "2026-12-10T07:54:02Z",
+  "privacy": "private",
+  "updated_at": "2026-12-11T16:56:44Z"
  },
  "instagram": null,
  "tiktok": null,
