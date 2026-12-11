@@ -675,12 +675,11 @@
     "math/u04-e05": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-11",
-          "at": "2026-12-11T19:16:51Z",
-          "id": "83_jJmSxON8",
+          "at": "2026-12-11T19:25:39Z",
           "url": "https://youtube.com/shorts/83_jJmSxON8",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "הפרבולה y=ax²+bx+c",
