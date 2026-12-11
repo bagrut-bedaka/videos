@@ -684,6 +684,19 @@
       },
       "title": "הפרבולה y=ax²+bx+c",
       "ready": true
+    },
+    "math/u04-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-11",
+          "at": "2026-12-11T19:40:59Z",
+          "url": "https://youtube.com/shorts/bAkG00ss5jI",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "קודקוד: x=−b/2a",
+      "ready": true
     }
   }
 }
