@@ -1,93 +1,98 @@
 {
- "code": "u04-e00",
- "id": "4.0",
- "subject": "math",
- "unit": 4,
- "type": "intro",
- "title": "פתיח: פונקציות ופרבולה",
- "levels": {
-  "3": [
-   "10",
-   "12"
-  ],
-  "4": [
-   "10"
-  ],
-  "5": [
-   "10"
-  ]
- },
- "mikud": "",
- "priority": "normal",
- "off": [],
- "playlists": [
-  "math-3-10",
-  "math-3-12",
-  "math-4-10",
-  "math-5-10"
- ],
- "release_tag": "math-u04",
- "status": "published",
- "script_score": {
-  "total": 100.0,
-  "pass": true,
-  "script_sha": "9e77c40778889dd602f85cd9eef54f8305a97126d61cb220a20cf4ef0e30dd57",
-  "rubric_version": 5
- },
- "qa": {
-  "pass": true,
-  "final_sha256": "70dc899041dc1fefb2beb161aaa7b9f230516453056dfd00a0f99b290a4824de",
-  "script_sha": "9e77c40778889dd602f85cd9eef54f8305a97126d61cb220a20cf4ef0e30dd57",
-  "timing_sha": "e845e4ec455cb1edc01f46ee08af5af98cf06a1c6f4716d6133f5af0ecda972d",
-  "scene_sha": "69b84e9e5d09d04c720e9530c5591693884f4ff5d6c9533c9cfba477cc8ec5fc",
-  "checks": {
-   "safezone": true,
-   "cover_3x4": true,
-   "fill": true,
-   "loop": true,
-   "loop_rest": true,
-   "static": true,
-   "reading_rate": true,
-   "symbols": true,
-   "captions": true,
-   "caption_symbols": true,
-   "breadcrumb": true,
-   "collision": true,
-   "side_cards": true,
-   "word_load": true,
-   "motion": true,
-   "audio": true,
-   "math_verify": true
+  "code": "u04-e00",
+  "id": "4.0",
+  "subject": "math",
+  "unit": 4,
+  "type": "intro",
+  "title": "פתיח: פונקציות ופרבולה",
+  "levels": {
+    "3": [
+      "10",
+      "12"
+    ],
+    "4": [
+      "10"
+    ],
+    "5": [
+      "10"
+    ]
   },
-  "warnings": [
-   "no meaningful change for more than 4s: [(5.03, 24.69), (5.1, 44.78)]"
+  "mikud": "",
+  "priority": "normal",
+  "off": [],
+  "playlists": [
+    "math-3-10",
+    "math-3-12",
+    "math-4-10",
+    "math-5-10"
   ],
-  "problems": []
- },
- "source_check": null,
- "youtube": {
-  "url": "https://youtube.com/shorts/g2HlomCupDg",
-  "id": "g2HlomCupDg",
-  "uploaded_at": "2026-12-10T07:54:02Z",
-  "privacy": "private",
-  "updated_at": "2026-12-11T16:56:44Z"
- },
- "instagram": null,
- "tiktok": null,
- "release": {
-  "tag": "math-u04",
-  "asset": "u04-e00-v2.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u04/u04-e00-v2.mp4",
-  "version": 2,
-  "bytes": 34412720,
-  "sha256": "70dc899041dc1fefb2beb161aaa7b9f230516453056dfd00a0f99b290a4824de"
- },
- "published": null,
- "social": [
-  {
-   "network": "youtube",
-   "url": "https://youtube.com/shorts/g2HlomCupDg",
-   "note": ""
-  }
- ]
+  "release_tag": "math-u04",
+  "status": "ready",
+  "script_score": {
+    "total": 100.0,
+    "pass": true,
+    "script_sha": "9e77c40778889dd602f85cd9eef54f8305a97126d61cb220a20cf4ef0e30dd57",
+    "rubric_version": 5
+  },
+  "qa": {
+    "pass": true,
+    "final_sha256": "70dc899041dc1fefb2beb161aaa7b9f230516453056dfd00a0f99b290a4824de",
+    "script_sha": "9e77c40778889dd602f85cd9eef54f8305a97126d61cb220a20cf4ef0e30dd57",
+    "timing_sha": "e845e4ec455cb1edc01f46ee08af5af98cf06a1c6f4716d6133f5af0ecda972d",
+    "scene_sha": "69b84e9e5d09d04c720e9530c5591693884f4ff5d6c9533c9cfba477cc8ec5fc",
+    "checks": {
+      "safezone": true,
+      "cover_3x4": true,
+      "fill": true,
+      "loop": true,
+      "loop_rest": true,
+      "static": true,
+      "reading_rate": true,
+      "symbols": true,
+      "captions": true,
+      "caption_symbols": true,
+      "breadcrumb": true,
+      "collision": true,
+      "side_cards": true,
+      "word_load": true,
+      "motion": true,
+      "audio": true,
+      "math_verify": true
+    },
+    "warnings": [
+      "no meaningful change for more than 4s: [(5.03, 24.69), (5.1, 44.78)]"
+    ],
+    "problems": []
+  },
+  "source_check": null,
+  "youtube": null,
+  "instagram": null,
+  "tiktok": null,
+  "release": {
+    "tag": "math-u04",
+    "asset": "u04-e00-v2.mp4",
+    "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u04/u04-e00-v2.mp4",
+    "version": 2,
+    "bytes": 34412720,
+    "sha256": "70dc899041dc1fefb2beb161aaa7b9f230516453056dfd00a0f99b290a4824de"
+  },
+  "published": null,
+  "social": [
+    {
+      "network": "youtube",
+      "url": "https://youtube.com/shorts/g2HlomCupDg",
+      "note": ""
+    }
+  ],
+  "youtube_replaced": [
+    {
+      "url": "https://youtube.com/shorts/g2HlomCupDg",
+      "id": "g2HlomCupDg",
+      "uploaded_at": "2026-12-10T07:54:02Z",
+      "privacy": "private",
+      "updated_at": "2026-12-11T16:56:44Z",
+      "replaced_by": "v2",
+      "reason": "2026-12-11 remake after owner feedback (unclear hook)"
+    }
+  ]
 }
