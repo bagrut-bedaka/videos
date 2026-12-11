@@ -623,12 +623,11 @@
     "math/u04-e02": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-11",
-          "at": "2026-12-11T13:31:19Z",
-          "id": "toVDGNtXnqM",
+          "at": "2026-12-11T17:55:55Z",
           "url": "https://youtube.com/shorts/toVDGNtXnqM",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "נקודות חיתוך עם הצירים",
@@ -646,6 +645,33 @@
         }
       },
       "title": "תחומי חיוביות ושליליות",
+      "ready": true
+    },
+    "math/u04-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-11",
+          "at": "2026-12-11T17:24:42Z",
+          "url": "https://youtube.com/shorts/sKJc6fSrXYs",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "מהי פונקציה ותחום הגדרה",
+      "ready": true
+    },
+    "math/u04-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-11",
+          "at": "2026-12-11T17:24:46Z",
+          "id": "twnx-M0B8Qc",
+          "url": "https://youtube.com/shorts/twnx-M0B8Qc",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "תחומי עלייה וירידה מגרף",
       "ready": true
     }
   }
