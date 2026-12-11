@@ -633,6 +633,20 @@
       },
       "title": "נקודות חיתוך עם הצירים",
       "ready": true
+    },
+    "math/u04-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-11",
+          "at": "2026-12-11T15:33:41Z",
+          "id": "akUiOf21wso",
+          "url": "https://youtube.com/shorts/akUiOf21wso",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "תחומי חיוביות ושליליות",
+      "ready": true
     }
   }
 }

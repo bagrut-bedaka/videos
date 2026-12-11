@@ -75,5 +75,10 @@
   "bytes": 32909306,
   "sha256": "98cff44dbdd029048f4b2020da06ada1cd176486ee337ff14c149290c7fa5e92"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/akUiOf21wso",
+  "id": "akUiOf21wso",
+  "uploaded_at": "2026-12-11T15:33:41Z"
+ }
 }
