@@ -67,6 +67,13 @@
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u04",
+  "asset": "u04-e03.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u04/u04-e03.mp4",
+  "version": 1,
+  "bytes": 32909306,
+  "sha256": "98cff44dbdd029048f4b2020da06ada1cd176486ee337ff14c149290c7fa5e92"
+ },
  "published": null
 }
