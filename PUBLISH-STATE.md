@@ -57,3 +57,5 @@
 | `math/u04-e07` | צורת קודקוד וצורה מפורקת | [✅](https://youtube.com/shorts/Qw4IDeq1sMo) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e08` | מודל ריבועי: זריקת כדור | [✅](https://youtube.com/shorts/BZSn5OrItA4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e09` | בניית משוואת פרבולה מנתונים | [✅](https://youtube.com/shorts/tAlMIohnKI0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u04-e10` | ישר ופרבולה: מערכת משוואות | [✅](https://youtube.com/shorts/V0D0fm4VlSQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u04-e11` | פולינום: פירוק וסימן | [staged](https://youtube.com/shorts/XkrjEOTBSCc) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |

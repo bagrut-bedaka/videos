@@ -736,6 +736,33 @@
       },
       "title": "בניית משוואת פרבולה מנתונים",
       "ready": true
+    },
+    "math/u04-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-12",
+          "at": "2026-12-12T15:00:56Z",
+          "url": "https://youtube.com/shorts/V0D0fm4VlSQ",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "ישר ופרבולה: מערכת משוואות",
+      "ready": true
+    },
+    "math/u04-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-12",
+          "at": "2026-12-12T15:01:00Z",
+          "id": "XkrjEOTBSCc",
+          "url": "https://youtube.com/shorts/XkrjEOTBSCc",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פולינום: פירוק וסימן",
+      "ready": true
     }
   }
 }
