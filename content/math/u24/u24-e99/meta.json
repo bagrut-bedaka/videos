@@ -7,6 +7,7 @@
  "title": "סיכום: פונקציות טריגונומטריות",
  "levels": {
   "5": [
+   "10",
    "11"
   ]
  },
@@ -14,6 +15,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-5-10",
   "math-5-11"
  ],
  "release_tag": "math-u24",

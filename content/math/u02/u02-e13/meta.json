@@ -17,13 +17,64 @@
   "math-3-10"
  ],
  "release_tag": "math-u02",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 99.0,
+  "pass": true,
+  "script_sha": "8881f34f67de5488ad96c4db2e12655899c0184620636fddffb61ef900bb8259",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "97e08775d7025cabf935d6371f14b983090c765b9f93899451bcd0c69fe249f0",
+  "script_sha": "8881f34f67de5488ad96c4db2e12655899c0184620636fddffb61ef900bb8259",
+  "timing_sha": "ad4e42827d0513464ffdb59bcefccd0dbfd6626ed76d9a301f32dda28f54ffef",
+  "scene_sha": "ed2cc0d42c2d45bf141c928ee79eabb28d2859130a730909ab01b10730604194",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(6.61, 2.72), (8.03, 16.32), (4.26, 24.8), (4.32, 42.56)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/4XrW0TMe3SQ",
+  "id": "4XrW0TMe3SQ",
+  "uploaded_at": "2026-12-06T19:52:58Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u02",
+  "asset": "u02-e13-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u02/u02-e13-v2.mp4",
+  "version": 2,
+  "bytes": 33245856,
+  "sha256": "97e08775d7025cabf935d6371f14b983090c765b9f93899451bcd0c69fe249f0"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/4XrW0TMe3SQ",
+   "note": ""
+  }
+ ]
 }

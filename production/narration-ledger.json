@@ -80,6 +80,209 @@
    "chapter": "2.14",
    "at": "2026-12-04T06:48:31Z",
    "shared": true
+  },
+  {
+   "chapter": "2.16",
+   "at": "2026-12-07T06:40:01Z"
+  },
+  {
+   "chapter": "2.16",
+   "at": "2026-12-07T06:44:16Z"
+  },
+  {
+   "chapter": "2.16",
+   "at": "2026-12-07T06:49:10Z"
+  },
+  {
+   "chapter": "2.99",
+   "at": "2026-12-07T12:04:48Z"
+  },
+  {
+   "chapter": "3.0",
+   "at": "2026-12-07T12:14:29Z"
+  },
+  {
+   "chapter": "3.1",
+   "at": "2026-12-07T15:12:23Z"
+  },
+  {
+   "chapter": "3.11",
+   "at": "2026-12-07T16:07:57Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
+  },
+  {
+   "chapter": "3.12",
+   "at": "2026-12-07T16:07:57Z",
+   "shared": true,
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
+  },
+  {
+   "chapter": "3.11",
+   "at": "2026-12-07T16:29:35Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
+  },
+  {
+   "chapter": "3.12",
+   "at": "2026-12-07T16:29:35Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
+  },
+  {
+   "chapter": "3.12",
+   "at": "2026-12-07T16:42:32Z",
+   "note": "showcase experiment (hook versions of 3.1), not the real narration of this chapter",
+   "showcase": true
+  },
+  {
+   "chapter": "3.2",
+   "at": "2026-12-07T17:52:52Z"
+  },
+  {
+   "chapter": "3.3",
+   "at": "2026-12-07T20:07:23Z"
+  },
+  {
+   "chapter": "3.4",
+   "at": "2026-12-08T06:01:37Z"
+  },
+  {
+   "chapter": "3.4",
+   "at": "2026-12-08T06:07:16Z"
+  },
+  {
+   "chapter": "3.4",
+   "at": "2026-12-08T06:11:43Z"
+  },
+  {
+   "chapter": "3.5",
+   "at": "2026-12-08T06:11:51Z"
+  },
+  {
+   "chapter": "3.5",
+   "at": "2026-12-08T06:25:47Z"
+  },
+  {
+   "chapter": "3.6",
+   "at": "2026-12-08T06:59:18Z"
+  },
+  {
+   "chapter": "3.7",
+   "at": "2026-12-08T07:14:39Z"
+  },
+  {
+   "chapter": "3.9",
+   "at": "2026-12-08T14:39:31Z"
+  },
+  {
+   "chapter": "3.8",
+   "at": "2026-12-08T14:50:07Z"
+  },
+  {
+   "chapter": "3.8",
+   "at": "2026-12-08T15:02:08Z"
+  },
+  {
+   "chapter": "3.8",
+   "at": "2026-12-08T15:12:30Z"
+  },
+  {
+   "chapter": "3.8",
+   "at": "2026-12-08T15:18:06Z"
+  },
+  {
+   "chapter": "3.10",
+   "at": "2026-12-08T15:31:23Z"
+  },
+  {
+   "chapter": "3.12",
+   "at": "2026-12-08T16:26:56Z"
+  },
+  {
+   "chapter": "3.11",
+   "at": "2026-12-08T18:12:35Z"
+  },
+  {
+   "chapter": "3.11",
+   "at": "2026-12-08T18:30:30Z"
+  },
+  {
+   "chapter": "3.99",
+   "at": "2026-12-09T05:10:45Z"
+  },
+  {
+   "chapter": "3.99",
+   "at": "2026-12-09T05:14:53Z"
+  },
+  {
+   "chapter": "4.0",
+   "at": "2026-12-09T06:56:15Z"
+  },
+  {
+   "chapter": "4.1",
+   "at": "2026-12-10T06:41:43Z"
+  },
+  {
+   "chapter": "4.2",
+   "at": "2026-12-11T01:05:23Z"
+  },
+  {
+   "chapter": "4.3",
+   "at": "2026-12-11T01:09:58Z"
+  },
+  {
+   "chapter": "4.4",
+   "at": "2026-12-11T14:40:38Z"
+  },
+  {
+   "chapter": "4.1",
+   "at": "2026-12-11T14:50:36Z"
+  },
+  {
+   "chapter": "4.0",
+   "at": "2026-12-11T14:54:20Z"
+  },
+  {
+   "chapter": "4.5",
+   "at": "2026-12-11T17:00:53Z"
+  },
+  {
+   "chapter": "4.5",
+   "at": "2026-12-11T17:11:44Z"
+  },
+  {
+   "chapter": "4.6",
+   "at": "2026-12-11T17:54:07Z"
+  },
+  {
+   "chapter": "4.7",
+   "at": "2026-12-11T18:07:19Z"
+  },
+  {
+   "chapter": "4.7",
+   "at": "2026-12-11T18:19:34Z"
+  },
+  {
+   "chapter": "4.7",
+   "at": "2026-12-11T19:47:33Z"
+  },
+  {
+   "chapter": "4.8",
+   "at": "2026-12-12T05:50:19Z"
+  },
+  {
+   "chapter": "4.9",
+   "at": "2026-12-12T07:04:40Z"
+  },
+  {
+   "chapter": "4.10",
+   "at": "2026-12-12T08:44:49Z"
+  },
+  {
+   "chapter": "4.11",
+   "at": "2026-12-12T09:33:43Z"
   }
  ]
 }
