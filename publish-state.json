@@ -701,12 +701,11 @@
     "math/u04-e08": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-12",
-          "at": "2026-12-12T07:28:49Z",
-          "id": "BZSn5OrItA4",
+          "at": "2026-12-12T08:55:10Z",
           "url": "https://youtube.com/shorts/BZSn5OrItA4",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מודל ריבועי: זריקת כדור",
