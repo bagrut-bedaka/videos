@@ -54,3 +54,4 @@
 | `math/u04-e04` | תחומי עלייה וירידה מגרף | [✅](https://youtube.com/shorts/twnx-M0B8Qc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e05` | הפרבולה y=ax²+bx+c | [✅](https://youtube.com/shorts/83_jJmSxON8) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e06` | קודקוד: x=−b/2a | [✅](https://youtube.com/shorts/bAkG00ss5jI) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u04-e08` | מודל ריבועי: זריקת כדור | [staged](https://youtube.com/shorts/BZSn5OrItA4) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |

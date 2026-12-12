@@ -697,6 +697,20 @@
       },
       "title": "קודקוד: x=−b/2a",
       "ready": true
+    },
+    "math/u04-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-12",
+          "at": "2026-12-12T07:28:49Z",
+          "id": "BZSn5OrItA4",
+          "url": "https://youtube.com/shorts/BZSn5OrItA4",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מודל ריבועי: זריקת כדור",
+      "ready": true
     }
   }
 }
