@@ -753,12 +753,11 @@
     "math/u04-e11": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-12",
-          "at": "2026-12-12T15:01:00Z",
-          "id": "XkrjEOTBSCc",
+          "at": "2026-12-12T15:16:21Z",
           "url": "https://youtube.com/shorts/XkrjEOTBSCc",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "פולינום: פירוק וסימן",
