@@ -17,9 +17,44 @@
   "math-3-12"
  ],
  "release_tag": "math-u04",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 97.0,
+  "pass": true,
+  "script_sha": "5cea45622612bf48e46c150d433323043636611991d4fd01075052d28a43481b",
+  "rubric_version": 5
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "df4257f825eb355f9c7468371887d7f263f7343d31fbd026e3e61d23d6f5987e",
+  "script_sha": "5cea45622612bf48e46c150d433323043636611991d4fd01075052d28a43481b",
+  "timing_sha": "2e6ac7fee06a9c9ff97bb2afa283208348442d4a186203a1eb4410cabdbd6836",
+  "scene_sha": "ebebf5584f8dfcc0fd6d190a8171d3879d1eb1a20ae11f146f24ae0a3d7792f8",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "5 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(6.51, 6.19), (4.43, 17.06), (4.12, 26.34)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
