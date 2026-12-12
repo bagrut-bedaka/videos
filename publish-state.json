@@ -711,6 +711,19 @@
       },
       "title": "מודל ריבועי: זריקת כדור",
       "ready": true
+    },
+    "math/u04-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-12",
+          "at": "2026-12-12T08:38:34Z",
+          "url": "https://youtube.com/shorts/Qw4IDeq1sMo",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "צורת קודקוד וצורה מפורקת",
+      "ready": true
     }
   }
 }
