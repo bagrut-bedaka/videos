@@ -56,3 +56,4 @@
 | `math/u04-e06` | קודקוד: x=−b/2a | [✅](https://youtube.com/shorts/bAkG00ss5jI) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e07` | צורת קודקוד וצורה מפורקת | [✅](https://youtube.com/shorts/Qw4IDeq1sMo) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e08` | מודל ריבועי: זריקת כדור | [✅](https://youtube.com/shorts/BZSn5OrItA4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u04-e09` | בניית משוואת פרבולה מנתונים | [✅](https://youtube.com/shorts/tAlMIohnKI0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

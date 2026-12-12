@@ -723,6 +723,19 @@
       },
       "title": "צורת קודקוד וצורה מפורקת",
       "ready": true
+    },
+    "math/u04-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-12",
+          "at": "2026-12-12T09:11:47Z",
+          "url": "https://youtube.com/shorts/tAlMIohnKI0",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "בניית משוואת פרבולה מנתונים",
+      "ready": true
     }
   }
 }
