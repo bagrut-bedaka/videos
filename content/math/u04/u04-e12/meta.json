@@ -21,9 +21,44 @@
   "math-5-10"
  ],
  "release_tag": "math-u04",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "script_sha": "f98ccd3bc218d086771d6ba9c4674526a96bbffa2c96d700c2a61830f5c63227",
+  "rubric_version": 5
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "75c41b02c5ac8b96e0187b9d9128fa9eb8ccaba558d5eef4bfccd2d5897e50b7",
+  "script_sha": "f98ccd3bc218d086771d6ba9c4674526a96bbffa2c96d700c2a61830f5c63227",
+  "timing_sha": "9d6fa16e1c3f8a1d360a41e1f13536f8ed94479e4485c68eaaad3541a4154cee",
+  "scene_sha": "318780ff50dc125be0832901450ac647907a3ce01748850a0e2238fa428d8410",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "1 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(5.58, 14.68), (5.88, 43.46)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
