@@ -779,12 +779,11 @@
     "math/u04-e13": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-13",
-          "at": "2026-12-13T07:54:58Z",
-          "id": "inZVXIngcOA",
+          "at": "2026-12-13T08:11:11Z",
           "url": "https://youtube.com/shorts/inZVXIngcOA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "פונקציות חזקה ושורש",
