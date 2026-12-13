@@ -762,6 +762,33 @@
       },
       "title": "פולינום: פירוק וסימן",
       "ready": true
+    },
+    "math/u04-e12": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-13",
+          "at": "2026-12-13T07:54:55Z",
+          "url": "https://youtube.com/shorts/rlVJ1sh3Tt4",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "אי־שוויון ריבועי, גם בעזרת גרף",
+      "ready": true
+    },
+    "math/u04-e13": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-13",
+          "at": "2026-12-13T07:54:58Z",
+          "id": "inZVXIngcOA",
+          "url": "https://youtube.com/shorts/inZVXIngcOA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פונקציות חזקה ושורש",
+      "ready": true
     }
   }
 }
