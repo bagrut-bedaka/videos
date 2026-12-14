@@ -61,3 +61,4 @@
 | `math/u04-e11` | פולינום: פירוק וסימן | [✅](https://youtube.com/shorts/XkrjEOTBSCc) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e12` | אי־שוויון ריבועי, גם בעזרת גרף | [✅](https://youtube.com/shorts/rlVJ1sh3Tt4) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e13` | פונקציות חזקה ושורש | [✅](https://youtube.com/shorts/inZVXIngcOA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u04-e14` | הזזות ומתיחות של גרף | [✅](https://youtube.com/shorts/tfv-Y5TAcDk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

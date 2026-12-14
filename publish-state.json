@@ -788,6 +788,19 @@
       },
       "title": "פונקציות חזקה ושורש",
       "ready": true
+    },
+    "math/u04-e14": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-14",
+          "at": "2026-12-14T07:08:17Z",
+          "url": "https://youtube.com/shorts/tfv-Y5TAcDk",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "הזזות ומתיחות של גרף",
+      "ready": true
     }
   }
 }
