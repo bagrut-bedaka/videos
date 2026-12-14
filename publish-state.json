@@ -801,6 +801,19 @@
       },
       "title": "הזזות ומתיחות של גרף",
       "ready": true
+    },
+    "math/u04-e15": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-14",
+          "at": "2026-12-14T07:38:30Z",
+          "url": "https://youtube.com/shorts/I5JJCQdJlCw",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "ערך מוחלט",
+      "ready": true
     }
   }
 }
