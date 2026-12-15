@@ -814,6 +814,19 @@
       },
       "title": "ערך מוחלט",
       "ready": true
+    },
+    "math/u04-e16": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-15",
+          "at": "2026-12-15T07:51:29Z",
+          "url": "https://youtube.com/shorts/RUL6g2Lgwmw",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "פונקציה זוגית ואי־זוגית",
+      "ready": true
     }
   }
 }

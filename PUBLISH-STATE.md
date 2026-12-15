@@ -63,3 +63,4 @@
 | `math/u04-e13` | פונקציות חזקה ושורש | [✅](https://youtube.com/shorts/inZVXIngcOA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u04-e14` | הזזות ומתיחות של גרף | [✅](https://youtube.com/shorts/tfv-Y5TAcDk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e15` | ערך מוחלט | [✅](https://youtube.com/shorts/I5JJCQdJlCw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u04-e16` | פונקציה זוגית ואי־זוגית | [✅](https://youtube.com/shorts/RUL6g2Lgwmw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
