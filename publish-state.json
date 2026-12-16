@@ -827,6 +827,19 @@
       },
       "title": "פונקציה זוגית ואי־זוגית",
       "ready": true
+    },
+    "math/u04-e17": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-16",
+          "at": "2026-12-16T07:55:57Z",
+          "url": "https://youtube.com/shorts/2XqBddO8mB0",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "התאמת גרף לנוסחה",
+      "ready": true
     }
   }
 }

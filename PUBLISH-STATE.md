@@ -64,3 +64,4 @@
 | `math/u04-e14` | הזזות ומתיחות של גרף | [✅](https://youtube.com/shorts/tfv-Y5TAcDk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e15` | ערך מוחלט | [✅](https://youtube.com/shorts/I5JJCQdJlCw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e16` | פונקציה זוגית ואי־זוגית | [✅](https://youtube.com/shorts/RUL6g2Lgwmw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u04-e17` | התאמת גרף לנוסחה | [✅](https://youtube.com/shorts/2XqBddO8mB0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
