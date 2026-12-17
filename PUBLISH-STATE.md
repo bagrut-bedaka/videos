@@ -66,3 +66,4 @@
 | `math/u04-e16` | פונקציה זוגית ואי־זוגית | [✅](https://youtube.com/shorts/RUL6g2Lgwmw) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e17` | התאמת גרף לנוסחה | [✅](https://youtube.com/shorts/2XqBddO8mB0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e99` | סיכום: פונקציות ופרבולה | [✅](https://youtube.com/shorts/PEB2VEnnjjg) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u05-e00` | פתיח: סטטיסטיקה | [staged](https://youtube.com/shorts/7p-yzB0ED20) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |

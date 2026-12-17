@@ -853,6 +853,20 @@
       },
       "title": "סיכום: פונקציות ופרבולה",
       "ready": true
+    },
+    "math/u05-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-17",
+          "at": "2026-12-17T10:41:16Z",
+          "id": "7p-yzB0ED20",
+          "url": "https://youtube.com/shorts/7p-yzB0ED20",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פתיח: סטטיסטיקה",
+      "ready": true
     }
   }
 }
