@@ -883,12 +883,11 @@
     "math/u05-e02": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-17",
-          "at": "2026-12-17T12:46:44Z",
-          "id": "0EgzlkFBUtM",
+          "at": "2026-12-17T16:39:22Z",
           "url": "https://youtube.com/shorts/0EgzlkFBUtM",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "טבלת שכיחויות",
