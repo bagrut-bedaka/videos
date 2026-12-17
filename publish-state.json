@@ -840,6 +840,19 @@
       },
       "title": "התאמת גרף לנוסחה",
       "ready": true
+    },
+    "math/u04-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-17",
+          "at": "2026-12-17T06:53:07Z",
+          "url": "https://youtube.com/shorts/PEB2VEnnjjg",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "סיכום: פונקציות ופרבולה",
+      "ready": true
     }
   }
 }
