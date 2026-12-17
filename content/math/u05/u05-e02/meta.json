@@ -70,5 +70,10 @@
   "bytes": 25001603,
   "sha256": "0d6406056a1200c3e07e0abdd664a4506b42f6dbfd231abf6932664dc2e7f3f0"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/0EgzlkFBUtM",
+  "id": "0EgzlkFBUtM",
+  "uploaded_at": "2026-12-17T12:46:44Z"
+ }
 }

@@ -881,6 +881,20 @@
       },
       "title": "סוגי משתנים: מה מותר לחשב",
       "ready": true
+    },
+    "math/u05-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-17",
+          "at": "2026-12-17T12:46:44Z",
+          "id": "0EgzlkFBUtM",
+          "url": "https://youtube.com/shorts/0EgzlkFBUtM",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "טבלת שכיחויות",
+      "ready": true
     }
   }
 }
