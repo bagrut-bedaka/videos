@@ -870,12 +870,11 @@
     "math/u05-e01": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-17",
-          "at": "2026-12-17T11:36:06Z",
-          "id": "0mhTMm0kXOg",
+          "at": "2026-12-17T15:38:18Z",
           "url": "https://youtube.com/shorts/0mhTMm0kXOg",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "סוגי משתנים: מה מותר לחשב",

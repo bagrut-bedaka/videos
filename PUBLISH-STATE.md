@@ -67,5 +67,5 @@
 | `math/u04-e17` | התאמת גרף לנוסחה | [✅](https://youtube.com/shorts/2XqBddO8mB0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u04-e99` | סיכום: פונקציות ופרבולה | [✅](https://youtube.com/shorts/PEB2VEnnjjg) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e00` | פתיח: סטטיסטיקה | [✅](https://youtube.com/shorts/7p-yzB0ED20) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u05-e01` | סוגי משתנים: מה מותר לחשב | [staged](https://youtube.com/shorts/0mhTMm0kXOg) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u05-e01` | סוגי משתנים: מה מותר לחשב | [✅](https://youtube.com/shorts/0mhTMm0kXOg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e02` | טבלת שכיחויות | [staged](https://youtube.com/shorts/0EgzlkFBUtM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
