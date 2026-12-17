@@ -892,6 +892,19 @@
       },
       "title": "טבלת שכיחויות",
       "ready": true
+    },
+    "math/u05-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-17",
+          "at": "2026-12-17T17:31:51Z",
+          "url": "https://youtube.com/shorts/9kplFQbcERA",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "עמודות ופיקטוגרמה",
+      "ready": true
     }
   }
 }

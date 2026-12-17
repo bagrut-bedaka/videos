@@ -17,7 +17,7 @@
   "math-3-10"
  ],
  "release_tag": "math-u05",
- "status": "ready",
+ "status": "published",
  "script_score": {
   "total": 96.0,
   "pass": true,
@@ -55,7 +55,11 @@
   "problems": []
  },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/9kplFQbcERA",
+  "id": "9kplFQbcERA",
+  "uploaded_at": "2026-12-17T17:31:51Z"
+ },
  "instagram": null,
  "tiktok": null,
  "release": {
@@ -66,5 +70,12 @@
   "bytes": 25160996,
   "sha256": "374c9471ebb7f3cf034112b0e2e7c8946c7818d3ffd9dfc13063d9ba81c51248"
  },
- "published": null
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/9kplFQbcERA",
+   "note": ""
+  }
+ ]
 }
