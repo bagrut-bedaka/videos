@@ -867,6 +867,20 @@
       },
       "title": "פתיח: סטטיסטיקה",
       "ready": true
+    },
+    "math/u05-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-17",
+          "at": "2026-12-17T11:36:06Z",
+          "id": "0mhTMm0kXOg",
+          "url": "https://youtube.com/shorts/0mhTMm0kXOg",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סוגי משתנים: מה מותר לחשב",
+      "ready": true
     }
   }
 }
