@@ -58,6 +58,13 @@
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u05",
+  "asset": "u05-e04.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u05/u05-e04.mp4",
+  "version": 1,
+  "bytes": 25612772,
+  "sha256": "c1bcd1f7ea21f5b06c85002a3f3676f57502ff179fc001757e1732f696278e94"
+ },
  "published": null
 }
