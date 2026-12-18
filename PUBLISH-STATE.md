@@ -73,3 +73,4 @@
 | `math/u05-e04` | דיאגרמת עוגה | [✅](https://youtube.com/shorts/iYJyge7JXMA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e05` | היסטוגרמה וטבלה מקובצת | [✅](https://youtube.com/shorts/lJAMmqoPnVw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e06` | ממוצע | [✅](https://youtube.com/shorts/uVKgDyBlno4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u05-e07` | ממוצע משוקלל | [staged](https://youtube.com/shorts/RFH1fEq7HJ8) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
