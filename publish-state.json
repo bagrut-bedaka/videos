@@ -971,6 +971,20 @@
       },
       "title": "נתון חסר לפי הממוצע",
       "ready": true
+    },
+    "math/u05-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-18",
+          "at": "2026-12-18T10:41:00Z",
+          "id": "w-hIdwjqhmA",
+          "url": "https://youtube.com/shorts/w-hIdwjqhmA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "חציון",
+      "ready": true
     }
   }
 }
