@@ -905,6 +905,33 @@
       },
       "title": "עמודות ופיקטוגרמה",
       "ready": true
+    },
+    "math/u05-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-18",
+          "at": "2026-12-18T06:52:53Z",
+          "url": "https://youtube.com/shorts/iYJyge7JXMA",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "דיאגרמת עוגה",
+      "ready": true
+    },
+    "math/u05-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-18",
+          "at": "2026-12-18T06:52:57Z",
+          "id": "lJAMmqoPnVw",
+          "url": "https://youtube.com/shorts/lJAMmqoPnVw",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "היסטוגרמה וטבלה מקובצת",
+      "ready": true
     }
   }
 }

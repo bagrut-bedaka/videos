@@ -70,3 +70,5 @@
 | `math/u05-e01` | סוגי משתנים: מה מותר לחשב | [✅](https://youtube.com/shorts/0mhTMm0kXOg) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e02` | טבלת שכיחויות | [✅](https://youtube.com/shorts/0EgzlkFBUtM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e03` | עמודות ופיקטוגרמה | [✅](https://youtube.com/shorts/9kplFQbcERA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u05-e04` | דיאגרמת עוגה | [✅](https://youtube.com/shorts/iYJyge7JXMA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u05-e05` | היסטוגרמה וטבלה מקובצת | [staged](https://youtube.com/shorts/lJAMmqoPnVw) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
