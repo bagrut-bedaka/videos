@@ -944,6 +944,20 @@
       },
       "title": "ממוצע",
       "ready": true
+    },
+    "math/u05-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-18",
+          "at": "2026-12-18T08:47:24Z",
+          "id": "RFH1fEq7HJ8",
+          "url": "https://youtube.com/shorts/RFH1fEq7HJ8",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ממוצע משוקלל",
+      "ready": true
     }
   }
 }
