@@ -983,6 +983,19 @@
       },
       "title": "חציון",
       "ready": true
+    },
+    "math/u05-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-18",
+          "at": "2026-12-18T18:08:16Z",
+          "url": "https://youtube.com/shorts/59qlY4XVmJE",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "שכיח",
+      "ready": true
     }
   }
 }

@@ -76,3 +76,4 @@
 | `math/u05-e07` | ממוצע משוקלל | [✅](https://youtube.com/shorts/RFH1fEq7HJ8) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e08` | נתון חסר לפי הממוצע | [✅](https://youtube.com/shorts/_nOp2j4t_fA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e09` | חציון | [✅](https://youtube.com/shorts/w-hIdwjqhmA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u05-e10` | שכיח | [✅](https://youtube.com/shorts/59qlY4XVmJE) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
