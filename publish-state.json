@@ -948,15 +948,28 @@
     "math/u05-e07": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-18",
-          "at": "2026-12-18T08:47:24Z",
-          "id": "RFH1fEq7HJ8",
+          "at": "2026-12-18T09:44:30Z",
           "url": "https://youtube.com/shorts/RFH1fEq7HJ8",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "ממוצע משוקלל",
+      "ready": true
+    },
+    "math/u05-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-18",
+          "at": "2026-12-18T09:44:35Z",
+          "id": "_nOp2j4t_fA",
+          "url": "https://youtube.com/shorts/_nOp2j4t_fA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "נתון חסר לפי הממוצע",
       "ready": true
     }
   }
