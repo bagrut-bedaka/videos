@@ -72,4 +72,4 @@
 | `math/u05-e03` | עמודות ופיקטוגרמה | [✅](https://youtube.com/shorts/9kplFQbcERA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e04` | דיאגרמת עוגה | [✅](https://youtube.com/shorts/iYJyge7JXMA) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e05` | היסטוגרמה וטבלה מקובצת | [✅](https://youtube.com/shorts/lJAMmqoPnVw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u05-e06` | ממוצע | [staged](https://youtube.com/shorts/uVKgDyBlno4) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u05-e06` | ממוצע | [✅](https://youtube.com/shorts/uVKgDyBlno4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |

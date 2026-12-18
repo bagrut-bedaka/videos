@@ -935,12 +935,11 @@
     "math/u05-e06": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-18",
-          "at": "2026-12-18T07:58:41Z",
-          "id": "uVKgDyBlno4",
+          "at": "2026-12-18T08:08:14Z",
           "url": "https://youtube.com/shorts/uVKgDyBlno4",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "ממוצע",
