@@ -974,12 +974,11 @@
     "math/u05-e09": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-18",
-          "at": "2026-12-18T10:41:00Z",
-          "id": "w-hIdwjqhmA",
+          "at": "2026-12-18T15:08:55Z",
           "url": "https://youtube.com/shorts/w-hIdwjqhmA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "חציון",
