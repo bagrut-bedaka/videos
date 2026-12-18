@@ -931,6 +931,20 @@
       },
       "title": "היסטוגרמה וטבלה מקובצת",
       "ready": true
+    },
+    "math/u05-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-18",
+          "at": "2026-12-18T07:58:41Z",
+          "id": "uVKgDyBlno4",
+          "url": "https://youtube.com/shorts/uVKgDyBlno4",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ממוצע",
+      "ready": true
     }
   }
 }
