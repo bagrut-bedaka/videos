@@ -961,12 +961,11 @@
     "math/u05-e08": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-18",
-          "at": "2026-12-18T09:44:35Z",
-          "id": "_nOp2j4t_fA",
+          "at": "2026-12-18T14:44:09Z",
           "url": "https://youtube.com/shorts/_nOp2j4t_fA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "נתון חסר לפי הממוצע",
