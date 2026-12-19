@@ -996,6 +996,20 @@
       },
       "title": "שכיח",
       "ready": true
+    },
+    "math/u05-e12": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-19",
+          "at": "2026-12-19T06:45:43Z",
+          "id": "57QB2KWYrYQ",
+          "url": "https://youtube.com/shorts/57QB2KWYrYQ",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "טווח וסטיית תקן",
+      "ready": true
     }
   }
 }

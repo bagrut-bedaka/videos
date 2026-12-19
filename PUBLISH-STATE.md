@@ -77,3 +77,4 @@
 | `math/u05-e08` | נתון חסר לפי הממוצע | [✅](https://youtube.com/shorts/_nOp2j4t_fA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e09` | חציון | [✅](https://youtube.com/shorts/w-hIdwjqhmA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e10` | שכיח | [✅](https://youtube.com/shorts/59qlY4XVmJE) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u05-e12` | טווח וסטיית תקן | [staged](https://youtube.com/shorts/57QB2KWYrYQ) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
