@@ -1076,6 +1076,19 @@
       },
       "title": "ישר רגרסיה: שיפוע ומתאם",
       "ready": true
+    },
+    "math/u90-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-19",
+          "at": "2026-12-19T10:46:06Z",
+          "url": "https://youtube.com/shorts/n1bpU3SDeg0",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0)",
+      "ready": true
     }
   }
 }

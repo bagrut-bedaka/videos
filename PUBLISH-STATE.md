@@ -83,3 +83,4 @@
 | `math/u05-e15` | שינוי לינארי וסטיית תקן | [✅](https://youtube.com/shorts/1mAhjcLypBY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e16` | תרשים פיזור ומקדם המתאם | [staged](https://youtube.com/shorts/1nRJQd5ghWI) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u05-e17` | ישר רגרסיה: שיפוע ומתאם | [staged](https://youtube.com/shorts/FPPvK8pNgKA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

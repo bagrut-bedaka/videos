@@ -11,7 +11,7 @@
  "off": [],
  "playlists": [],
  "release_tag": "math-u90",
- "status": "ready",
+ "status": "published",
  "script_score": null,
  "note": "Experiment outside the curriculum (unit 90): new-format remake of 4.0, compared to 3mPVRfghwuY. levels is empty on purpose: never part of the course order, never picked by next_chapter.",
  "release": {
@@ -21,5 +21,17 @@
   "version": 1,
   "bytes": 11191724,
   "sha256": "d1aedab3a2665a4e08b291402947f0ab21576241facdd03010f7ff5733cc2608"
- }
+ },
+ "youtube": {
+  "url": "https://youtube.com/shorts/n1bpU3SDeg0",
+  "id": "n1bpU3SDeg0",
+  "uploaded_at": "2026-12-19T10:46:06Z"
+ },
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/n1bpU3SDeg0",
+   "note": ""
+  }
+ ]
 }
