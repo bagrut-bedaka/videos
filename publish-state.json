@@ -1062,6 +1062,20 @@
       },
       "title": "תרשים פיזור ומקדם המתאם",
       "ready": true
+    },
+    "math/u05-e17": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-19",
+          "at": "2026-12-19T10:30:09Z",
+          "id": "FPPvK8pNgKA",
+          "url": "https://youtube.com/shorts/FPPvK8pNgKA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ישר רגרסיה: שיפוע ומתאם",
+      "ready": true
     }
   }
 }
