@@ -1048,6 +1048,20 @@
       },
       "title": "שינוי לינארי וסטיית תקן",
       "ready": true
+    },
+    "math/u05-e16": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-19",
+          "at": "2026-12-19T09:35:49Z",
+          "id": "1nRJQd5ghWI",
+          "url": "https://youtube.com/shorts/1nRJQd5ghWI",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "תרשים פיזור ומקדם המתאם",
+      "ready": true
     }
   }
 }

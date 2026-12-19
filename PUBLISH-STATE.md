@@ -81,3 +81,4 @@
 | `math/u05-e12` | טווח וסטיית תקן | [✅](https://youtube.com/shorts/57QB2KWYrYQ) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e14` | שילוב מדדי מרכז ופיזור | [✅](https://youtube.com/shorts/P9jpqTnWFlQ) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e15` | שינוי לינארי וסטיית תקן | [✅](https://youtube.com/shorts/1mAhjcLypBY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u05-e16` | תרשים פיזור ומקדם המתאם | [staged](https://youtube.com/shorts/1nRJQd5ghWI) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
