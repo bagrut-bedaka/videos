@@ -1035,6 +1035,19 @@
       },
       "title": "שילוב מדדי מרכז ופיזור",
       "ready": true
+    },
+    "math/u05-e15": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-19",
+          "at": "2026-12-19T09:08:17Z",
+          "url": "https://youtube.com/shorts/1mAhjcLypBY",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "שינוי לינארי וסטיית תקן",
+      "ready": true
     }
   }
 }
