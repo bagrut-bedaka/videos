@@ -1065,12 +1065,11 @@
     "math/u05-e17": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-19",
-          "at": "2026-12-19T10:30:09Z",
-          "id": "FPPvK8pNgKA",
+          "at": "2026-12-19T15:30:21Z",
           "url": "https://youtube.com/shorts/FPPvK8pNgKA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "ישר רגרסיה: שיפוע ומתאם",
