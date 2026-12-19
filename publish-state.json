@@ -1000,12 +1000,11 @@
     "math/u05-e12": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-19",
-          "at": "2026-12-19T06:45:43Z",
-          "id": "57QB2KWYrYQ",
+          "at": "2026-12-19T08:08:03Z",
           "url": "https://youtube.com/shorts/57QB2KWYrYQ",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "טווח וסטיית תקן",

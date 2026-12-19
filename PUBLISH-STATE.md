@@ -78,5 +78,5 @@
 | `math/u05-e09` | חציון | [✅](https://youtube.com/shorts/w-hIdwjqhmA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e10` | שכיח | [✅](https://youtube.com/shorts/59qlY4XVmJE) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e11` | שונות | [✅](https://youtube.com/shorts/inl050EM2NY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
-| `math/u05-e12` | טווח וסטיית תקן | [staged](https://youtube.com/shorts/57QB2KWYrYQ) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u05-e12` | טווח וסטיית תקן | [✅](https://youtube.com/shorts/57QB2KWYrYQ) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e14` | שילוב מדדי מרכז ופיזור | [staged](https://youtube.com/shorts/P9jpqTnWFlQ) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
