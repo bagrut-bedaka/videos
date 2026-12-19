@@ -1052,12 +1052,11 @@
     "math/u05-e16": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-19",
-          "at": "2026-12-19T09:35:49Z",
-          "id": "1nRJQd5ghWI",
+          "at": "2026-12-19T14:29:58Z",
           "url": "https://youtube.com/shorts/1nRJQd5ghWI",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "תרשים פיזור ומקדם המתאם",
