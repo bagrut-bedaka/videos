@@ -1010,6 +1010,33 @@
       },
       "title": "טווח וסטיית תקן",
       "ready": true
+    },
+    "math/u05-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-19",
+          "at": "2026-12-19T07:45:05Z",
+          "url": "https://youtube.com/shorts/inl050EM2NY",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "שונות",
+      "ready": true
+    },
+    "math/u05-e14": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-19",
+          "at": "2026-12-19T07:45:10Z",
+          "id": "P9jpqTnWFlQ",
+          "url": "https://youtube.com/shorts/P9jpqTnWFlQ",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "שילוב מדדי מרכז ופיזור",
+      "ready": true
     }
   }
 }
