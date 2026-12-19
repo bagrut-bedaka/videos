@@ -7,10 +7,12 @@
  "title": "פתיח: סטטיסטיקה",
  "levels": {
   "3": [
-   "10"
+   "10",
+   "11"
   ],
   "4": [
-   "10"
+   "10",
+   "11"
   ]
  },
  "mikud": "",
@@ -18,16 +20,70 @@
  "off": [],
  "playlists": [
   "math-3-10",
-  "math-4-10"
+  "math-3-11",
+  "math-4-10",
+  "math-4-11"
  ],
  "release_tag": "math-u05",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 96.0,
+  "pass": true,
+  "script_sha": "bd4ac69bb51adec9be8a5d1cab81b23d0a6b06a7149d0469406ff70eca759e3c",
+  "rubric_version": 5
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "f27d44d16fe4f8b20ec5d6449e539423cb3b747c6c83caca74449e1229eac3da",
+  "script_sha": "bd4ac69bb51adec9be8a5d1cab81b23d0a6b06a7149d0469406ff70eca759e3c",
+  "timing_sha": "f437c96ef824eb06b5129160f8f5ed9035e52cac595ca84c32de417dec89baaf",
+  "scene_sha": "2571fa0f6ab9b0ffb4a978c693aeb92911a1594dd1cae4a2a89f6dfd32fc3194",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "no meaningful change for more than 4s: [(4.2, 2.96), (5.39, 24.75)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/7p-yzB0ED20",
+  "id": "7p-yzB0ED20",
+  "uploaded_at": "2026-12-17T14:45:54Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u05",
+  "asset": "u05-e00.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u05/u05-e00.mp4",
+  "version": 1,
+  "bytes": 25942061,
+  "sha256": "f27d44d16fe4f8b20ec5d6449e539423cb3b747c6c83caca74449e1229eac3da"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/7p-yzB0ED20",
+   "note": ""
+  }
+ ]
 }

@@ -1,0 +1,196 @@
+{
+ "id": "2.99",
+ "title": "סיכום: אחוזים ומודלים קוויים",
+ "lang": "he",
+ "backend": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "format": 2,
+ "wps": 2.3,
+ "lead": 0.15,
+ "tail": 0.5,
+ "example": "Cinema: ticket 40 NIS with 25% youth discount, monthly subscription 60 NIS plus 10 NIS per movie; when does the subscription pay off? Tool 1, percent as factor: 1 - 0.25 = 0.75, 40*0.75 = 30 NIS per movie. Tool 2, line y = mx + b: subscription y = 10x + 60 (m = 10 per movie, b = 60 fixed), ticket y = 30x (b = 0). Tool 3, break-even equation: 30x = 10x + 60, subtract 10x from both sides: 20x = 60, divide by 20: x = 3; 90 NIS in both; above 3 movies the subscription. Self-test: 50% discount, 40*0.5 = 20, 20x = 10x + 60, x = 6, 120 NIS in both; above 6 movies.",
+ "complex": [
+  "mult",
+  "model",
+  "solve"
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "text": "כרטיס או מנוי?",
+   "pause": 0.5,
+   "tone": "hook",
+   "stress": "מנוי"
+  },
+  {
+   "id": "show",
+   "text": "כרטיס: ארבעים שקלים, עם עשרים וחמישה אחוז הנחה. מנוי: שישים בחודש, ועוד עשרה לסרט.",
+   "pause": 0.4,
+   "tone": "build",
+   "stress": "הנחה",
+   "caption": "כרטיס: 40 שקלים, עם 25% הנחה. מנוי: 60 בחודש, ועוד 10 לסרט."
+  },
+  {
+   "id": "task",
+   "text": "המשימה היא למצוא מתי המנוי משתלם.",
+   "pause": 0.4,
+   "tone": "build",
+   "stress": "משתלם"
+  },
+  {
+   "id": "lead",
+   "text": "בדוגמה הבאה נסמן: מספר הסרטים איקס, והמחיר וואי.",
+   "pause": 0.4,
+   "tone": "brisk",
+   "caption": "בדוגמה הבאה נסמן: מספר הסרטים x, והמחיר y."
+  },
+  {
+   "id": "rule",
+   "text": "אחוזים הופכים לכפל, מחיר לפי שימוש לקו, ונקודת איזון למשוואה.",
+   "pause": 0.7,
+   "tone": "message",
+   "stress": "הופכים"
+  },
+  {
+   "id": "pct",
+   "text": "משלמים שבעים וחמישה אחוז מהמחיר.",
+   "pause": 0.5,
+   "tone": "build",
+   "stress": "שבעים",
+   "caption": "משלמים 75% מהמחיר."
+  },
+  {
+   "id": "mult",
+   "text": "ארבעים כפול אפס נקודה שבעים וחמש: שלושים.",
+   "pause": 1.0,
+   "tone": "reveal",
+   "stress": "שלושים",
+   "caption": "40 × 0.75: 30."
+  },
+  {
+   "id": "model",
+   "text": "נקודת ההתחלה היא התשלום הקבוע, והשיפוע הוא המחיר לסרט.",
+   "pause": 1.0,
+   "tone": "build",
+   "stress": "השיפוע"
+  },
+  {
+   "id": "lines",
+   "text": "מנוי: עשרה איקס ועוד שישים. כרטיס: שלושים איקס.",
+   "pause": 0.5,
+   "tone": "brisk",
+   "caption": "מנוי: 10x + 60. כרטיס: 30x."
+  },
+  {
+   "id": "solve",
+   "text": "בנקודת האיזון המחירים שווים. מחסרים עשרה איקס משני הצדדים: עשרים איקס שווה שישים.",
+   "pause": 1.2,
+   "tone": "build",
+   "stress": "מחסרים",
+   "caption": "בנקודת האיזון המחירים שווים. מחסרים 10x משני הצדדים: 20x = 60."
+  },
+  {
+   "id": "ans",
+   "text": "שלושה סרטים: תשעים בשניהם. מעל זה, מנוי.",
+   "pause": 1.0,
+   "tone": "reveal",
+   "stress": "בשניהם",
+   "caption": "3 סרטים: 90 בשניהם. מעל זה, מנוי."
+  },
+  {
+   "id": "try",
+   "text": "עצרו ונסו: חמישים אחוז הנחה. מתי המנוי משתלם?",
+   "pause": 3.2,
+   "tone": "ask",
+   "stress": "נסו",
+   "caption": "עצרו ונסו: 50% הנחה. מתי המנוי משתלם?"
+  },
+  {
+   "id": "reveal",
+   "text": "מעל שישה סרטים.",
+   "pause": 0.4,
+   "tone": "reveal",
+   "stress": "שישה",
+   "caption": "מעל 6 סרטים."
+  },
+  {
+   "id": "loop",
+   "text": "ובפעם הבאה בקופה",
+   "pause": 0.0,
+   "tone": "loop"
+  }
+ ],
+ "visual_plan": [
+  {
+   "at": "hook",
+   "see": "frame 0 (cover): side = hook card 'כרטיס|או מנוי?' (3 words); stage tex \\textcolor{#2B6CB0}{30x}\\;\\hl{=?}\\;\\textcolor{#2E9E5B}{10x+60} (the equation the video will reach, 2.12 pattern: blue ticket, green subscription, yellow '=?'). Daki R, surprised, up, look viewer: hook$+0.15: the hook card is replaced by the board (whoosh), shown empty for an instant; hook$+0.35: axes draw (fx draw), '₪' and 'סרטים' pop | נשאר: stage cover until lead#8; board until loop#2-0.2 | דקי: hook#3+0.1: thinking, think, look viewer; hook$+0.15: smirk, point, look side | sfx: whoosh at hook$+0.15",
+   "why": "Frame 0 is the decision itself, readable without sound, and the colors get their roles from the first frame (blue ticket, green subscription). No board layer exists before the card swap (2.8 build constraint)."
+  },
+  {
+   "at": "show",
+   "see": "board + stage (cover tex): show#1 ('כרטיס'): chip_ticket_0 pops (icon + 'כרטיס 40 ₪ −25%'); act [show#5, show$] lights it on 'עשרים וחמישה אחוז הנחה' | נשאר: chip_ticket_0 until mult#7 (then the same place holds the price after the discount) | דקי: show#1: surprised, up, hop, look side || (מוזג עם שורת sub: מילים 9-14 של show = מנוי: ... לסרט; chip_sub נכנס ב-show#9) || board + stage: sub#1 ('מנוי'): chip_sub pops under the ticket chip ('מנוי 60 ₪ · לסרט 10 ₪') | נשאר: to the end of the board | דקי: sub#1: smirk, point, look side",
+   "why": "The first data item is written once, with its label and unit, in its own color, and stays for every step that uses it."
+  },
+  {
+   "at": "task",
+   "see": "board + stage: task#4 ('מתי'): the stage cover re-marks (stage step fx marker on the same tex, so '=?' flashes yellow again) | נשאר: - | דקי: task#1: smirk, point, look viewer",
+   "why": "The task is the '=?' between the two prices: the student knows what the answer will look like."
+  },
+  {
+   "at": "lead",
+   "see": "board + stage: lead#4 ('מספר'): yellow translucent band over the x axis (SVG rect, opacity .35) until lead#7; lead#6 ('איקס'): 'סרטים' is replaced by italic 'x' in the same place (pop); lead#7 ('והמחיר'): yellow band on the y axis and '₪' until lead$+0.3; lead#8 ('וואי'): stage becomes y=\\hl{?} (fx fade) | נשאר: 'x' to the end; y=? until pct#2 | דקי: lead#3: smirk, point, look side",
+   "why": "'בדוגמה הבאה נסמן' announces the example (9ה) and defines x and y on the axes before any formula uses them (ת6), one highlight at a time."
+  },
+  {
+   "at": "rule",
+   "see": "board + stage (y=?): rule#3 ('לכפל'): badge 1 pops (act 0.6 s); rule#7 ('לקו'): badge 2 pops (act 0.6 s); rule#10 ('למשוואה'): badge 3 pops (act to rule$+0.3) | נשאר: the three badges until the board leaves: the map of the unit | דקי: rule#1: wink, down, look viewer; rule#10: smirk, point, look side",
+   "why": "The general pattern of the whole unit is spoken once and becomes a persistent three-step map; each tool gets a fixed icon the student will see light up when it is used."
+  },
+  {
+   "at": "pct",
+   "see": "board + stage: pct#1 ('משלמים'): badge 1 act [pct#1, pct#2]; pct#2 ('שבעים'): stage 1\\op{-0.25}=\\hl{0.75} (fx pop) | נשאר: until mult#1 | דקי: pct#1: thinking, think, look stage",
+   "why": "Tool 1 made concrete: what is left after the discount is 75% of the price, and 75% is the factor 0.75 (1 is the whole price, as 1.18 in 2.16). The red −0.25 is the same red −25% as on the chip."
+  },
+  {
+   "at": "mult",
+   "see": "board + stage: mult#1 ('ארבעים'): stage \\textcolor{#2B6CB0}{40}\\cdot\\hl{0.75}=\\,? (fx fade, 0.75 slides from the previous line); mult#7 ('שלושים'): stage \\textcolor{#2B6CB0}{40}\\cdot\\hl{0.75}=\\textcolor{#2B6CB0}{30} (fx fade) and at the same anchor chip_ticket_0 is replaced in place by chip_ticket_1 (icon + '30 ₪', act to mult$+0.4) | נשאר: stage until model#1; chip_ticket_1 until try#3 | דקי: mult#7+0.05: aha, cheer, look side | sfx: thud at mult#7+0.05",
+   "why": "Complex step: percent is multiplication, shown as one product on the factor the student just saw born; the answer goes straight into the data chip, so the ticket is now '30 ₪ a movie' for the rest of the lesson. Pause 1.0 s after it."
+  },
+  {
+   "at": "model",
+   "see": "board + stage: model#1 ('נקודת'): stage y=\\ca{m}x+\\hl{\\cc{b}} (fx pop; b marked); model#2 ('ההתחלה'): purple dot pops on the y axis at 60 (44,228); model#4 ('התשלום'): purple '60' next to the dot; model#6 ('והשיפוע'): stage y=\\hl{\\ca{m}}x+\\cc{b} (fx marker; the marker moves to m) and step_sub draws (ink run one movie right, pink rise); model#8 ('המחיר'): pink '+10' beside the rise | נשאר: template until lines#2; dot to the end; '60' until lines#2; '+10' until lines#1; pink step until try#1 | דקי: model#1: smirk, point, look side; model#6: thinking, think, look side",
+   "why": "Tool 2 recalled with the letters and colors of 2.8: b is a place on the y axis (the fixed payment, purple), m is the rise for one step right (price per movie, pink). Words and drawing land on the same word; one marker at a time."
+  },
+  {
+   "at": "lines",
+   "see": "board + stage (two rows): lines#1 ('מנוי'): badge 2 act [lines#1, lines#2]; lines#2 ('עשר'): stage row 1 \\textcolor{#2E9E5B}{y}=\\overset{m}{\\ca{10}}x+\\overset{b}{\\cc{60}} (fx fade, the template morphs into it) and the green line draws through the purple dot; lines#6 ('כרטיס'): small purple dot at the origin (b = 0); lines#7 ('שלושים'): stage row 2 \\textcolor{#2B6CB0}{y}=\\overset{m}{\\ca{30}}x appears under row 1, same size (fx fade), and the blue line draws from the origin; lines#8 ('איקס'): pink step on the blue line (no label) | נשאר: both rows together, same size, until eq#4 (their last use); both lines to the end (blue at .4 from try#1); both steps until try#1 | דקי: lines#2: smirk, point, look side; lines#7: smirk, point, look stage",
+   "why": "The rule applied twice: every number in the rows carries its letter (m pink above 10 and 30, b purple above 60), the same colors as the dot and the steps in the graph; the two price equations are on screen together, as related equations must be. The two pink steps side by side show why the blue line is steeper."
+  },
+  {
+   "at": "solve",
+   "see": "board + stage: eq#1 ('בנקודת'): badge 3 act [eq#1, eq#2]; eq#2 ('האיזון'): yellow ring on the crossing (188,192); eq#4 ('שווים'): the two y rows merge into one row \\textcolor{#2B6CB0}{30x}=\\textcolor{#2E9E5B}{10x+60} (fx fade; the lcs match slides 30x and 10x+60 into place) | נשאר: ring until try#1; equation until solve#1 | דקי: eq#2: surprised, up, look side || (מוזג: מילים 1-4 של solve = בנקודת האיזון המחירים שווים; מחסרים = solve#5) || stage (board unchanged): solve#1 ('מחסרים'): fx both, \\textcolor{#2B6CB0}{30x}\\op{-10x}=\\textcolor{#2E9E5B}{10x}\\op{-10x}+\\textcolor{#2E9E5B}{60} (red −10x drops on both sides); solve#6 ('עשרים'): fx simplify, 20x=60 (ink); solve$+0.3 (inside the 1.2 s pause): fx both, \\frac{20x}{\\op{20}}=\\frac{60}{\\op{20}} (vertical fractions, red 20 under both sides) | נשאר: the division line until ans#1 | דקי: solve#1: smirk, point, look stage; solve$+0.3: thinking, think, tap, look stage",
+   "why": "The complex part is slow and visible: the same operation on both sides (red), what cancels and what stays in the same row, then the division as vertical fractions in the pause, so x = 3 does not jump."
+  },
+  {
+   "at": "ans",
+   "see": "stage + board: ans#1 ('שלושה'): stage x=\\hl{3} (fx simplify) + dashed line from the crossing down to the x axis and '3' under it; ans#3 ('תשעים'): dashed line from the crossing left to the y axis and '90 ₪' above it; ans#4 ('בשניהם'): ding, green check on the crossing (ans#4+0.15); ans#7 ('מנוי'): green bar along the x axis from 3 to the right | נשאר: stage x=3 until try#3; all ans board layers until try#1 | דקי: ans#1+0.05: aha, cheer, hop, look side; ans#7: smirk, point, look side | sfx: ding at ans#4",
+   "why": "The answer is checked in the picture: one point lies on both lines at 90 ₪, so both prices are 90 at 3 movies; to the right of it the green line is lower, so above 3 movies the subscription pays off. The hook question is answered on screen."
+  },
+  {
+   "at": "try",
+   "see": "board + stage: try#1 ('עצרו'): all ans marks, the ring, both steps, the ticket's origin dot fade; the blue line drops to .4 opacity (second layer); try#3 ('חמישים'): chip_ticket_1 is replaced by chip_ticket_2 (icon + '40 ₪ −50%', act [try#3, try#5]) and the stage becomes \\textcolor{#2B6CB0}{40\\cdot 0.5\\,x}\\;=?\\;\\textcolor{#2E9E5B}{10x+60} (fx fade, no marker yet); try#6 ('מתי'): same tex with \\hl{=?} (fx marker); try$+0.30: orange timer ring, 5 arcs emptying one by one | נשאר: until reveal#1 (ring), reveal#2 (stage) | דקי: try#2: wink, down, look viewer; try$+1.6: thinking, think, look side",
+   "why": "A prediction task with the same data and one change: the student uses tool 1 (40·0.5 = 20) and tool 3 (20x = 10x + 60) alone; the subscription line, the badges and the chips are still there to lean on."
+  },
+  {
+   "at": "reveal",
+   "see": "board + stage: reveal#1 ('מעל'): timer gone; blue dashed line y = 20x draws (fx draw) and a yellow ring at its crossing with the green line (332,156); reveal#2 ('שישה'): stage x=\\hl{6} (fx pop), '6' under the x axis and the green bar from 6 to the right | נשאר: until the board leaves | דקי: reveal#1: aha, cheer, look viewer | sfx: swoosh at reveal#1",
+   "why": "Immediate self-check, and a pattern the student sees: a cheaper ticket is a flatter line, so it meets the subscription later (6 instead of 3)."
+  },
+  {
+   "at": "loop",
+   "see": "cover again: loop#2-0.2: the board is replaced by the hook card 'כרטיס|או מנוי?'; loop.at loop#3: the stage returns to the cover tex 30x =? 10x+60 | נשאר: to the last frame | דקי: loop: surprised, up, look viewer (same pose as frame 0)",
+   "why": "'ובפעם הבאה בקופה:' runs into 'כרטיס או מנוי?'; the last frame equals the first (loop check)."
+  }
+ ]
+}

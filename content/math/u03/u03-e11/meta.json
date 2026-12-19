@@ -17,13 +17,66 @@
   "math-3-12"
  ],
  "release_tag": "math-u03",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 98.5,
+  "pass": true,
+  "script_sha": "eb2e914000ffdc9082ea1cc079b96b8b4e92ae3ea1f88a14676fe86a53b3e79c",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "052772dec45d56d536dac7fe1684bc92d6f9010161d3865ee45a98c57489f378",
+  "script_sha": "eb2e914000ffdc9082ea1cc079b96b8b4e92ae3ea1f88a14676fe86a53b3e79c",
+  "timing_sha": "7c282ddf51e65fd82da3ef9f473e53b6419e96548ef81d2c251646bbf7347cac",
+  "scene_sha": "6f032e449a395c88c3e8591d443fded172483f1c6abeefcb77cf1827cad40b45",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "7 card(s) above 3 words/s",
+   "no meaningful change for more than 4s: [(8.82, 3.26), (6.28, 12.08), (4.54, 18.36), (5.86, 22.9)]"
+  ],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/EbkaMj6MHTA",
+  "id": "EbkaMj6MHTA",
+  "uploaded_at": "2026-12-09T05:29:25Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u03",
+  "asset": "u03-e11.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u03/u03-e11.mp4",
+  "version": 1,
+  "bytes": 36310982,
+  "sha256": "052772dec45d56d536dac7fe1684bc92d6f9010161d3865ee45a98c57489f378"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/EbkaMj6MHTA",
+   "note": ""
+  }
+ ]
 }

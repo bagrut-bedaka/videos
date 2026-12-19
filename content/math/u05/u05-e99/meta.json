@@ -7,9 +7,11 @@
  "title": "סיכום: סטטיסטיקה",
  "levels": {
   "3": [
+   "10",
    "11"
   ],
   "4": [
+   "10",
    "11"
   ]
  },
@@ -17,7 +19,9 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-3-10",
   "math-3-11",
+  "math-4-10",
   "math-4-11"
  ],
  "release_tag": "math-u05",

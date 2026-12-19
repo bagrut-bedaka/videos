@@ -1,0 +1,26 @@
+{
+ "script_sha": "027e6657bf4736c5258e737ef5c5e48bfb15a0a607d1fd802740d65134af6991",
+ "approved": true,
+ "reviewer": "Sonnet grammar agent",
+ "grammar": {
+  "errors_found": 0,
+  "errors_fixed": 0,
+  "checked": [
+   "hook",
+   "ask",
+   "trap",
+   "why",
+   "rule",
+   "sort",
+   "mid",
+   "ans",
+   "robust",
+   "loop"
+  ],
+  "corrections": []
+ },
+ "humanizer": {
+  "done": true,
+  "notes": "Checked all 10 lines: feminine numbers with hours, 'את' before definite objects, verb agreement (נפלתם, לקחתם, סידרתם) correct. No AI tells. Final line ends in a dangling 'ו' by design (looping hook). Non-narration fixes: stress fields now match words in the lines (hook 'באמצע', robust 'נשאר'); hook cover-card text in visual_plan and hook_check.frame0 aligned to the new hook. robust visual_plan (9 grows to 12, median 4 unchanged) already matches the line."
+ }
+}

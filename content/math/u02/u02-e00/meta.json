@@ -7,17 +7,19 @@
  "title": "פתיח: אחוזים ומודלים קוויים",
  "levels": {
   "3": [
-   "10"
+   "10",
+   "11"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-3-10"
+  "math-3-10",
+  "math-3-11"
  ],
  "release_tag": "math-u02",
- "status": "ready",
+ "status": "published",
  "script_score": {
   "total": 98.5,
   "pass": true,
@@ -54,7 +56,11 @@
   "problems": []
  },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/G0vabp0RJzA",
+  "id": "G0vabp0RJzA",
+  "uploaded_at": "2026-12-04T15:04:42Z"
+ },
  "instagram": null,
  "tiktok": null,
  "release": {
@@ -65,5 +71,12 @@
   "bytes": 29784841,
   "sha256": "09e79518b83e69aa7f86ae81c91d470b3802f744f7fbb3e08d493e24d15395d8"
  },
- "published": null
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/G0vabp0RJzA",
+   "note": ""
+  }
+ ]
 }
