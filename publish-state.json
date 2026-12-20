@@ -1087,6 +1087,33 @@
       },
       "title": "ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0)",
       "ready": true
+    },
+    "math/u05-e18": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-20",
+          "at": "2026-12-20T06:47:44Z",
+          "url": "https://youtube.com/shorts/sonvNOQaz2g",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "ניבוי ושינוי יחידות",
+      "ready": true
+    },
+    "math/u05-e19": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-20",
+          "at": "2026-12-20T06:47:48Z",
+          "id": "lkC2iDKEHHs",
+          "url": "https://youtube.com/shorts/lkC2iDKEHHs",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מתאם הוא לא סיבתיות",
+      "ready": true
     }
   }
 }
