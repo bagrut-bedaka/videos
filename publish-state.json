@@ -1153,6 +1153,20 @@
       },
       "title": "צורות של התפלגויות",
       "ready": true
+    },
+    "math/u06-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-20",
+          "at": "2026-12-20T10:30:11Z",
+          "id": "zK11bbnHsDA",
+          "url": "https://youtube.com/shorts/zK11bbnHsDA",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "עקומת הפעמון הנורמלית",
+      "ready": true
     }
   }
 }
