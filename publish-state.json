@@ -1104,15 +1104,28 @@
     "math/u05-e19": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-20",
-          "at": "2026-12-20T06:47:48Z",
-          "id": "lkC2iDKEHHs",
+          "at": "2026-12-20T07:47:49Z",
           "url": "https://youtube.com/shorts/lkC2iDKEHHs",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מתאם הוא לא סיבתיות",
+      "ready": true
+    },
+    "math/u05-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-20",
+          "at": "2026-12-20T07:47:52Z",
+          "id": "zJV8AoMQIr4",
+          "url": "https://youtube.com/shorts/zJV8AoMQIr4",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סיכום: סטטיסטיקה",
       "ready": true
     }
   }
