@@ -1143,12 +1143,11 @@
     "math/u06-e01": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-20",
-          "at": "2026-12-20T09:32:58Z",
-          "id": "BNhugTqNn14",
+          "at": "2026-12-20T14:08:21Z",
           "url": "https://youtube.com/shorts/BNhugTqNn14",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "צורות של התפלגויות",
