@@ -1156,12 +1156,11 @@
     "math/u06-e02": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-20",
-          "at": "2026-12-20T10:30:11Z",
-          "id": "zK11bbnHsDA",
+          "at": "2026-12-20T15:35:01Z",
           "url": "https://youtube.com/shorts/zK11bbnHsDA",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "עקומת הפעמון הנורמלית",
