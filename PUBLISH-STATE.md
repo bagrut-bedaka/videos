@@ -85,5 +85,6 @@
 | `math/u05-e17` | ישר רגרסיה: שיפוע ומתאם | [✅](https://youtube.com/shorts/FPPvK8pNgKA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u05-e18` | ניבוי ושינוי יחידות | [✅](https://youtube.com/shorts/sonvNOQaz2g) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u05-e19` | מתאם הוא לא סיבתיות | [✅](https://youtube.com/shorts/lkC2iDKEHHs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u05-e99` | סיכום: סטטיסטיקה | [staged](https://youtube.com/shorts/zJV8AoMQIr4) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u05-e99` | סיכום: סטטיסטיקה | [✅](https://youtube.com/shorts/zJV8AoMQIr4) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u06-e00` | פתיח: התפלגות נורמלית | [staged](https://youtube.com/shorts/yBjkblli0ps) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
