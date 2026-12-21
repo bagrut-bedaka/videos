@@ -1218,6 +1218,20 @@
       },
       "title": "שימוש הפוך: מאחוז לציון",
       "ready": true
+    },
+    "math/u06-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-21",
+          "at": "2026-12-21T10:50:26Z",
+          "id": "ZomYUDnAKrk",
+          "url": "https://youtube.com/shorts/ZomYUDnAKrk",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ממוצע וסטיית תקן מאחוזים",
+      "ready": true
     }
   }
 }
