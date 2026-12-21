@@ -21,9 +21,38 @@
   "math-4-11"
  ],
  "release_tag": "math-u06",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 98.0,
+  "pass": true,
+  "script_sha": "bfbd55a3e3589014e87a278becf5ecdde8483ac707b022e8dea69f3d83584815",
+  "rubric_version": 6
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "c2f0831820c8d1e06b6f0d629d7a9badbbbf7b5a17013423fe0b35493ee2924e",
+  "script_sha": "bfbd55a3e3589014e87a278becf5ecdde8483ac707b022e8dea69f3d83584815",
+  "timing_sha": "9aa0a1ebba4ebfb24d59350e1dc3dbf9fc23e723dc834cd28dfa4346becec79a",
+  "scene_sha": "4966e1f2e04cfefe026d19be149ce4f4bb077cdba320d227c5cc7257c7155d83",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "subject_fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
