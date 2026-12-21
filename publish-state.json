@@ -1182,15 +1182,28 @@
     "math/u06-e04": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-21",
-          "at": "2026-12-21T07:18:03Z",
-          "id": "VXOXKRNK1dk",
+          "at": "2026-12-21T08:56:20Z",
           "url": "https://youtube.com/shorts/VXOXKRNK1dk",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "ציון תקן",
+      "ready": true
+    },
+    "math/u06-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-21",
+          "at": "2026-12-21T08:56:23Z",
+          "id": "pYTwV_gwQ8w",
+          "url": "https://youtube.com/shorts/pYTwV_gwQ8w",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "טבלת התפלגות: ציון לאחוז",
       "ready": true
     }
   }
