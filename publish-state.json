@@ -1208,12 +1208,11 @@
     "math/u06-e06": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-21",
-          "at": "2026-12-21T09:55:05Z",
-          "id": "zEBgtYd6vcU",
+          "at": "2026-12-21T14:50:13Z",
           "url": "https://youtube.com/shorts/zEBgtYd6vcU",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "שימוש הפוך: מאחוז לציון",
