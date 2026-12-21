@@ -1165,6 +1165,33 @@
       },
       "title": "עקומת הפעמון הנורמלית",
       "ready": true
+    },
+    "math/u06-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-21",
+          "at": "2026-12-21T07:18:00Z",
+          "url": "https://youtube.com/shorts/tgNtxHD0d3I",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "אחוזים בין סטיות תקן",
+      "ready": true
+    },
+    "math/u06-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-21",
+          "at": "2026-12-21T07:18:03Z",
+          "id": "VXOXKRNK1dk",
+          "url": "https://youtube.com/shorts/VXOXKRNK1dk",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ציון תקן",
+      "ready": true
     }
   }
 }

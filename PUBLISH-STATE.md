@@ -89,4 +89,6 @@
 | `math/u06-e00` | פתיח: התפלגות נורמלית | [✅](https://youtube.com/shorts/yBjkblli0ps) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u06-e01` | צורות של התפלגויות | [✅](https://youtube.com/shorts/BNhugTqNn14) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u06-e02` | עקומת הפעמון הנורמלית | [✅](https://youtube.com/shorts/zK11bbnHsDA) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u06-e03` | אחוזים בין סטיות תקן | [✅](https://youtube.com/shorts/tgNtxHD0d3I) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u06-e04` | ציון תקן | [staged](https://youtube.com/shorts/VXOXKRNK1dk) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
