@@ -1256,6 +1256,20 @@
       },
       "title": "השוואת קבוצות בציון תקן",
       "ready": true
+    },
+    "math/u06-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-22",
+          "at": "2026-12-22T08:51:44Z",
+          "id": "uViffrny82A",
+          "url": "https://youtube.com/shorts/uViffrny82A",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סיכום: התפלגות נורמלית",
+      "ready": true
     }
   }
 }
