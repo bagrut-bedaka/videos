@@ -1230,6 +1230,19 @@
       },
       "title": "ממוצע וסטיית תקן מאחוזים",
       "ready": true
+    },
+    "math/u06-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-22",
+          "at": "2026-12-22T05:47:00Z",
+          "url": "https://youtube.com/shorts/oOvU242r6X8",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "מאחוז למספר אנשים",
+      "ready": true
     }
   }
 }
