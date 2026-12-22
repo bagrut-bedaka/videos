@@ -65,5 +65,10 @@
   "bytes": 11014302,
   "sha256": "1e9f814e3295d30c5978bf6f749e80f20b202857f7572285ee6184f6d8f0d306"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/rwbRUli-QGo",
+  "id": "rwbRUli-QGo",
+  "uploaded_at": "2026-12-22T06:57:59Z"
+ }
 }
