@@ -59,11 +59,11 @@
  "tiktok": null,
  "release": {
   "tag": "math-u06",
-  "asset": "u06-e09.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u06/u06-e09.mp4",
-  "version": 1,
-  "bytes": 11014302,
-  "sha256": "1e9f814e3295d30c5978bf6f749e80f20b202857f7572285ee6184f6d8f0d306"
+  "asset": "u06-e09-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u06/u06-e09-v2.mp4",
+  "version": 2,
+  "bytes": 12299983,
+  "sha256": "95f0e6f857bcbb16c15f7ce0f2b4d5623e8287743c11162e5aaf2c9433abfc4e"
  },
  "published": null
 }
