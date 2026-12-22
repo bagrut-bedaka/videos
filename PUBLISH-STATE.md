@@ -95,4 +95,5 @@
 | `math/u06-e06` | שימוש הפוך: מאחוז לציון | [✅](https://youtube.com/shorts/zEBgtYd6vcU) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u06-e07` | ממוצע וסטיית תקן מאחוזים | [✅](https://youtube.com/shorts/ZomYUDnAKrk) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u06-e08` | מאחוז למספר אנשים | [✅](https://youtube.com/shorts/oOvU242r6X8) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u06-e09` | השוואת קבוצות בציון תקן | [staged](https://youtube.com/shorts/rwbRUli-QGo) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

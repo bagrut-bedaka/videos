@@ -29,7 +29,7 @@
   "rubric_version": 7
  },
  "qa": {
-  "pass": true,
+  "pass": false,
   "final_sha256": "1e9f814e3295d30c5978bf6f749e80f20b202857f7572285ee6184f6d8f0d306",
   "script_sha": "06535ebeaed8b8ea02604973c441757bde9768438cd15bb742dd04f710218911",
   "timing_sha": "f8162cee38ea6158f0fa30b9c1823c98588b223cfd95fbf17c7f75464a44eca0",
@@ -51,7 +51,9 @@
    "audio": true
   },
   "warnings": [],
-  "problems": []
+  "problems": [
+   "held 2026-12-22: an independent frames review failed (formula labels x−μ and σ stacked over the filled numbers, reads \"10/5σ\"; empty bottom third). Rebuild the scene, re-render, QA, and get a new frames review from a separate agent (skills subjects/math/scripts/6.9/frames-review.json has the fixes)."
+  ]
  },
  "source_check": null,
  "youtube": null,
@@ -65,5 +67,10 @@
   "bytes": 11014302,
   "sha256": "1e9f814e3295d30c5978bf6f749e80f20b202857f7572285ee6184f6d8f0d306"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/rwbRUli-QGo",
+  "id": "rwbRUli-QGo",
+  "uploaded_at": "2026-12-22T06:57:59Z"
+ }
 }
