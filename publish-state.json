@@ -1247,12 +1247,11 @@
     "math/u06-e09": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-22",
-          "at": "2026-12-22T06:57:59Z",
-          "id": "rwbRUli-QGo",
+          "at": "2026-12-22T08:02:01Z",
           "url": "https://youtube.com/shorts/rwbRUli-QGo",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "השוואת קבוצות בציון תקן",
