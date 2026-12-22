@@ -29,7 +29,7 @@
   "rubric_version": 7
  },
  "qa": {
-  "pass": true,
+  "pass": false,
   "final_sha256": "f52e9329f71360637cf09bb5ff5791daf91d4f5bc3037425d393b5b92dcc08e8",
   "script_sha": "fea2d7dba4739a066cbf3512e13cded5a4c958eb3a57976ce39a3b0be3e6dec6",
   "timing_sha": "743ce1e1bb9ae966360c2375109d62f8b1cc1e450b323758319e3599f9423185",
@@ -51,7 +51,9 @@
    "audio": true
   },
   "warnings": [],
-  "problems": []
+  "problems": [
+   "held 2026-12-22: captions glue words (e.g. 'ציון תקן:' renders glued) and punctuation sits on the wrong side of numbers (skills PR 223 fix). Re-render with the fixed build_caps, QA, separate frames review, deliver again."
+  ]
  },
  "source_check": null,
  "youtube": null,
