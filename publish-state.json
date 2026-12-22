@@ -1243,6 +1243,20 @@
       },
       "title": "מאחוז למספר אנשים",
       "ready": true
+    },
+    "math/u06-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-22",
+          "at": "2026-12-22T06:57:59Z",
+          "id": "rwbRUli-QGo",
+          "url": "https://youtube.com/shorts/rwbRUli-QGo",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "השוואת קבוצות בציון תקן",
+      "ready": true
     }
   }
 }
