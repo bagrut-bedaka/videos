@@ -1295,6 +1295,21 @@
       },
       "title": "פתיח: הסתברות",
       "ready": true
+    },
+    "math/u07-e01": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-23",
+          "at": "2026-12-23T08:02:23Z",
+          "id": "vnaSCTvoMcs",
+          "url": "https://youtube.com/shorts/vnaSCTvoMcs",
+          "sha256": "76d45bc1d96552f04f3a7b509ab26d21eb146eb82ea19d3aa96c4fb835f33ad2",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ניסוי, מרחב מדגם ומאורע",
+      "ready": true
     }
   }
 }
