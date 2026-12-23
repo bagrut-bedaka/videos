@@ -102,4 +102,5 @@
 | `math/u07-e01` | ניסוי, מרחב מדגם ומאורע | [✅](https://youtube.com/shorts/vnaSCTvoMcs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e02` | הסתברות קלאסית | [staged](https://youtube.com/shorts/jZGcfdlO_nI) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u07-e03` | הסתברות כשכיחות יחסית | [staged](https://youtube.com/shorts/sdWw7O-0a1I) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u07-e04` | מאורע משלים | [staged](https://youtube.com/shorts/Z-wbLtXcYp8) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
