@@ -1325,13 +1325,11 @@
     "math/u07-e03": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-23",
-          "at": "2026-12-23T09:48:52Z",
-          "id": "sdWw7O-0a1I",
+          "at": "2026-12-23T16:09:35Z",
           "url": "https://youtube.com/shorts/sdWw7O-0a1I",
-          "sha256": "873ad1de036ff41b65b5cf02ab0f7d6485a9afc59abd932a45a3efdaccaf54ef",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "הסתברות כשכיחות יחסית",
