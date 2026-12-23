@@ -1338,13 +1338,11 @@
     "math/u07-e04": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-23",
-          "at": "2026-12-23T10:46:42Z",
-          "id": "Z-wbLtXcYp8",
+          "at": "2026-12-23T18:10:37Z",
           "url": "https://youtube.com/shorts/Z-wbLtXcYp8",
-          "sha256": "3468b07a13c2a4cf87d3565355436a9eec5cbf21eac202716b04f836373e6ffd",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מאורע משלים",
