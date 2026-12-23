@@ -1282,6 +1282,19 @@
       },
       "title": "בעיות סף: מעל, מתחת ובין",
       "ready": true
+    },
+    "math/u07-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-23",
+          "at": "2026-12-23T06:08:47Z",
+          "url": "https://youtube.com/shorts/pQ7Jy3IMiwo",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "פתיח: הסתברות",
+      "ready": true
     }
   }
 }

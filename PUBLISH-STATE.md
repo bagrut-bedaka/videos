@@ -98,4 +98,5 @@
 | `math/u06-e09` | השוואת קבוצות בציון תקן | [✅](https://youtube.com/shorts/rwbRUli-QGo) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u06-e10` | בעיות סף: מעל, מתחת ובין | [✅](https://youtube.com/shorts/KC8gbJUQN4M) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u06-e99` | סיכום: התפלגות נורמלית | [✅](https://youtube.com/shorts/uViffrny82A) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u07-e00` | פתיח: הסתברות | [✅](https://youtube.com/shorts/pQ7Jy3IMiwo) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
