@@ -14,5 +14,13 @@
  "status": "ready",
  "script_score": null,
  "topic_of": "u07-e13",
- "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter 7.13. Owner approved the title, the description and the upload in chat on 2026-12-24."
+ "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter 7.13. Owner approved the title, the description and the upload in chat on 2026-12-24.",
+ "release": {
+  "tag": "math-u90",
+  "asset": "u90-e02.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u90/u90-e02.mp4",
+  "version": 1,
+  "bytes": 35842423,
+  "sha256": "9bb167b7f0d79598411491226f90fb86b41035ab81b5258eda634074106e5d6d"
+ }
 }
