@@ -1412,6 +1412,19 @@
       },
       "title": "הסתברות מותנית: חידת המטבעות (פיילוט)",
       "ready": true
+    },
+    "math/u90-e03": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T21:46:46Z",
+          "url": "https://youtube.com/shorts/_ZxJVNIAPJY",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "סדרה הנדסית: חידת העוגה (פיילוט)",
+      "ready": true
     }
   }
 }
