@@ -1386,6 +1386,19 @@
       },
       "title": "דיאגרמת עץ",
       "ready": true
+    },
+    "math/u07-e08": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T16:10:04Z",
+          "url": "https://youtube.com/shorts/vm20nKNFF1g",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "מאורעות בלתי תלויים וחיתוך",
+      "ready": true
     }
   }
 }
