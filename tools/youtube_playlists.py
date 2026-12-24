@@ -17,7 +17,7 @@ What a run does:
 Secret: env YT_TOKEN_JSON = content of token_youtube.json (OAuth, scope https://www.googleapis.com/auth/youtube). Never printed.
 Quota: creating a playlist or adding/removing an item costs 50 units (daily quota 10,000), listing costs 1.
 """
-import argparse, datetime, glob, json, os, sys
+import argparse, datetime, glob, json, os, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://bagrut-bedaka.github.io/videos/'
@@ -90,6 +90,26 @@ def service():
     if not creds.valid:
         creds.refresh(Request())
     return build('youtube', 'v3', credentials=creds, cache_discovery=False)
+
+
+RETRY_WAITS = (3, 6, 12, 24)
+
+
+def add_item(yt, plid, vid, pos):
+    """Insert one video. YouTube answers 409 (operation aborted) or 5xx for a moment, above all right after a playlist was made
+    (2026-12-24): wait and try again, but first look whether the video went in after all, so it is never added twice."""
+    for i in range(len(RETRY_WAITS) + 1):
+        try:
+            return yt.playlistItems().insert(part='snippet', body={'snippet': {
+                'playlistId': plid, 'position': pos,
+                'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}).execute()
+        except Exception as e:
+            status = int(getattr(getattr(e, 'resp', None), 'status', 0) or 0)
+            if status not in (409, 500, 502, 503) or i == len(RETRY_WAITS):
+                raise
+            time.sleep(RETRY_WAITS[i])
+            if vid in [v for _, v in list_items(yt, plid)]:
+                return None
 
 
 def list_items(yt, plid):
@@ -191,9 +211,7 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT, only=None, max_add
             if a.dry_run:
                 print(f'  + would add {vid} to {pl["id"]} at {pos}')
             else:
-                yt.playlistItems().insert(part='snippet', body={'snippet': {
-                    'playlistId': rec['id'], 'position': pos,
-                    'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}).execute()
+                add_item(yt, rec['id'], vid, pos)
                 print(f'  + added {vid} to {pl["id"]} at {pos}')
             present.insert(pos, vid)
 
