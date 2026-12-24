@@ -1373,6 +1373,21 @@
       },
       "title": "מאורעות זרים ואיחוד",
       "ready": true
+    },
+    "math/u07-e07": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-24",
+          "at": "2026-12-24T10:03:23Z",
+          "id": "wqUIcg2m7kU",
+          "url": "https://youtube.com/shorts/wqUIcg2m7kU",
+          "sha256": "d32b076ee7dfe00be38219196b6e336a33d858ce20918015008316a511fe9ae5",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "דיאגרמת עץ",
+      "ready": true
     }
   }
 }
