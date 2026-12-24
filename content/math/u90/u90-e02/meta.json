@@ -11,7 +11,7 @@
  "off": [],
  "playlists": [],
  "release_tag": "math-u90",
- "status": "ready",
+ "status": "published",
  "script_score": null,
  "topic_of": "u07-e13",
  "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter 7.13. Owner approved the title, the description and the upload in chat on 2026-12-24.",
@@ -22,5 +22,17 @@
   "version": 1,
   "bytes": 35842423,
   "sha256": "9bb167b7f0d79598411491226f90fb86b41035ab81b5258eda634074106e5d6d"
- }
+ },
+ "youtube": {
+  "url": "https://youtube.com/shorts/bvx5oayhPsk",
+  "id": "bvx5oayhPsk",
+  "uploaded_at": "2026-12-24T20:10:28Z"
+ },
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/bvx5oayhPsk",
+   "note": ""
+  }
+ ]
 }

@@ -1399,6 +1399,19 @@
       },
       "title": "מאורעות בלתי תלויים וחיתוך",
       "ready": true
+    },
+    "math/u90-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T20:10:28Z",
+          "url": "https://youtube.com/shorts/bvx5oayhPsk",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "הסתברות מותנית: חידת המטבעות (פיילוט)",
+      "ready": true
     }
   }
 }
