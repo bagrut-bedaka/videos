@@ -95,6 +95,15 @@ def service():
 RETRY_WAITS = (3, 6, 12, 24)
 
 
+def public_only(yt, vids):
+    """The ids of `vids` that are public on YouTube now, in the same order (an unlisted test or a hidden video stays out)."""
+    ok = set()
+    for i in range(0, len(vids), 50):
+        r = yt.videos().list(part='status', id=','.join(vids[i:i + 50]), maxResults=50).execute()
+        ok |= {v['id'] for v in r.get('items', []) if v['status'].get('privacyStatus') == 'public'}
+    return [v for v in vids if v in ok]
+
+
 def add_item(yt, plid, vid, pos):
     """Insert one video. YouTube answers 409 (operation aborted) or 5xx for a moment, above all right after a playlist was made
     (2026-12-24): wait and try again, but first look whether the video went in after all, so it is never added twice."""
@@ -122,10 +131,12 @@ def list_items(yt, plid):
             return items
 
 
-def sync(subject, yt, privacy=None, dry_run=False, root=ROOT, only=None, max_adds=None, new_privacy=None):
+def sync(subject, yt, privacy=None, dry_run=False, root=ROOT, only=None, max_adds=None, new_privacy=None, max_removes=None):
     """One pass of steps 1-2 for a subject. yt = a YouTube service or None (dry run). Returns a list of errors.
     Also called by skills/bagrut-bedaka/pipeline/publish_cloud.py right after an upload, with `only` (playlist ids, in that order) and
-    max_adds (at most this many videos added in this run; the rest follow in the next runs); new_privacy = privacy of a playlist created now (existing ones keep theirs)."""
+    max_adds (at most this many videos added in this run; the rest follow in the next runs); new_privacy = privacy of a playlist created now (existing ones keep theirs).
+    max_removes: a playlist that would lose more videos than this is left as it is and reported (a wrong id must not empty a playlist).
+    Only videos that are public on YouTube right now are added to a public playlist."""
     a = argparse.Namespace(subject=subject, privacy=privacy, dry_run=dry_run)
     base = os.path.join(root, 'content', a.subject)
     sj = load(os.path.join(base, 'subject.json'))
@@ -192,6 +203,12 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT, only=None, max_add
                 print(f'  {pl["id"]}: {len(want)} uploaded videos to place (needs login)')
             continue
         have = [] if rec['id'] in fresh else list_items(yt, rec['id'])       # a playlist made a second ago can still answer 404
+        if rec.get('privacy') == 'public':
+            want = public_only(yt, want)
+        gone = [v for _, v in have if v not in want]
+        if max_removes is not None and len(gone) > max_removes:
+            errors.append(f'{pl["id"]}: {len(gone)} videos would be removed (limit {max_removes}), left as it is: check youtube-playlists.json')
+            continue
         for item_id, vid in have:
             if vid not in want:
                 if a.dry_run:
