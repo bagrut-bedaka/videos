@@ -1,0 +1,9 @@
+{
+ "playlists": [
+  "math-5-11",
+  "math-4-10"
+ ],
+ "privacy": "public",
+ "max_adds": 6,
+ "note": "Owner 2026-12-24: a playlist named after the course keeps the videos in course order. Filled right after each public upload, at most max_adds videos a run (YouTube quota)."
+}
