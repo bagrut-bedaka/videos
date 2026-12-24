@@ -61,6 +61,13 @@
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
+ "release": {
+  "tag": "math-u07",
+  "asset": "u07-e08.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u07/u07-e08.mp4",
+  "version": 1,
+  "bytes": 10261749,
+  "sha256": "fcbec62ece30dfb3547289b53fb30684ce01bf31734eee94b686cb8e4279679e"
+ },
  "published": null
 }
