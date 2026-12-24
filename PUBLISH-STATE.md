@@ -104,4 +104,5 @@
 | `math/u07-e03` | הסתברות כשכיחות יחסית | [✅](https://youtube.com/shorts/sdWw7O-0a1I) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e04` | מאורע משלים | [✅](https://youtube.com/shorts/Z-wbLtXcYp8) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e05` | ניסוי דו־שלבי בטבלה | [✅](https://youtube.com/shorts/yZVPqORLyf4) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
+| `math/u07-e06` | מאורעות זרים ואיחוד | [✅](https://youtube.com/shorts/NAK28EVtapg) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

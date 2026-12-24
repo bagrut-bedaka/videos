@@ -1360,6 +1360,19 @@
       },
       "title": "ניסוי דו־שלבי בטבלה",
       "ready": true
+    },
+    "math/u07-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-24",
+          "at": "2026-12-24T09:08:40Z",
+          "url": "https://youtube.com/shorts/NAK28EVtapg",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "מאורעות זרים ואיחוד",
+      "ready": true
     }
   }
 }
