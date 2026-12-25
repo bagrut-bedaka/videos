@@ -113,4 +113,5 @@
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e03` | סדרה הנדסית: חידת העוגה (פיילוט) | [✅](https://youtube.com/shorts/_ZxJVNIAPJY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e05` | משולש ישר זווית: חידת הסולם והנורה (פיילוט) | [✅](https://youtube.com/shorts/dddahUHhopI) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
+| `math/u90-e07` | זוויות במעגל: חידת השעון (פיילוט) | [✅](https://youtube.com/shorts/x5Oxi003i8c) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e12` | סדרה הנדסית אינסופית: חידת הבבושקות (פיילוט) | [✅](https://youtube.com/shorts/6MAYPtBHEEA) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
