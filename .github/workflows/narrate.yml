@@ -47,7 +47,7 @@ on:
         description: 'Branch of bagrut-bedaka/skills that holds bagrut-bedaka/hf/narrate.py and the chapter script'
         required: true
         type: string
-        default: 'claude/project-thread-28t6gt'
+        default: dev
 
 run-name: Narrate ${{ inputs.chapter }}${{ inputs.dry_run && ' (dry run)' || '' }}
 
@@ -102,6 +102,8 @@ jobs:
           test -f skills/bagrut-bedaka/hf/narration_config.json || { echo "narration_config.json is not on this skills branch"; exit 1; }
           test -f skills/docs/NARRATION.md || { echo "docs/NARRATION.md is not on this skills branch"; exit 1; }
           test -f "skills/subjects/math/scripts/$CHAPTER/script.json" || { echo "subjects/math/scripts/$CHAPTER/script.json is not on this skills branch"; exit 1; }
+          # one look (owner 2026-12-25): no voice is paid for a video of the old flat look, whatever branch is chosen
+          jq -e '.look == "real"' "skills/subjects/math/scripts/$CHAPTER/script.json" > /dev/null || { echo "script.json has no \"look\": \"real\": only real-object films are made (docs/FORMAT-REAL.md)"; exit 1; }
 
       - uses: actions/setup-python@v5
         with:
