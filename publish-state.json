@@ -1432,6 +1432,7 @@
           "status": "uploaded",
           "date": "2026-12-25",
           "at": "2026-12-25T05:08:18Z",
+          "sent_at": "2026-12-24T22:42:40Z",
           "url": "https://youtube.com/shorts/_P0NcWs-etM",
           "note": "staged private earlier, made public by the cloud workflow"
         }
@@ -1460,6 +1461,7 @@
           "status": "uploaded",
           "date": "2026-12-25",
           "at": "2026-12-25T07:10:00Z",
+          "sent_at": "2026-12-25T05:56:26Z",
           "id": "6MAYPtBHEEA",
           "url": "https://youtube.com/shorts/6MAYPtBHEEA",
           "note": "planned: YouTube makes it public at this time"
@@ -1474,6 +1476,7 @@
           "status": "uploaded",
           "date": "2026-12-25",
           "at": "2026-12-25T09:50:00Z",
+          "sent_at": "2026-12-25T05:58:00Z",
           "id": "dddahUHhopI",
           "url": "https://youtube.com/shorts/dddahUHhopI",
           "note": "planned: YouTube makes it public at this time"
@@ -1488,6 +1491,7 @@
           "status": "uploaded",
           "date": "2026-12-25",
           "at": "2026-12-25T14:00:00Z",
+          "sent_at": "2026-12-25T05:58:35Z",
           "id": "x5Oxi003i8c",
           "url": "https://youtube.com/shorts/x5Oxi003i8c",
           "note": "planned: YouTube makes it public at this time"
@@ -1502,6 +1506,7 @@
           "status": "uploaded",
           "date": "2026-12-26",
           "at": "2026-12-26T05:00:00Z",
+          "sent_at": "2026-12-25T10:10:04Z",
           "id": "I-jv9oDCEeA",
           "url": "https://youtube.com/shorts/I-jv9oDCEeA",
           "note": "planned: YouTube makes it public at this time"
@@ -1516,6 +1521,7 @@
           "status": "uploaded",
           "date": "2026-12-26",
           "at": "2026-12-26T09:50:00Z",
+          "sent_at": "2026-12-25T10:10:04Z",
           "id": "zOOZfmQTgQw",
           "url": "https://youtube.com/shorts/zOOZfmQTgQw",
           "note": "planned: YouTube makes it public at this time"
