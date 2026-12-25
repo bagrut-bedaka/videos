@@ -1,0 +1,160 @@
+name: Render chapter (real-object film)
+
+# Renders the film of ONE chapter in the real-object format (skills repo: docs/FORMAT-REAL.md) on several machines side by side: the same
+# frames, lights and samples as on one machine, 10 to 20 minutes instead of 2 to 3 hours. The sources are the chapter folder
+# subjects/math/scripts/<chapter> of the skills repo (scene.py, shots.py, comp.py, audio.py, timing.json ...) at skills_ref; the voice is
+# the asset <chapter>-voice.wav of the Release `narration` of this repo.
+# Outputs: assets of the Release `films` of this repo: <chapter>-film.mp4, <chapter>-qa-report.json, <chapter>-sheet.jpg. Nothing goes into
+# git and nothing goes to YouTube: delivery is still deliver.py, with every gate.
+# The jobs that run chapter code have a read-only token and no secret besides the read-only checkout key, which is not kept on disk.
+
+on:
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: 'Chapter code, like 8.1'
+        required: true
+        type: string
+      skills_ref:
+        description: 'Branch of bagrut-bedaka/skills with the chapter folder'
+        required: true
+        type: string
+        default: dev
+
+permissions:
+  contents: read
+
+run-name: Film ${{ inputs.chapter }}
+
+concurrency:
+  group: film-${{ inputs.chapter }}
+  cancel-in-progress: true
+
+env:
+  CHAPTER: ${{ inputs.chapter }}
+  SKILLS_REF: ${{ inputs.skills_ref }}
+
+jobs:
+  commit:                       # one commit for every machine, also when the branch moves in the middle
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      sha: ${{ steps.sha.outputs.sha }}
+    steps:
+      - &check
+        name: Check inputs
+        run: |
+          [[ "$CHAPTER" =~ ^[0-9]{1,2}\.[0-9]{1,2}$ ]] || { echo "bad chapter"; exit 1; }
+          [[ "$SKILLS_REF" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "bad skills_ref"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          repository: bagrut-bedaka/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          ref: ${{ inputs.skills_ref }}
+          path: skills
+          sparse-checkout: bagrut-bedaka/real
+          persist-credentials: false
+      - id: sha
+        run: echo "sha=$(git -C skills rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  frames:
+    needs: commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: true
+      matrix:
+        i: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - *check
+      - &skills
+        uses: actions/checkout@v4
+        with:
+          repository: bagrut-bedaka/skills
+          ssh-key: ${{ secrets.SKILLS_DEPLOY_KEY }}
+          ref: ${{ needs.commit.outputs.sha }}
+          path: skills
+          sparse-checkout: |
+            bagrut-bedaka/real
+            bagrut-bedaka/hf
+            subjects/math/scripts/${{ inputs.chapter }}
+          persist-credentials: false
+      - &python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - &setup
+        name: Set up the kit
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1 libegl1 libxrender1 libxi6 libxkbcommon0 libsm6 >/dev/null
+          bash skills/bagrut-bedaka/real/setup.sh /tmp/w "skills/subjects/math/scripts/$CHAPTER"
+      - name: Render this machine's share
+        env:
+          SHARE: ${{ matrix.i }}/8
+        run: |
+          bash skills/bagrut-bedaka/real/run.sh /tmp/w info
+          bash skills/bagrut-bedaka/real/run.sh /tmp/w hi all "$SHARE"; tail -n 2 /tmp/w/part?.log; test -f /tmp/w/hi.done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hi-${{ matrix.i }}
+          path: /tmp/w/hi
+          retention-days: 1
+          compression-level: 0
+
+  film:
+    needs: [commit, frames]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      ok: ${{ steps.film.outputs.ok }}
+    steps:
+      - *check
+      - *skills
+      - *python
+      - *setup
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hi-*
+          merge-multiple: true
+          path: /tmp/w/hi
+      - name: Sound, ink, film, checks
+        id: film
+        run: |
+          pip install -q sympy==1.14.0 numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+          cd skills/bagrut-bedaka/real; CH="$GITHUB_WORKSPACE/skills/subjects/math/scripts/$CHAPTER"; mkdir -p /tmp/out
+          bash run.sh /tmp/w sound && bash run.sh /tmp/w film /tmp/out/film.mp4
+          rc=0; python qa_real.py /tmp/out/film.mp4 --src "$CH" --voice "/tmp/w/voice/$CHAPTER-voice.wav" --out /tmp/out/qa-report.json > qa.txt 2> err.txt || rc=$?
+          cat qa.txt | tee -a "$GITHUB_STEP_SUMMARY"; tail -n 1 err.txt
+          ffmpeg -v error -y -i /tmp/out/film.mp4 -vf "fps=1/2,scale=216:384,tile=9x5" -frames:v 1 -q:v 4 /tmp/out/sheet.jpg
+          test -f /tmp/out/qa-report.json
+          [ "$rc" = 0 ] && echo "ok=true" >> "$GITHUB_OUTPUT" || echo "ok=false" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film
+          path: /tmp/out
+          retention-days: 7
+
+  publish:
+    needs: film
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - *check
+      - uses: actions/download-artifact@v4
+        with:
+          name: film
+          path: out
+      - name: Put the film in the Release films (a film that failed a check leaves only its report and its sheet)
+        env:
+          QA_OK: ${{ needs.film.outputs.ok }}
+        run: |
+          gh release view films >/dev/null 2>&1 || gh release create films --prerelease --title "Films (before delivery)" --notes "Rendered films of Bagrut in a minute, before the checks of delivery. The delivered videos are in the Release of each unit."
+          mkdir pub; if [ "$QA_OK" = true ]; then cp out/film.mp4 "pub/$CHAPTER-film.mp4"; fi; cp out/qa-report.json "pub/$CHAPTER-qa-report.json"; cp out/sheet.jpg "pub/$CHAPTER-sheet.jpg"
+          gh release upload films pub/* --clobber
+          [ "$QA_OK" = true ] || { echo "the film failed its checks: see $CHAPTER-qa-report.json in the Release films"; exit 1; }
