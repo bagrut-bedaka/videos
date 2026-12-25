@@ -20,6 +20,11 @@ on:
         required: true
         type: string
         default: dev
+      frames_run:
+        description: 'Only ink, captions or sound changed: id of an earlier run of this chapter whose frames are used again (kept one day; refused when scene.py, shots.py, the timing or the kit changed)'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -33,6 +38,7 @@ concurrency:
 env:
   CHAPTER: ${{ inputs.chapter }}
   SKILLS_REF: ${{ inputs.skills_ref }}
+  FRAMES_RUN: ${{ inputs.frames_run }}
 
 jobs:
   commit:                       # one commit for every machine, also when the branch moves in the middle
@@ -46,6 +52,7 @@ jobs:
         run: |
           [[ "$CHAPTER" =~ ^[0-9]{1,2}\.[0-9]{1,2}$ ]] || { echo "bad chapter"; exit 1; }
           [[ "$SKILLS_REF" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "bad skills_ref"; exit 1; }
+          [[ "$FRAMES_RUN" =~ ^[0-9]*$ ]] || { echo "bad frames_run"; exit 1; }
       - uses: actions/checkout@v4
         with:
           repository: bagrut-bedaka/skills
@@ -59,6 +66,7 @@ jobs:
 
   frames:
     needs: commit
+    if: ${{ inputs.frames_run == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 75
     strategy:
@@ -77,6 +85,7 @@ jobs:
           sparse-checkout: |
             bagrut-bedaka/real
             bagrut-bedaka/hf
+            explainer-shorts/audio
             subjects/math/scripts/${{ inputs.chapter }}
           persist-credentials: false
       - &python
@@ -103,8 +112,12 @@ jobs:
 
   film:
     needs: [commit, frames]
+    if: ${{ !cancelled() && needs.commit.result == 'success' && (needs.frames.result == 'success' || inputs.frames_run != '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
     outputs:
       ok: ${{ steps.film.outputs.ok }}
     steps:
@@ -117,6 +130,8 @@ jobs:
           pattern: hi-*
           merge-multiple: true
           path: /tmp/w/hi
+          run-id: ${{ inputs.frames_run || github.run_id }}
+          github-token: ${{ github.token }}
       - name: Sound, ink, film, checks
         id: film
         run: |
@@ -136,6 +151,7 @@ jobs:
 
   publish:
     needs: film
+    if: ${{ !cancelled() && needs.film.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
