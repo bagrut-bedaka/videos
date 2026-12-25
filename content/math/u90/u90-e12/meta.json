@@ -15,5 +15,13 @@
  "script_score": null,
  "topic_of": "u17-e06",
  "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter u17-e06. Owner approved the title, the description and the public upload in chat on 2026-12-25.",
- "publish_at": "2026-12-25T07:10:00Z"
+ "publish_at": "2026-12-25T07:10:00Z",
+ "release": {
+  "tag": "math-u90",
+  "asset": "u90-e12.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u90/u90-e12.mp4",
+  "version": 1,
+  "bytes": 41028440,
+  "sha256": "8dd53b1ff20b84c2c4620e8c440780bfa9d2ffd06c0cbb3d84108129486b33b1"
+ }
 }
