@@ -74,6 +74,8 @@ jobs:
           test -f skills/bagrut-bedaka/hf/narrate_batch.py || { echo "narrate_batch.py is not on this skills branch"; exit 1; }
           test -f skills/bagrut-bedaka/hf/narration_config.json || { echo "narration_config.json is not on this skills branch"; exit 1; }
           for c in ${CHAPTERS//,/ }; do test -f "skills/subjects/math/scripts/$c/script.json" || { echo "no script for $c on this skills branch"; exit 1; }; done
+          test -f skills/bagrut-bedaka/pipeline/listener_gate.py || { echo "this skills branch is older than the cold-listener test: merge dev into it"; exit 1; }
+          for c in ${CHAPTERS//,/ }; do python3 skills/bagrut-bedaka/pipeline/script_gates.py check "skills/subjects/math/scripts/$c/script.json" || exit 1; done
 
       - uses: actions/setup-python@v5
         with:
