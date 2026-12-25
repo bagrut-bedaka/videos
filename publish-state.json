@@ -1440,6 +1440,21 @@
       },
       "title": "עם החזרה ובלי החזרה",
       "ready": true
+    },
+    "math/u07-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-25",
+          "at": "2026-12-25T02:57:53Z",
+          "id": "HBQUSA0hkso",
+          "url": "https://youtube.com/shorts/HBQUSA0hkso",
+          "sha256": "dc0baad9ae8055c0d15ab31fb48d53076dff35df2fffd147e7883a11f27904a9",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "\"לפחות אחד\" ועץ הסתברות",
+      "ready": true
     }
   }
 }
