@@ -1495,6 +1495,34 @@
       },
       "title": "זוויות במעגל: חידת השעון (פיילוט)",
       "ready": true
+    },
+    "math/u90-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T05:00:00Z",
+          "id": "I-jv9oDCEeA",
+          "url": "https://youtube.com/shorts/I-jv9oDCEeA",
+          "note": "planned: YouTube makes it public at this time"
+        }
+      },
+      "title": "התפלגות נורמלית: חידת לוח המסמרים (פיילוט)",
+      "ready": true
+    },
+    "math/u90-e09": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T09:50:00Z",
+          "id": "zOOZfmQTgQw",
+          "url": "https://youtube.com/shorts/zOOZfmQTgQw",
+          "note": "planned: YouTube makes it public at this time"
+        }
+      },
+      "title": "טריגונומטריה: חידת הצל (פיילוט)",
+      "ready": true
     }
   }
 }
