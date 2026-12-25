@@ -1429,13 +1429,11 @@
     "math/u07-e09": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-24",
-          "at": "2026-12-24T22:42:40Z",
-          "id": "_P0NcWs-etM",
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T05:08:18Z",
           "url": "https://youtube.com/shorts/_P0NcWs-etM",
-          "sha256": "336f000372febcc7d2bfb86b58fbe1c2d77f020e94b9d8e3fba69441f30ef6df",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "עם החזרה ובלי החזרה",
