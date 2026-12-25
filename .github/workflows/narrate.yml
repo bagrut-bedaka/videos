@@ -104,6 +104,9 @@ jobs:
           test -f "skills/subjects/math/scripts/$CHAPTER/script.json" || { echo "subjects/math/scripts/$CHAPTER/script.json is not on this skills branch"; exit 1; }
           # one look (owner 2026-12-25): no voice is paid for a video of the old flat look, whatever branch is chosen
           jq -e '.look == "real"' "skills/subjects/math/scripts/$CHAPTER/script.json" > /dev/null || { echo "script.json has no \"look\": \"real\": only real-object films are made (docs/FORMAT-REAL.md)"; exit 1; }
+          # owner 2026-12-25: no voice is paid for a script that a first-time listener did not understand, also when the branch is older than that rule
+          test -f skills/bagrut-bedaka/pipeline/listener_gate.py || { echo "this skills branch is older than the cold-listener test: merge dev into it"; exit 1; }
+          python3 skills/bagrut-bedaka/pipeline/script_gates.py check "skills/subjects/math/scripts/$CHAPTER/script.json"
 
       - uses: actions/setup-python@v5
         with:
