@@ -109,6 +109,7 @@
 | `math/u07-e08` | מאורעות בלתי תלויים וחיתוך | [✅](https://youtube.com/shorts/vm20nKNFF1g) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u07-e09` | עם החזרה ובלי החזרה | [✅](https://youtube.com/shorts/_P0NcWs-etM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e10` | "לפחות אחד" ועץ הסתברות | [✅](https://youtube.com/shorts/HBQUSA0hkso) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u07-e11` | ניסוי בשלושה שלבים | [✅](https://youtube.com/shorts/bde8EopN6So) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e03` | סדרה הנדסית: חידת העוגה (פיילוט) | [✅](https://youtube.com/shorts/_ZxJVNIAPJY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

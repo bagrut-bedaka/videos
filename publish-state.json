@@ -1528,6 +1528,20 @@
       },
       "title": "טריגונומטריה: חידת הצל (פיילוט)",
       "ready": true
+    },
+    "math/u07-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-25",
+          "at": "2026-12-25T17:08:13Z",
+          "sent_at": "2026-12-25T17:08:13Z",
+          "url": "https://youtube.com/shorts/bde8EopN6So",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "ניסוי בשלושה שלבים",
+      "ready": true
     }
   }
 }
