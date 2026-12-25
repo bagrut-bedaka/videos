@@ -25,7 +25,7 @@
   "math-5-11"
  ],
  "release_tag": "math-u07",
- "status": "ready",
+ "status": "published",
  "script_score": {
   "total": 99.0,
   "pass": true,
@@ -58,7 +58,11 @@
   "problems": []
  },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/HBQUSA0hkso",
+  "id": "HBQUSA0hkso",
+  "uploaded_at": "2026-12-25T15:08:24Z"
+ },
  "instagram": null,
  "tiktok": null,
  "release": {
@@ -70,10 +74,11 @@
   "sha256": "dc0baad9ae8055c0d15ab31fb48d53076dff35df2fffd147e7883a11f27904a9"
  },
  "published": null,
- "youtube_staged": {
-  "url": "https://youtube.com/shorts/HBQUSA0hkso",
-  "id": "HBQUSA0hkso",
-  "uploaded_at": "2026-12-25T02:57:53Z",
-  "sha256": "dc0baad9ae8055c0d15ab31fb48d53076dff35df2fffd147e7883a11f27904a9"
- }
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/HBQUSA0hkso",
+   "note": ""
+  }
+ ]
 }
