@@ -123,7 +123,7 @@ jobs:
           pip install -q sympy==1.14.0 numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
           cd skills/bagrut-bedaka/real; CH="$GITHUB_WORKSPACE/skills/subjects/math/scripts/$CHAPTER"; mkdir -p /tmp/out
           bash run.sh /tmp/w sound && bash run.sh /tmp/w film /tmp/out/film.mp4
-          rc=0; python qa_real.py /tmp/out/film.mp4 --src "$CH" --voice "/tmp/w/voice/$CHAPTER-voice.wav" --out /tmp/out/qa-report.json > qa.txt 2> err.txt || rc=$?
+          rc=0; python qa_real.py /tmp/out/film.mp4 --src "$CH" --voice "/tmp/w/voice/$CHAPTER-voice.wav" --frames /tmp/w/hi --out /tmp/out/qa-report.json > qa.txt 2> err.txt || rc=$?
           cat qa.txt | tee -a "$GITHUB_STEP_SUMMARY"; tail -n 1 err.txt
           ffmpeg -v error -y -i /tmp/out/film.mp4 -vf "fps=1/2,scale=216:384,tile=9x5" -frames:v 1 -q:v 4 /tmp/out/sheet.jpg
           test -f /tmp/out/qa-report.json

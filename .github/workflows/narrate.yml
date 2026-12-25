@@ -49,6 +49,8 @@ on:
         type: string
         default: 'claude/project-thread-28t6gt'
 
+run-name: Narrate ${{ inputs.chapter }}${{ inputs.dry_run && ' (dry run)' || '' }}
+
 permissions:
   contents: read
 
