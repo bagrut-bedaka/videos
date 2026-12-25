@@ -121,6 +121,8 @@ jobs:
           LINES: ${{ inputs.lines }}
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
+          test -f skills/bagrut-bedaka/pipeline/listener_gate.py || { echo "this skills branch is older than the cold-listener test: merge dev into it"; exit 1; }
+          python skills/bagrut-bedaka/pipeline/script_gates.py check "skills/subjects/math/scripts/$CHAPTER/script.json"
           python -u skills/bagrut-bedaka/hf/narrate_patch.py --chapter "$CHAPTER" --base base --lines "$LINES" --prior-takes "$PRIOR" --dry-run --out narrate-dry
 
       - name: Cache the Whisper model
