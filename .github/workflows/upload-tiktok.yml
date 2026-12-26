@@ -49,8 +49,7 @@ on:
         required: true
         type: boolean
         default: true
-  schedule:
-    - cron: '37 * * * *'     # every hour at :37 UTC; next_chapter.py selects nothing outside 07:00-11:00 and 17:00-22:00 Israel time
+  # No schedule since 2026-12-26: social-post.yml posts to TikTok, and two senders could post a chapter twice.
 
 permissions:
   contents: write

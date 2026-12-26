@@ -1,0 +1,57 @@
+name: TikTok and Instagram
+
+# After a chapter is public on YouTube, the same 3D film goes to TikTok and Instagram through Buffer, in course order, never twice.
+# Everything it may and may not do is in tools/social_post.py. OFF until `enabled` is true in production/social.json (the owner's word).
+# Needs one secret: BUFFER_API_KEY (Buffer > Settings > API, with the scopes for posts, account and assets). It does not expire by itself.
+# By hand: Run workflow > check (posts nothing) or draft (a draft inside Buffer that nobody sees). A red run = something needs a look.
+
+on:
+  schedule:
+    - cron: '17,47 5-19 * * *'      # 07:00-22:00 Israel all year round; the code checks the exact hour. GitHub skips some ticks
+  workflow_run:                     # and right after an upload
+    workflows: ['Upload to YouTube']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      what:
+        description: 'check = connections and what is next, posts nothing; draft = the next film as a draft in Buffer, not public'
+        required: true
+        type: choice
+        default: check
+        options: [check, draft]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the records (dev), without the films
+        uses: actions/checkout@v4
+        with:
+          ref: dev
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /publish-state.json
+            /production/social*.json
+            /tools/social_post.py
+            /content/math/*/*/*.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Post, check or draft
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          WHAT: ${{ github.event_name == 'workflow_dispatch' && inputs.what || 'run' }}
+        run: |
+          git config user.name "social-uploader"
+          git config user.email "social-uploader@users.noreply.github.com"
+          python -u tools/social_post.py --root . "$WHAT" --push
