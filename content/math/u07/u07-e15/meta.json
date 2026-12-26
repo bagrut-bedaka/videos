@@ -52,11 +52,11 @@
  "tiktok": null,
  "release": {
   "tag": "math-u07",
-  "asset": "u07-e15.mp4",
-  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u07/u07-e15.mp4",
-  "version": 1,
-  "bytes": 10809689,
-  "sha256": "0db65c19070cd23d4cf4ca055186b7a7b7282daa0bb3d99c56534562e2ea54e5"
+  "asset": "u07-e15-v2.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u07/u07-e15-v2.mp4",
+  "version": 2,
+  "bytes": 48454692,
+  "sha256": "653f2f8300f83c6dcf47cd18fc186328c4dafbe80e5943bd119f47f77ac1b5b5"
  },
  "published": null,
  "youtube_staged": {
