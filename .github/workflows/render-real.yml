@@ -68,7 +68,7 @@ jobs:
     needs: commit
     if: ${{ inputs.frames_run == '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150          # a rich set takes 45 to 80 minutes on 8 machines; at 75 the limit threw away films that were nearly done (8.0, 2026-12-26)
     strategy:
       fail-fast: true
       matrix:
