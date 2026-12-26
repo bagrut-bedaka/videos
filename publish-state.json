@@ -1589,6 +1589,21 @@
       },
       "title": "הסתברות מותנית",
       "ready": true
+    },
+    "math/u90-e13": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T05:00:00Z",
+          "sent_at": "2026-12-26T06:08:15Z",
+          "id": "3Ez7FFmTxA8",
+          "url": "https://youtube.com/shorts/3Ez7FFmTxA8",
+          "note": "planned: YouTube makes it public at this time"
+        }
+      },
+      "title": "פרבולה: חידת העפרונות (פיילוט)",
+      "ready": true
     }
   }
 }

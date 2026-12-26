@@ -121,3 +121,4 @@
 | `math/u90-e10` | התפלגות נורמלית: חידת לוח המסמרים (פיילוט) | [✅](https://youtube.com/shorts/I-jv9oDCEeA) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e11` | סדרה חשבונית: חידת הליקריץ (פיילוט) | [✅](https://youtube.com/shorts/KBFoE8P8Hks) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e12` | סדרה הנדסית אינסופית: חידת הבבושקות (פיילוט) | [✅](https://youtube.com/shorts/6MAYPtBHEEA) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
+| `math/u90-e13` | פרבולה: חידת העפרונות (פיילוט) | [✅](https://youtube.com/shorts/3Ez7FFmTxA8) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |

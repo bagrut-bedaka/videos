@@ -11,7 +11,7 @@
  "off": [],
  "playlists": [],
  "release_tag": "math-u90",
- "status": "ready",
+ "status": "published",
  "script_score": null,
  "topic_of": "u04-e05",
  "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter u04-e05. Owner approved the title, the description and the public upload in chat on 2026-12-25.",
@@ -23,5 +23,17 @@
   "version": 1,
   "bytes": 25206656,
   "sha256": "ccaf177bc435571d8dd69ba0a8bfdb84047b4ea355841c0964a5ee84c9dc19b4"
- }
+ },
+ "youtube": {
+  "url": "https://youtube.com/shorts/3Ez7FFmTxA8",
+  "id": "3Ez7FFmTxA8",
+  "uploaded_at": "2026-12-27T05:00:00Z"
+ },
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/3Ez7FFmTxA8",
+   "note": ""
+  }
+ ]
 }
