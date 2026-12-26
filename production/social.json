@@ -1,0 +1,29 @@
+{
+ "channel": "bagrut",
+ "repo": "bagrut-bedaka/videos",
+ "ai_label": true,
+ "networks": {
+  "tiktok": {
+   "enabled": false,
+   "handle": "bagrut_bedaka",
+   "start_from": "u07-e15",
+   "per_day": 10,
+   "gap_minutes": 55,
+   "hours": [
+    7,
+    22
+   ]
+  },
+  "instagram": {
+   "enabled": false,
+   "handle": "bagrut_bedaka",
+   "start_from": "u07-e15",
+   "per_day": 10,
+   "gap_minutes": 55,
+   "hours": [
+    7,
+    22
+   ]
+  }
+ }
+}
