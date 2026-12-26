@@ -50,6 +50,9 @@ jobs:
   commit:                       # one commit for every machine, also when the branch moves in the middle
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
     outputs:
       sha: ${{ steps.sha.outputs.sha }}
     steps:
@@ -59,6 +62,14 @@ jobs:
           [[ "$CHAPTER" =~ ^[0-9]{1,2}\.[0-9]{1,2}$ ]] || { echo "bad chapter"; exit 1; }
           [[ "$SKILLS_REF" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "bad skills_ref"; exit 1; }
           [[ "$FRAMES_RUN" =~ ^[0-9]*$ && "$NEAR_RUN" =~ ^[0-9]*$ ]] || { echo "bad run id"; exit 1; }
+      - name: Pictures only from a render of this chapter that was started by hand here (never from a pull request or a fork)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in $FRAMES_RUN $NEAR_RUN; do
+            got="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '[.event,.head_repository.full_name,(.path|split("@")[0]),.display_title]|join("|")')"
+            [ "$got" = "workflow_dispatch|$GITHUB_REPOSITORY|.github/workflows/render-real.yml|Film $CHAPTER" ] || { echo "run $id is not a render of $CHAPTER"; exit 1; }
+          done
       - uses: actions/checkout@v4
         with:
           repository: bagrut-bedaka/skills
