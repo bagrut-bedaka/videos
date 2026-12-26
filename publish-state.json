@@ -1648,6 +1648,22 @@
       },
       "title": "סיכום: הסתברות",
       "ready": true
+    },
+    "math/u07-e16": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-26",
+          "at": "2026-12-26T16:08:12Z",
+          "sent_at": "2026-12-26T16:08:12Z",
+          "id": "A-RxlaK53iA",
+          "url": "https://youtube.com/shorts/A-RxlaK53iA",
+          "sha256": "0a4c25fc06fa07df9a0d9fb1cd6545977fe5a25199cdcda71baf24209c9a54d3",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ברנולי: לפחות פעם אחת",
+      "ready": true
     }
   }
 }
