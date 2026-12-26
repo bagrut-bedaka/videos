@@ -25,13 +25,52 @@
   "math-5-10"
  ],
  "release_tag": "math-u08",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 95.0,
+  "pass": true,
+  "script_sha": "e2a0d28dc725a3c703920b27d87f15cca092faf44dd9316b97b6920410aab02c",
+  "rubric_version": 7
+ },
+ "qa": {
+  "pass": true,
+  "look": "real",
+  "listener": true,
+  "final_sha256": "5046eb9caa542d98aa6dc87e62f5701177fd4b4a68e91000e511eb19e3ae050c",
+  "script_sha": "e2a0d28dc725a3c703920b27d87f15cca092faf44dd9316b97b6920410aab02c",
+  "timing_sha": "42fcf0ae3593cc528db803388e7c02df0d9ca3de140dc04cf56e1ef64ff0fb20",
+  "scene_sha": "1b1d70e678b7a4856a31225b8c7a9f27c9e520cd21b4dd42ed7674e7c7b4d8f9",
+  "checks": {
+   "format": true,
+   "motion": true,
+   "frames": true,
+   "picture": true,
+   "cameras": true,
+   "loop": true,
+   "audio": true,
+   "math_verify": true,
+   "scene": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u08",
+  "asset": "u08-e00.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u08/u08-e00.mp4",
+  "version": 1,
+  "bytes": 59629073,
+  "sha256": "5046eb9caa542d98aa6dc87e62f5701177fd4b4a68e91000e511eb19e3ae050c"
+ },
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/04p6OVLv__M",
+  "id": "04p6OVLv__M",
+  "uploaded_at": "2026-12-26T18:08:23Z",
+  "sha256": "5046eb9caa542d98aa6dc87e62f5701177fd4b4a68e91000e511eb19e3ae050c"
+ }
 }

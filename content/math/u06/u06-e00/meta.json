@@ -6,11 +6,11 @@
  "type": "intro",
  "title": "פתיח: התפלגות נורמלית",
  "levels": {
-  "4": [
-   "11"
-  ],
   "3": [
    "12"
+  ],
+  "4": [
+   "11"
   ]
  },
  "mikud": "",
@@ -21,13 +21,60 @@
   "math-4-11"
  ],
  "release_tag": "math-u06",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "06e9ff54c7aafc0cb256173ce9b132bec6c25dfd3e1f9276ee3a2fe565f312e8",
+  "rubric_version": 5
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "f28be8f1c364da7788724d9901a9130e58eddea2e87278aff862674487e03bdb",
+  "script_sha": "06e9ff54c7aafc0cb256173ce9b132bec6c25dfd3e1f9276ee3a2fe565f312e8",
+  "timing_sha": "1682da91a1cec03a66caa223c937fb18b6682edc1e976da804651876c20d8821",
+  "scene_sha": "f8008ad7f06ad8f67dee89e026b0f7bbe1c8009ff36473ab19c12d5d155cc4fa",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "subject_fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/yBjkblli0ps",
+  "id": "yBjkblli0ps",
+  "uploaded_at": "2026-12-20T09:32:54Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u06",
+  "asset": "u06-e00.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u06/u06-e00.mp4",
+  "version": 1,
+  "bytes": 11353994,
+  "sha256": "f28be8f1c364da7788724d9901a9130e58eddea2e87278aff862674487e03bdb"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/yBjkblli0ps",
+   "note": ""
+  }
+ ]
 }

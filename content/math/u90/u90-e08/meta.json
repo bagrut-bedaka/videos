@@ -1,0 +1,26 @@
+{
+ "code": "u90-e08",
+ "id": "90.8",
+ "subject": "math",
+ "unit": 90,
+ "type": "regular",
+ "title": "בעיות קיצון: חידת הגדר והמראה (פיילוט)",
+ "levels": {},
+ "mikud": "",
+ "priority": "normal",
+ "off": [],
+ "playlists": [],
+ "release_tag": "math-u90",
+ "status": "ready",
+ "script_score": null,
+ "topic_of": "u21-e03",
+ "note": "Pilot video in the realistic style, outside the course order (unit 90, levels empty on purpose). Its topic is chapter u21-e03. Owner approved the title, the description and the public upload in chat on 2026-12-25. Held since 2026-12-26: goes public only right after chapter u21-e03 (owner: videos in the order of the course).",
+ "release": {
+  "tag": "math-u90",
+  "asset": "u90-e08.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u90/u90-e08.mp4",
+  "version": 1,
+  "bytes": 34746046,
+  "sha256": "661ae71593ee2fe0c3bef81a94a1141f1aec781c436ee854e5355a7b67a5840b"
+ }
+}

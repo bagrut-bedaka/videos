@@ -6,6 +6,9 @@
  "type": "intro",
  "title": "פתיח: חזקות ולוגריתמים",
  "levels": {
+  "3": [
+   "11"
+  ],
   "4": [
    "12"
   ],
@@ -17,6 +20,7 @@
  "priority": "normal",
  "off": [],
  "playlists": [
+  "math-3-11",
   "math-4-12",
   "math-5-12"
  ],

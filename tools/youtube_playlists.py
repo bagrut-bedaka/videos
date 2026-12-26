@@ -17,7 +17,7 @@ What a run does:
 Secret: env YT_TOKEN_JSON = content of token_youtube.json (OAuth, scope https://www.googleapis.com/auth/youtube). Never printed.
 Quota: creating a playlist or adding/removing an item costs 50 units (daily quota 10,000), listing costs 1.
 """
-import argparse, datetime, json, os, sys
+import argparse, datetime, glob, json, os, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://bagrut-bedaka.github.io/videos/'
@@ -49,6 +49,7 @@ def texts(sj, pl):
 
 
 def desired_videos(base, sj, pl):
+    extra = topic_videos(base)
     unit_of = {c: u['number'] for u in sj['units'] for c in u['chapters']}
     out = []
     for code in pl['chapters']:
@@ -56,7 +57,26 @@ def desired_videos(base, sj, pl):
         vid = (m.get('youtube') or {}).get('id')
         if vid:
             out.append(vid)
+        out += extra.get(code, [])
     return out
+
+
+def topic_videos(base):
+    """{chapter code: [video ids]} of uploaded videos outside the course order (unit 90) whose meta.json names the chapter they belong
+    to in `topic_of`: they sit right after that chapter."""
+    out = {}
+    for mp in sorted(glob.glob(os.path.join(base, 'u90', 'u90-e*', 'meta.json'))):
+        m = load(mp, {})
+        vid = (m.get('youtube') or {}).get('id')
+        if vid and m.get('topic_of'):
+            out.setdefault(m['topic_of'], []).append(vid)
+    return out
+
+
+def live_config(base):
+    """youtube-playlists-live.json: {"playlists": [ids, in the order they are filled], "privacy": "public", "max_adds": 6}, or {} when the
+    file is missing (then nothing is synced after an upload). max_adds caps the videos added per run (50 quota units each)."""
+    return load(os.path.join(base, 'youtube-playlists-live.json'), {}) or {}
 
 
 def service():
@@ -72,6 +92,35 @@ def service():
     return build('youtube', 'v3', credentials=creds, cache_discovery=False)
 
 
+RETRY_WAITS = (3, 6, 12, 24)
+
+
+def public_only(yt, vids):
+    """The ids of `vids` that are public on YouTube now, in the same order (an unlisted test or a hidden video stays out)."""
+    ok = set()
+    for i in range(0, len(vids), 50):
+        r = yt.videos().list(part='status', id=','.join(vids[i:i + 50]), maxResults=50).execute()
+        ok |= {v['id'] for v in r.get('items', []) if v['status'].get('privacyStatus') == 'public'}
+    return [v for v in vids if v in ok]
+
+
+def add_item(yt, plid, vid, pos):
+    """Insert one video. YouTube answers 409 (operation aborted) or 5xx for a moment, above all right after a playlist was made
+    (2026-12-24): wait and try again, but first look whether the video went in after all, so it is never added twice."""
+    for i in range(len(RETRY_WAITS) + 1):
+        try:
+            return yt.playlistItems().insert(part='snippet', body={'snippet': {
+                'playlistId': plid, 'position': pos,
+                'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}).execute()
+        except Exception as e:
+            status = int(getattr(getattr(e, 'resp', None), 'status', 0) or 0)
+            if status not in (409, 500, 502, 503) or i == len(RETRY_WAITS):
+                raise
+            time.sleep(RETRY_WAITS[i])
+            if vid in [v for _, v in list_items(yt, plid)]:
+                return None
+
+
 def list_items(yt, plid):
     items, tok = [], None
     while True:
@@ -82,9 +131,12 @@ def list_items(yt, plid):
             return items
 
 
-def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
+def sync(subject, yt, privacy=None, dry_run=False, root=ROOT, only=None, max_adds=None, new_privacy=None, max_removes=None):
     """One pass of steps 1-2 for a subject. yt = a YouTube service or None (dry run). Returns a list of errors.
-    Also called by skills/bagrut-bedaka/pipeline/publish_cloud.py right after an upload."""
+    Also called by skills/bagrut-bedaka/pipeline/publish_cloud.py right after an upload, with `only` (playlist ids, in that order) and
+    max_adds (at most this many videos added in this run; the rest follow in the next runs); new_privacy = privacy of a playlist created now (existing ones keep theirs).
+    max_removes: a playlist that would lose more videos than this is left as it is and reported (a wrong id must not empty a playlist).
+    Only videos that are public on YouTube right now are added to a public playlist."""
     a = argparse.Namespace(subject=subject, privacy=privacy, dry_run=dry_run)
     base = os.path.join(root, 'content', a.subject)
     sj = load(os.path.join(base, 'subject.json'))
@@ -103,8 +155,12 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
                 break
         print(f'channel has {len(known)} playlists')
 
-    changed, errors = False, []
-    for pl in sj['playlists']:
+    changed, errors, adds, fresh = False, [], 0, set()
+    pls = sj['playlists']
+    if only is not None:
+        by = {p['id']: p for p in pls}
+        pls = [by[i] for i in only if i in by]
+    for pl in pls:
         title, desc = texts(sj, pl)
         rec = state.get(pl['id'])
         if rec and yt and rec['id'] not in known:
@@ -112,7 +168,7 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
                           'Remove its entry from youtube-playlists.json to create a new one.')
             continue
         if not rec:
-            privacy = a.privacy or 'private'
+            privacy = a.privacy or new_privacy or 'private'
             if a.dry_run:
                 print(f'+ would create {pl["id"]} ({privacy}): {title}')
                 continue
@@ -122,6 +178,8 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
             rec = state[pl['id']] = {'id': r['id'], 'url': f'https://www.youtube.com/playlist?list={r["id"]}',
                                      'title': title, 'privacy': privacy, 'created_at': now}
             known[r['id']] = r
+            fresh.add(r['id'])
+            save(state_p, state)       # at once: a failure below must not lead to a second playlist next time
             changed = True
             print(f'+ created {pl["id"]}: {rec["url"]} ({privacy})')
         elif yt:
@@ -144,7 +202,13 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
             if want:
                 print(f'  {pl["id"]}: {len(want)} uploaded videos to place (needs login)')
             continue
-        have = list_items(yt, rec['id'])
+        have = [] if rec['id'] in fresh else list_items(yt, rec['id'])       # a playlist made a second ago can still answer 404
+        if rec.get('privacy') == 'public':
+            want = public_only(yt, want)
+        gone = [v for _, v in have if v not in want]
+        if max_removes is not None and len(gone) > max_removes:
+            errors.append(f'{pl["id"]}: {len(gone)} videos would be removed (limit {max_removes}), left as it is: check youtube-playlists.json')
+            continue
         for item_id, vid in have:
             if vid not in want:
                 if a.dry_run:
@@ -156,13 +220,15 @@ def sync(subject, yt, privacy=None, dry_run=False, root=ROOT):
         for i, vid in enumerate(want):
             if vid in present:
                 continue
+            if max_adds is not None and adds >= max_adds:
+                print(f'  {pl["id"]}: stopped at {max_adds} additions in this run, the rest follow after the next upload')
+                break
+            adds += 1
             pos = sum(1 for v in want[:i] if v in present)
             if a.dry_run:
                 print(f'  + would add {vid} to {pl["id"]} at {pos}')
             else:
-                yt.playlistItems().insert(part='snippet', body={'snippet': {
-                    'playlistId': rec['id'], 'position': pos,
-                    'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}).execute()
+                add_item(yt, rec['id'], vid, pos)
                 print(f'  + added {vid} to {pl["id"]} at {pos}')
             present.insert(pos, vid)
 

@@ -1,0 +1,36 @@
+{
+ "about": "Videos outside the course order that the owner approved in words, each with exactly this mp4 and these texts. publish_cloud.py uploads them by itself near the publish_at of their meta.json (skills PUBLISHING-DAKI.md section 4). Add a line only after the owner approved that video and its texts. A riddle (unit 90) has no time any more: it goes public only right after the chapter in its topic_of (owner 2026-12-26). \"held\": approved by the owner, waiting for that place.",
+ "approval": "Owner, chat, 2026-12-25: all 21 pilots, public, with the shown titles and descriptions, at the channel's daily pace.",
+ "approved": {
+  "u90-e09": {
+   "sha256": "2550055616820350bbebd6f37ca68bc5bbfdfc2c0b0bb1a6d24675aa9236ab27",
+   "texts_sha256": "0fb76416c362c2c9780d756f44a313ad8f5da8eef56b644341bddf08a3cc3e08"
+  },
+  "u90-e10": {
+   "sha256": "9453a3f8d7f7142aa1df2850432f9cbf8148dcbc46065de26a83d31ea7669e08",
+   "texts_sha256": "095c4be506dabc74dfc211ada9ba60eeba5cadd0bdba54ddd7b9d745334e6c9a"
+  }
+ },
+ "held": {
+  "u90-e04": {
+   "sha256": "e4f846f8a47b2224c36322541caa07cb8f0f6826b5af04d864acf75cc214bb1a",
+   "texts_sha256": "5321b8d9dd4f7dc2e62d5a43caa389a5957f7015de2dbd8e55f50ed2315ed464"
+  },
+  "u90-e06": {
+   "sha256": "cf1925fecf1f40c493923a3e580c499e19da86982fc09459d9c6efd789b040a4",
+   "texts_sha256": "438a1147bf0281abee99f50155b9dcd126cf04e4136af97aae9139a0f24a8d1b"
+  },
+  "u90-e08": {
+   "sha256": "661ae71593ee2fe0c3bef81a94a1141f1aec781c436ee854e5355a7b67a5840b",
+   "texts_sha256": "fd57f6ec3df83f7311dadab79e1df1b6e360885b53b40b00c8eaca63a5c18cb0"
+  },
+  "u90-e11": {
+   "sha256": "ea4f9d53001b2877932638632429527744489eb09261fd0eeeb78cee5c4b6689",
+   "texts_sha256": "8d2807bc4f177485b2da5693beeb5df5f8d4286a7399a0b50f2945bb3d317765"
+  },
+  "u90-e13": {
+   "sha256": "ccaf177bc435571d8dd69ba0a8bfdb84047b4ea355841c0964a5ee84c9dc19b4",
+   "texts_sha256": "ba38bd131e525053f82d22fbe33c14a19fa57f5cd6cfc67f5048ed4a49ec9560"
+  }
+ }
+}
