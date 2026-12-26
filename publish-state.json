@@ -1660,6 +1660,22 @@
       },
       "title": "ברנולי: לפחות פעם אחת",
       "ready": true
+    },
+    "math/u08-e00": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-26",
+          "at": "2026-12-26T18:08:23Z",
+          "sent_at": "2026-12-26T18:08:23Z",
+          "id": "04p6OVLv__M",
+          "url": "https://youtube.com/shorts/04p6OVLv__M",
+          "sha256": "5046eb9caa542d98aa6dc87e62f5701177fd4b4a68e91000e511eb19e3ae050c",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "פתיח: מדידות במישור",
+      "ready": true
     }
   }
 }
