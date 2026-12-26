@@ -1546,14 +1546,12 @@
     "math/u07-e12": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-25",
-          "at": "2026-12-25T22:42:35Z",
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T06:08:55Z",
           "sent_at": "2026-12-25T22:42:35Z",
-          "id": "0WA_YjvV4QI",
           "url": "https://youtube.com/shorts/0WA_YjvV4QI",
-          "sha256": "fe69894a43cfa257818ad87f5481414ee9a95d198b4218441e34c81eb001f4a0",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "טבלה דו־ממדית",
