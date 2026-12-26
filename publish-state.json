@@ -1632,6 +1632,22 @@
       },
       "title": "נוסחת ברנולי",
       "ready": true
+    },
+    "math/u07-e99": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-26",
+          "at": "2026-12-26T14:08:21Z",
+          "sent_at": "2026-12-26T14:08:21Z",
+          "id": "mSM4xp0kcT8",
+          "url": "https://youtube.com/shorts/mSM4xp0kcT8",
+          "sha256": "ad0c373f10612a57577b5de113849f13c2c364cadaac99a8970217976f645a45",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "סיכום: הסתברות",
+      "ready": true
     }
   }
 }
