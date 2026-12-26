@@ -119,6 +119,7 @@ jobs:
         env:
           SHARE: ${{ matrix.i }}/8
         run: |
+          cp "skills/subjects/math/scripts/$CHAPTER/old-keys.json" /tmp/w/old/keys.json     # one time: that run is from before keys.json
           if [ -n "$NEAR_RUN" ]; then test -f /tmp/w/old/keys.json || { echo "that run is from before keys.json: render everything"; exit 1; }; export RK_OLD=/tmp/w/old; fi
           bash skills/bagrut-bedaka/real/run.sh /tmp/w info
           bash skills/bagrut-bedaka/real/run.sh /tmp/w hi all "$SHARE"; tail -n 2 /tmp/w/part?.log; test -f /tmp/w/hi.done
