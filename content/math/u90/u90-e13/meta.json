@@ -27,7 +27,9 @@
  "youtube": {
   "url": "https://youtube.com/shorts/3Ez7FFmTxA8",
   "id": "3Ez7FFmTxA8",
-  "uploaded_at": "2026-12-27T05:00:00Z"
+  "uploaded_at": "2026-12-27T05:00:00Z",
+  "privacy": "private",
+  "updated_at": "2026-12-26T12:48:01Z"
  },
  "social": [
   {
