@@ -1560,13 +1560,14 @@
     "math/u90-e11": {
       "platforms": {
         "youtube": {
-          "status": "uploaded",
+          "status": "staged",
           "date": "2026-12-26",
-          "at": "2026-12-26T14:00:00Z",
+          "at": "2026-12-26T02:52:16Z",
           "sent_at": "2026-12-26T02:52:16Z",
           "id": "KBFoE8P8Hks",
           "url": "https://youtube.com/shorts/KBFoE8P8Hks",
-          "note": "planned: YouTube makes it public at this time"
+          "sha256": "ea4f9d53001b2877932638632429527744489eb09261fd0eeeb78cee5c4b6689",
+          "note": "uploaded private, waits for its turn in course order"
         }
       },
       "title": "סדרה חשבונית: חידת הליקריץ (פיילוט)",
@@ -1589,13 +1590,14 @@
     "math/u90-e13": {
       "platforms": {
         "youtube": {
-          "status": "uploaded",
-          "date": "2026-12-27",
-          "at": "2026-12-27T05:00:00Z",
+          "status": "staged",
+          "date": "2026-12-26",
+          "at": "2026-12-26T06:08:15Z",
           "sent_at": "2026-12-26T06:08:15Z",
           "id": "3Ez7FFmTxA8",
           "url": "https://youtube.com/shorts/3Ez7FFmTxA8",
-          "note": "planned: YouTube makes it public at this time"
+          "sha256": "ccaf177bc435571d8dd69ba0a8bfdb84047b4ea355841c0964a5ee84c9dc19b4",
+          "note": "uploaded private, waits for its turn in course order"
         }
       },
       "title": "פרבולה: חידת העפרונות (פיילוט)",
