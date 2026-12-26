@@ -111,7 +111,7 @@
 | `math/u07-e10` | "לפחות אחד" ועץ הסתברות | [✅](https://youtube.com/shorts/HBQUSA0hkso) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e11` | ניסוי בשלושה שלבים | [✅](https://youtube.com/shorts/bde8EopN6So) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u07-e12` | טבלה דו־ממדית | [✅](https://youtube.com/shorts/0WA_YjvV4QI) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u07-e13` | הסתברות מותנית | [staged](https://youtube.com/shorts/-tu8-hDEypw) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u07-e13` | הסתברות מותנית | [✅](https://youtube.com/shorts/-tu8-hDEypw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e14` | נוסחת בייס: הסתברות הפוכה | [staged](https://youtube.com/shorts/F8JNltMK5cM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

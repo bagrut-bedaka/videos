@@ -1575,14 +1575,12 @@
     "math/u07-e13": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-26",
-          "at": "2026-12-26T05:08:10Z",
+          "at": "2026-12-26T07:08:41Z",
           "sent_at": "2026-12-26T05:08:10Z",
-          "id": "-tu8-hDEypw",
           "url": "https://youtube.com/shorts/-tu8-hDEypw",
-          "sha256": "c6eec0d59a0aae3263239555d959dab12455284ee14429f0805a72cd984f87ad",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "הסתברות מותנית",
