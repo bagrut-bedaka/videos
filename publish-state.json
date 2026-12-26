@@ -1604,14 +1604,12 @@
     "math/u07-e14": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-26",
-          "at": "2026-12-26T07:08:19Z",
+          "at": "2026-12-26T08:08:35Z",
           "sent_at": "2026-12-26T07:08:19Z",
-          "id": "F8JNltMK5cM",
           "url": "https://youtube.com/shorts/F8JNltMK5cM",
-          "sha256": "86dc15f1987668daf85b9c09045e91b2423b2196d2335cb031291309c514cc6d",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "נוסחת בייס: הסתברות הפוכה",
