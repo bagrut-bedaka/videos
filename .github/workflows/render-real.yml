@@ -25,6 +25,11 @@ on:
         required: false
         type: string
         default: ''
+      near_run:
+        description: 'A small change of shots.py, the timing or the pauses: id of an earlier run of this chapter. A picture in which nothing moved is taken from it, the others are rendered (kept one day)'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -39,6 +44,7 @@ env:
   CHAPTER: ${{ inputs.chapter }}
   SKILLS_REF: ${{ inputs.skills_ref }}
   FRAMES_RUN: ${{ inputs.frames_run }}
+  NEAR_RUN: ${{ inputs.near_run }}
 
 jobs:
   commit:                       # one commit for every machine, also when the branch moves in the middle
@@ -52,7 +58,7 @@ jobs:
         run: |
           [[ "$CHAPTER" =~ ^[0-9]{1,2}\.[0-9]{1,2}$ ]] || { echo "bad chapter"; exit 1; }
           [[ "$SKILLS_REF" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "bad skills_ref"; exit 1; }
-          [[ "$FRAMES_RUN" =~ ^[0-9]*$ ]] || { echo "bad frames_run"; exit 1; }
+          [[ "$FRAMES_RUN" =~ ^[0-9]*$ && "$NEAR_RUN" =~ ^[0-9]*$ ]] || { echo "bad run id"; exit 1; }
       - uses: actions/checkout@v4
         with:
           repository: bagrut-bedaka/skills
@@ -68,7 +74,10 @@ jobs:
     needs: commit
     if: ${{ inputs.frames_run == '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    permissions:
+      contents: read
+      actions: read               # the pictures of an earlier run
+    timeout-minutes: 150          # a rich set takes 45 to 80 minutes on 8 machines; at 75 the limit threw away films that were nearly done (8.0, 2026-12-26)
     strategy:
       fail-fast: true
       matrix:
@@ -97,10 +106,20 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsndfile1 libegl1 libxrender1 libxi6 libxkbcommon0 libsm6 >/dev/null
           bash skills/bagrut-bedaka/real/setup.sh /tmp/w "skills/subjects/math/scripts/$CHAPTER"
+      - name: The pictures of the earlier run
+        if: ${{ inputs.near_run != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          pattern: hi-*
+          merge-multiple: true
+          path: /tmp/w/old
+          run-id: ${{ inputs.near_run }}
+          github-token: ${{ github.token }}
       - name: Render this machine's share
         env:
           SHARE: ${{ matrix.i }}/8
         run: |
+          if [ -n "$NEAR_RUN" ]; then test -f /tmp/w/old/keys.json || { echo "that run is from before keys.json: render everything"; exit 1; }; export RK_OLD=/tmp/w/old; fi
           bash skills/bagrut-bedaka/real/run.sh /tmp/w info
           bash skills/bagrut-bedaka/real/run.sh /tmp/w hi all "$SHARE"; tail -n 2 /tmp/w/part?.log; test -f /tmp/w/hi.done
       - uses: actions/upload-artifact@v4
