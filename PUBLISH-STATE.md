@@ -113,7 +113,7 @@
 | `math/u07-e12` | טבלה דו־ממדית | [✅](https://youtube.com/shorts/0WA_YjvV4QI) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e13` | הסתברות מותנית | [✅](https://youtube.com/shorts/-tu8-hDEypw) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u07-e14` | נוסחת בייס: הסתברות הפוכה | [✅](https://youtube.com/shorts/F8JNltMK5cM) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u07-e15` | נוסחת ברנולי | [staged](https://youtube.com/shorts/D6bJcYJn6dM) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u07-e15` | נוסחת ברנולי | [✅](https://youtube.com/shorts/oFdG-c1CRxQ) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u07-e16` | ברנולי: לפחות פעם אחת | [staged](https://youtube.com/shorts/A-RxlaK53iA) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u07-e99` | סיכום: הסתברות | [staged](https://youtube.com/shorts/mSM4xp0kcT8) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

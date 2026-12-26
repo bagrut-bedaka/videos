@@ -1620,14 +1620,12 @@
     "math/u07-e15": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-26",
-          "at": "2026-12-26T08:08:13Z",
-          "sent_at": "2026-12-26T08:08:13Z",
-          "id": "D6bJcYJn6dM",
-          "url": "https://youtube.com/shorts/D6bJcYJn6dM",
-          "sha256": "0db65c19070cd23d4cf4ca055186b7a7b7282daa0bb3d99c56534562e2ea54e5",
-          "note": "uploaded private, waits for its turn in course order"
+          "at": "2026-12-26T16:46:18Z",
+          "sent_at": "2026-12-26T16:46:18Z",
+          "url": "https://youtube.com/shorts/oFdG-c1CRxQ",
+          "note": "uploaded by the cloud workflow"
         }
       },
       "title": "נוסחת ברנולי",
