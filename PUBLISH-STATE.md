@@ -118,4 +118,5 @@
 | `math/u90-e07` | זוויות במעגל: חידת השעון (פיילוט) | [✅](https://youtube.com/shorts/x5Oxi003i8c) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e09` | טריגונומטריה: חידת הצל (פיילוט) | [✅](https://youtube.com/shorts/zOOZfmQTgQw) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e10` | התפלגות נורמלית: חידת לוח המסמרים (פיילוט) | [✅](https://youtube.com/shorts/I-jv9oDCEeA) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
+| `math/u90-e11` | סדרה חשבונית: חידת הליקריץ (פיילוט) | [✅](https://youtube.com/shorts/KBFoE8P8Hks) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |
 | `math/u90-e12` | סדרה הנדסית אינסופית: חידת הבבושקות (פיילוט) | [✅](https://youtube.com/shorts/6MAYPtBHEEA) | ⬜ | ⬜ | youtube: planned: YouTube makes it public at this time |

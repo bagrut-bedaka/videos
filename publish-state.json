@@ -1558,6 +1558,21 @@
       },
       "title": "טבלה דו־ממדית",
       "ready": true
+    },
+    "math/u90-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-26",
+          "at": "2026-12-26T14:00:00Z",
+          "sent_at": "2026-12-26T02:52:16Z",
+          "id": "KBFoE8P8Hks",
+          "url": "https://youtube.com/shorts/KBFoE8P8Hks",
+          "note": "planned: YouTube makes it public at this time"
+        }
+      },
+      "title": "סדרה חשבונית: חידת הליקריץ (פיילוט)",
+      "ready": true
     }
   }
 }
