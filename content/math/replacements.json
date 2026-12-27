@@ -1,0 +1,4 @@
+{
+ "about": "Public videos with a real fault that a corrected film takes the place of (owner 2026-12-27: without asking). One entry per chapter: old_id = the public video now, sha256 = the corrected mp4 in meta.json release, reason = what was wrong. publish_cloud.py (Replace) uploads the corrected film after every gate, makes it public, and then makes the old one private; nothing is deleted. Not for taste, and not for the flat videos the owner left public (7.14 and earlier).",
+ "replace": {}
+}
