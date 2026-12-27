@@ -1691,14 +1691,13 @@
     "math/u08-e03": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2026-12-27",
-          "at": "2026-12-27T14:08:15Z",
+          "at": "2026-12-27T15:08:03Z",
           "sent_at": "2026-12-27T14:08:15Z",
-          "id": "ju0QFnMJBUY",
           "url": "https://youtube.com/shorts/ju0QFnMJBUY",
           "sha256": "7b1e2f70ee1fad4b62d06bb780e77d331285740779291b54ed65121f9b95b31c",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "שטח מקסימלי בהיקף נתון",
