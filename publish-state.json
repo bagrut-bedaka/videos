@@ -1676,14 +1676,13 @@
     "math/u08-e01": {
       "platforms": {
         "youtube": {
-          "status": "staged",
-          "date": "2026-12-26",
-          "at": "2026-12-26T20:44:25Z",
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T07:08:08Z",
           "sent_at": "2026-12-26T20:44:25Z",
-          "id": "B1p3aq_UlUs",
           "url": "https://youtube.com/shorts/B1p3aq_UlUs",
           "sha256": "c06d4b0d7e98b7325d436ddacd5cc209e803a25b7865c32b094e1d85380a2099",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "היקף של מצולעים",
