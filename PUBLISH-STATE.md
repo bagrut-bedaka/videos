@@ -118,6 +118,7 @@
 | `math/u07-e99` | סיכום: הסתברות | [✅](https://youtube.com/shorts/mSM4xp0kcT8) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e00` | פתיח: מדידות במישור | [✅](https://youtube.com/shorts/04p6OVLv__M) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e01` | היקף של מצולעים | [✅](https://youtube.com/shorts/B1p3aq_UlUs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u08-e02` | שטח של מצולעים | [✅](https://youtube.com/shorts/L-W7nzFO8Ss) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u08-e03` | שטח מקסימלי בהיקף נתון | [staged](https://youtube.com/shorts/ju0QFnMJBUY) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

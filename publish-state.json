@@ -1703,6 +1703,21 @@
       },
       "title": "שטח מקסימלי בהיקף נתון",
       "ready": true
+    },
+    "math/u08-e02": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2026-12-27",
+          "at": "2026-12-27T14:08:44Z",
+          "sent_at": "2026-12-27T14:08:44Z",
+          "url": "https://youtube.com/shorts/L-W7nzFO8Ss",
+          "sha256": "129590a5b1d4d94122f709a85eec81c9e0d739c6c758f7a2f2953b6cc0bf12f4",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "שטח של מצולעים",
+      "ready": true
     }
   }
 }
