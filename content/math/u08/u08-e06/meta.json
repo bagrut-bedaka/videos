@@ -17,9 +17,35 @@
   "math-3-10"
  ],
  "release_tag": "math-u08",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "ready",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "b57440d753dbfc7bc474b0ef560a024cad415459226312b955a994d51d45ab30",
+  "rubric_version": 7
+ },
+ "qa": {
+  "pass": true,
+  "look": "real",
+  "listener": true,
+  "final_sha256": "6972ad7883e1561f9ccb982375c3d67f03f4a9c27709a98c2f35999fac6c7aab",
+  "script_sha": "b57440d753dbfc7bc474b0ef560a024cad415459226312b955a994d51d45ab30",
+  "timing_sha": "e9299e2de6865c028ab4ac1041b7248cd9fd69293d086a0645c9cbb68769e216",
+  "scene_sha": "246c104dddfdd4920a5c71e3b98fcffe14df3f44860af5f674492528e787f7e9",
+  "checks": {
+   "format": true,
+   "motion": true,
+   "frames": true,
+   "picture": true,
+   "cameras": true,
+   "loop": true,
+   "audio": true,
+   "math_verify": true,
+   "scene": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
  "youtube": null,
  "instagram": null,
