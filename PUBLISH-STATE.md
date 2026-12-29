@@ -120,6 +120,7 @@
 | `math/u08-e01` | היקף של מצולעים | [✅](https://youtube.com/shorts/B1p3aq_UlUs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e02` | שטח של מצולעים | [✅](https://youtube.com/shorts/L-W7nzFO8Ss) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u08-e03` | שטח מקסימלי בהיקף נתון | [✅](https://youtube.com/shorts/ju0QFnMJBUY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
+| `math/u08-e06` | גזרה וקשת | [staged](https://youtube.com/shorts/LlnL-pZRs9w) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e03` | סדרה הנדסית: חידת העוגה (פיילוט) | [✅](https://youtube.com/shorts/_ZxJVNIAPJY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |

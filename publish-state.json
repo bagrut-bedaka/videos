@@ -1717,6 +1717,22 @@
       },
       "title": "שטח של מצולעים",
       "ready": true
+    },
+    "math/u08-e06": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2026-12-29",
+          "at": "2026-12-29T00:55:50Z",
+          "sent_at": "2026-12-29T00:55:50Z",
+          "id": "LlnL-pZRs9w",
+          "url": "https://youtube.com/shorts/LlnL-pZRs9w",
+          "sha256": "6972ad7883e1561f9ccb982375c3d67f03f4a9c27709a98c2f35999fac6c7aab",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "גזרה וקשת",
+      "ready": true
     }
   }
 }

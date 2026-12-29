@@ -58,5 +58,11 @@
   "bytes": 55297921,
   "sha256": "6972ad7883e1561f9ccb982375c3d67f03f4a9c27709a98c2f35999fac6c7aab"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/LlnL-pZRs9w",
+  "id": "LlnL-pZRs9w",
+  "uploaded_at": "2026-12-29T00:55:50Z",
+  "sha256": "6972ad7883e1561f9ccb982375c3d67f03f4a9c27709a98c2f35999fac6c7aab"
+ }
 }
