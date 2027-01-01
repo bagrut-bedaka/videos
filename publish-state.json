@@ -1794,6 +1794,22 @@
       },
       "title": "משפט פיתגורס ואלכסונים",
       "ready": true
+    },
+    "math/u08-e10": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2027-01-01",
+          "at": "2027-01-01T09:08:12Z",
+          "sent_at": "2027-01-01T09:08:12Z",
+          "id": "-Ng1ZLsL2uE",
+          "url": "https://youtube.com/shorts/-Ng1ZLsL2uE",
+          "sha256": "e181bf308b6eed83a41a88e9e219e9e020270e9a3e36593bb59d01ef484865e1",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מסלולים: שטח",
+      "ready": true
     }
   }
 }
