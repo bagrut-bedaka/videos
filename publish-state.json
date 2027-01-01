@@ -1732,6 +1732,22 @@
       },
       "title": "גזרה וקשת",
       "ready": true
+    },
+    "math/u08-e05": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2027-01-01",
+          "at": "2027-01-01T03:41:54Z",
+          "sent_at": "2027-01-01T03:41:54Z",
+          "id": "vxk8cN1n4CY",
+          "url": "https://youtube.com/shorts/vxk8cN1n4CY",
+          "sha256": "de7c2b527f20c9e8689059576d1943efec85fee631956cf02b1b516127082ad6",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "מעגל ועיגול: היקף ושטח",
+      "ready": true
     }
   }
 }
