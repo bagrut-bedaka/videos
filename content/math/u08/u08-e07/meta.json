@@ -66,5 +66,11 @@
   "bytes": 61312142,
   "sha256": "908e4e8898effef4576698b049c5d4bcb05107b8b1bfe3da451ba08de77a639f"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/yTVpTvq_q3g",
+  "id": "yTVpTvq_q3g",
+  "uploaded_at": "2027-01-01T05:08:05Z",
+  "sha256": "908e4e8898effef4576698b049c5d4bcb05107b8b1bfe3da451ba08de77a639f"
+ }
 }
