@@ -1766,14 +1766,13 @@
     "math/u08-e08": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2027-01-01",
-          "at": "2027-01-01T06:08:04Z",
+          "at": "2027-01-01T14:08:06Z",
           "sent_at": "2027-01-01T06:08:04Z",
-          "id": "o689Sqeu60Y",
           "url": "https://youtube.com/shorts/o689Sqeu60Y",
           "sha256": "2f807869c6fd2c66efc9b7c6bca0bfa6b3943c947d631746d5b7fe75f3ce47ae",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "צורה מורכבת: היקף ושטח",
