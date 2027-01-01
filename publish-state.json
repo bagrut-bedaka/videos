@@ -1751,14 +1751,13 @@
     "math/u08-e07": {
       "platforms": {
         "youtube": {
-          "status": "staged",
+          "status": "uploaded",
           "date": "2027-01-01",
-          "at": "2027-01-01T05:08:05Z",
+          "at": "2027-01-01T09:08:34Z",
           "sent_at": "2027-01-01T05:08:05Z",
-          "id": "yTVpTvq_q3g",
           "url": "https://youtube.com/shorts/yTVpTvq_q3g",
           "sha256": "908e4e8898effef4576698b049c5d4bcb05107b8b1bfe3da451ba08de77a639f",
-          "note": "uploaded private, waits for its turn in course order"
+          "note": "staged private earlier, made public by the cloud workflow"
         }
       },
       "title": "מרובעים: טרפז, מעוין ודלתון",
