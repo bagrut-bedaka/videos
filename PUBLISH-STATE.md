@@ -120,7 +120,7 @@
 | `math/u08-e01` | היקף של מצולעים | [✅](https://youtube.com/shorts/B1p3aq_UlUs) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e02` | שטח של מצולעים | [✅](https://youtube.com/shorts/L-W7nzFO8Ss) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u08-e03` | שטח מקסימלי בהיקף נתון | [✅](https://youtube.com/shorts/ju0QFnMJBUY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
-| `math/u08-e05` | מעגל ועיגול: היקף ושטח | [staged](https://youtube.com/shorts/vxk8cN1n4CY) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u08-e05` | מעגל ועיגול: היקף ושטח | [✅](https://youtube.com/shorts/vxk8cN1n4CY) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e06` | גזרה וקשת | [✅](https://youtube.com/shorts/LlnL-pZRs9w) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e07` | מרובעים: טרפז, מעוין ודלתון | [staged](https://youtube.com/shorts/yTVpTvq_q3g) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
