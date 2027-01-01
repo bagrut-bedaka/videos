@@ -1779,6 +1779,21 @@
       },
       "title": "צורה מורכבת: היקף ושטח",
       "ready": true
+    },
+    "math/u08-e04": {
+      "platforms": {
+        "youtube": {
+          "status": "uploaded",
+          "date": "2027-01-01",
+          "at": "2027-01-01T07:08:21Z",
+          "sent_at": "2027-01-01T07:08:21Z",
+          "url": "https://youtube.com/shorts/TpQ4F7HHMPY",
+          "sha256": "43b5c1e97c325c836c8c72064234ae69dcda2b3531aac0d753a0f5e756e8e38e",
+          "note": "uploaded by the cloud workflow"
+        }
+      },
+      "title": "משפט פיתגורס ואלכסונים",
+      "ready": true
     }
   }
 }
