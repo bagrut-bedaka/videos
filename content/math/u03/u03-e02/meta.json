@@ -17,13 +17,65 @@
   "math-3-12"
  ],
  "release_tag": "math-u03",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 100.0,
+  "pass": true,
+  "script_sha": "dc90920cf1916006e7e338eddc9b6b5a86665088392a90ad3f4a0712954fbebc",
+  "rubric_version": 4
+ },
+ "qa": {
+  "pass": true,
+  "final_sha256": "b300aef7d9443e01f92a4f75ce7ad9a8df11832d72ee7dd786f5a6a570fa8990",
+  "script_sha": "dc90920cf1916006e7e338eddc9b6b5a86665088392a90ad3f4a0712954fbebc",
+  "timing_sha": "d7a206706e1e14c32a038910f4f963643fce0fe892d573a5c77786d4b5af0827",
+  "scene_sha": "b11354a1fa84a04f9dc869f0cdadd80da6176080e11f318a585bbaf705604df1",
+  "checks": {
+   "safezone": true,
+   "cover_3x4": true,
+   "fill": true,
+   "loop": true,
+   "loop_rest": true,
+   "static": true,
+   "reading_rate": true,
+   "symbols": true,
+   "captions": true,
+   "caption_symbols": true,
+   "breadcrumb": true,
+   "collision": true,
+   "side_cards": true,
+   "word_load": true,
+   "motion": true,
+   "math_verify": true,
+   "audio": true
+  },
+  "warnings": [
+   "1 card(s) above 3 words/s"
+  ],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/zGi1L2YGJJc",
+  "id": "zGi1L2YGJJc",
+  "uploaded_at": "2026-12-07T20:13:50Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u03",
+  "asset": "u03-e02.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u03/u03-e02.mp4",
+  "version": 1,
+  "bytes": 29298752,
+  "sha256": "b300aef7d9443e01f92a4f75ce7ad9a8df11832d72ee7dd786f5a6a570fa8990"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/zGi1L2YGJJc",
+   "note": ""
+  }
+ ]
 }

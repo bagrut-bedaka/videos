@@ -7,16 +7,14 @@
  "title": "משוואות טריגונומטריות",
  "levels": {
   "5": [
-   "10",
-   "11"
+   "10"
   ]
  },
  "mikud": "",
  "priority": "normal",
  "off": [],
  "playlists": [
-  "math-5-10",
-  "math-5-11"
+  "math-5-10"
  ],
  "release_tag": "math-u24",
  "status": "pending",

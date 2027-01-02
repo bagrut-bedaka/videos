@@ -7,8 +7,7 @@
  "title": "מרובעים: טרפז, מעוין ודלתון",
  "levels": {
   "3": [
-   "10",
-   "11"
+   "10"
   ],
   "4": [
    "10"
@@ -22,18 +21,61 @@
  "off": [],
  "playlists": [
   "math-3-10",
-  "math-3-11",
   "math-4-10",
   "math-5-10"
  ],
  "release_tag": "math-u08",
- "status": "pending",
- "script_score": null,
- "qa": null,
+ "status": "published",
+ "script_score": {
+  "total": 96.0,
+  "pass": true,
+  "script_sha": "0a1b2f11abb159b71b11ea7f27ba20e0d8cfb45f70253d44a55fcf74b44ba825",
+  "rubric_version": 7
+ },
+ "qa": {
+  "pass": true,
+  "look": "real",
+  "listener": true,
+  "final_sha256": "908e4e8898effef4576698b049c5d4bcb05107b8b1bfe3da451ba08de77a639f",
+  "script_sha": "0a1b2f11abb159b71b11ea7f27ba20e0d8cfb45f70253d44a55fcf74b44ba825",
+  "timing_sha": "06cf1bf605c77893d91b5eeb8df4d0c02d5a53289337b6fc0ccbf5778a24e57a",
+  "scene_sha": "b0dd39801fe7d07c1fa23c64b01981c0c8eba6e130f2474c2fe594227cdd2972",
+  "checks": {
+   "format": true,
+   "motion": true,
+   "frames": true,
+   "picture": true,
+   "cameras": true,
+   "loop": true,
+   "audio": true,
+   "math_verify": true,
+   "scene": true
+  },
+  "warnings": [],
+  "problems": []
+ },
  "source_check": null,
- "youtube": null,
+ "youtube": {
+  "url": "https://youtube.com/shorts/yTVpTvq_q3g",
+  "id": "yTVpTvq_q3g",
+  "uploaded_at": "2027-01-01T09:08:34Z"
+ },
  "instagram": null,
  "tiktok": null,
- "release": null,
- "published": null
+ "release": {
+  "tag": "math-u08",
+  "asset": "u08-e07.mp4",
+  "url": "https://github.com/bagrut-bedaka/videos/releases/download/math-u08/u08-e07.mp4",
+  "version": 1,
+  "bytes": 61312142,
+  "sha256": "908e4e8898effef4576698b049c5d4bcb05107b8b1bfe3da451ba08de77a639f"
+ },
+ "published": null,
+ "social": [
+  {
+   "network": "youtube",
+   "url": "https://youtube.com/shorts/yTVpTvq_q3g",
+   "note": ""
+  }
+ ]
 }

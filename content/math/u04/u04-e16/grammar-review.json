@@ -1,0 +1,25 @@
+{
+ "script_sha": "2ea50d805ae8eae04f891d3eb5fe07dd5218159a0d2d382bf9b43d99994ce19f",
+ "approved": true,
+ "reviewer": "Sonnet grammar agent 2026-12-15 (4.16 round 7)",
+ "grammar": {
+  "errors_found": 0,
+  "errors_fixed": 0,
+  "checked": [
+   "hook",
+   "ask",
+   "trap",
+   "why",
+   "rule",
+   "even",
+   "flip",
+   "ans",
+   "loop"
+  ],
+  "corrections": []
+ },
+ "humanizer": {
+  "done": true,
+  "notes": "Opus targeted edit: simple spoken phrasing, numbers as words, no dashes"
+ }
+}

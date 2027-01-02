@@ -1,0 +1,194 @@
+{
+ "rubric_version": 5,
+ "math_check": [
+  {
+   "line": "ask",
+   "claim": "list 3,9,2,4,5 has 5 values; the value in the middle of the written order (3rd) is 2, not the median",
+   "verified": true
+  },
+  {
+   "line": "trap",
+   "claim": "2 is the 3rd written value and is the smallest of the five, so it cannot be the median",
+   "verified": true
+  },
+  {
+   "line": "sort",
+   "claim": "sorted ascending: 2,3,4,5,9 (same five values, none lost)",
+   "verified": true
+  },
+  {
+   "line": "mid",
+   "claim": "two values on each side of the 3rd sorted value (2,3 | 5,9), middle value 4",
+   "verified": true
+  },
+  {
+   "line": "ans",
+   "claim": "median = 4 hours (5 values, odd count, 3rd sorted)",
+   "verified": true
+  },
+  {
+   "line": "robust",
+   "claim": "longest day 9 grows (to 12 on screen): sorted 2,3,4,5,12, 3rd value still 4; true for any growth of the largest value, and 'היום הארוך' = the 9 day",
+   "verified": true
+  },
+  {
+   "line": "loop",
+   "claim": "6,1,8,3,7 sorted 1,3,6,7,8, median 6; trap (3rd written) = 8; not answered in the video",
+   "verified": true
+  }
+ ],
+ "terms_check": [
+  {
+   "term": "חציון",
+   "defined_at": "ask",
+   "first_use": "ask",
+   "shown": true,
+   "ok": true
+  }
+ ],
+ "claims_check": [
+  {
+   "claim": "הערך שבאמצע נקרא חציון (said before sorting)",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "completed by rule line (sorted first); incomplete-by-design bait of the trap format, corrected within 4 lines"
+  },
+  {
+   "claim": "2 is not the median (trap)",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "2 is the minimum"
+  },
+  {
+   "claim": "two values each side of 4",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "2,3 | 5,9"
+  },
+  {
+   "claim": "median is 4 hours",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "3rd of sorted 2,3,4,5,9"
+  },
+  {
+   "claim": "if the longest day grows, 4 stays in the middle",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "growing the max leaves the order of the others; screen shows 9 to 12, matches"
+  },
+  {
+   "claim": "screen time of 2 to 9 hours a day over 5 days (drawn)",
+   "kind": "premise",
+   "true": true,
+   "stated": true,
+   "why": "realistic for teens; presented as the given data of the example"
+  }
+ ],
+ "message_check": {
+  "message": "קודם מסדרים מהקטן לגדול, ורק אז לוקחים את האמצעי",
+  "hook_promise_answered": true,
+  "answered_at": "ans",
+  "links": [
+   {
+    "between": "main example <-> robust (9 becomes 12)",
+    "explained": true,
+    "explained_at": "robust (same days, the long day grows, 4 stays in the middle)"
+   },
+   {
+    "between": "main example <-> loop challenge",
+    "explained": true,
+    "explained_at": "loop (same question, new numbers)"
+   }
+  ],
+  "cold_read_understands": true
+ },
+ "scores": {
+  "1ב": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "1ג": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "2ב": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "2ג": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "3א": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "3ב": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "3ג": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "5א": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "5ב": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "6ב": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "8א": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "8ג": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "9א": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "9ב": {
+   "level": "half",
+   "evidence": "visual_plan 'ask' declares four hues only, but the plan also uses a yellow marker (hook), a yellow timer ring (ask) and a green rule card (rule): 6 hues; dark blue (value) and clear blue (answer) also close",
+   "fix": "rule card and marker in the existing orange/blue hues, timer ring in orange; no yellow or green"
+  },
+  "9ד": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  },
+  "9ו": {
+   "level": "full",
+   "evidence": "",
+   "fix": ""
+  }
+ },
+ "notes": "Round 2, strict. Math all recomputed and correct; robust line now true and matches visual_plan (9 grows to 12, 'חציון = 4' unchanged); hook cover card text aligned to the new hook by the grammar agent. Doubt, not failed: ask says 'הערך שבאמצע נקרא חציון' before sorting, the bait is intentional (TRAP-PILOT), corrected at rule; robust gives no explicit reason (position, not size) but 'ארבע נשאר באמצע' carries it. Only deduction is hue count in the visual plan (9ב)."
+}

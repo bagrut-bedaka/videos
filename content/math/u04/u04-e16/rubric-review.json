@@ -1,0 +1,192 @@
+{
+ "rubric_version": 5,
+ "math_check": [
+  {
+   "line": "why",
+   "claim": "f(-x)=(-x)^3+1=-x^3+1",
+   "verified": true
+  },
+  {
+   "line": "flip",
+   "claim": "-f(x)=-(x^3+1)=-x^3-1",
+   "verified": true
+  },
+  {
+   "line": "ans",
+   "claim": "f(-x)=-x^3+1 != -x^3-1=-f(x), so not odd",
+   "verified": true
+  },
+  {
+   "line": "ans",
+   "claim": "f(1)=2, f(-1)=0 so f(-x)!=f(x), not even",
+   "verified": true
+  },
+  {
+   "line": "loop",
+   "claim": "challenge x^3-2: f(-x)=-x^3-2, -f=-x^3+2, f=x^3-2: neither",
+   "verified": true
+  },
+  {
+   "line": "rule",
+   "claim": "odd iff f(-x)=-f(x); even iff f(-x)=f(x)",
+   "verified": true
+  },
+  {
+   "line": "hook",
+   "claim": "definitions even f(-x)=f(x), odd f(-x)=-f(x) correct",
+   "verified": true
+  },
+  {
+   "line": "ask",
+   "claim": "f(x)=x^3+1 stated",
+   "verified": true
+  }
+ ],
+ "terms_check": [
+  {
+   "term": "זוגית / אי־זוגית",
+   "defined_at": "hook",
+   "first_use": "hook",
+   "shown": true,
+   "ok": true
+  },
+  {
+   "term": "מציבים מינוס איקס",
+   "defined_at": "why",
+   "first_use": "why",
+   "shown": true,
+   "ok": true
+  },
+  {
+   "term": "מחליף סימן (−f(x))",
+   "defined_at": "rule",
+   "first_use": "flip",
+   "shown": true,
+   "ok": true
+  }
+ ],
+ "claims_check": [
+  {
+   "claim": "f(-x)=-x^3+1",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "recomputed"
+  },
+  {
+   "claim": "-f(x)=-x^3-1 differs from f(-x)",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "constant +1 vs -1"
+  },
+  {
+   "claim": "f(-x)!=f(x), not even",
+   "kind": "fact",
+   "true": true,
+   "stated": true,
+   "why": "f(1)=2,f(-1)=0"
+  }
+ ],
+ "message_check": {
+  "message": "אי־זוגית: כשמציבים מינוס איקס, כל האיברים מחליפים סימן",
+  "hook_promise_answered": true,
+  "answered_at": "ans",
+  "links": [
+   {
+    "between": "x^3 odd part <-> whole function",
+    "explained": true,
+    "explained_at": "ans"
+   },
+   {
+    "between": "f(-x) <-> -f(x)",
+    "explained": true,
+    "explained_at": "flip"
+   }
+  ],
+  "cold_read_understands": true
+ },
+ "scores": {
+  "1ב": {
+   "level": "full",
+   "evidence": "hook: 'זוגית, אי־זוגית או אף אחת?' with ask x^3+1; answered at ans",
+   "fix": ""
+  },
+  "1ג": {
+   "level": "full",
+   "evidence": "frame 0 shows f(x)=x^3+1 with ? and definition cards; hook text equals screen card",
+   "fix": ""
+  },
+  "2ב": {
+   "level": "half",
+   "evidence": "there is no 'המשימה היא' sentence in a trap format; task is only implied by hook/ask",
+   "fix": "optional: none needed for trap format"
+  },
+  "2ג": {
+   "level": "full",
+   "evidence": "definitions on cards in hook, spoken in rule/even; 'כל האיברים מחליפים סימן' simple",
+   "fix": ""
+  },
+  "3א": {
+   "level": "full",
+   "evidence": "all steps recomputed",
+   "fix": ""
+  },
+  "3ב": {
+   "level": "full",
+   "evidence": "example, narration and screen agree",
+   "fix": ""
+  },
+  "3ג": {
+   "level": "full",
+   "evidence": "no overclaim",
+   "fix": ""
+  },
+  "5א": {
+   "level": "full",
+   "evidence": "natural spoken Hebrew; 'את' not needed",
+   "fix": ""
+  },
+  "5ב": {
+   "level": "full",
+   "evidence": "no AI tells found; 'נפלתם בפח' is idiom",
+   "fix": ""
+  },
+  "6ב": {
+   "level": "full",
+   "evidence": "'...כתבו בתגובות / זוגית, אי־זוגית או אף אחת?' reads as one sentence; no answer leaked",
+   "fix": ""
+  },
+  "8א": {
+   "level": "full",
+   "evidence": "trap-then-why-then-rule-then-flip-then-answer; each half-claim has reason; verification via flip",
+   "fix": ""
+  },
+  "8ג": {
+   "level": "full",
+   "evidence": "rule line states general criterion for odd and even, shown on rule card, example applied after",
+   "fix": ""
+  },
+  "9א": {
+   "level": "full",
+   "evidence": "visual_plan covers every line; three rows f(x), f(-x), -f(x) aligned and persistent; technique table followed",
+   "fix": ""
+  },
+  "9ב": {
+   "level": "half",
+   "evidence": "5 hues used (red, blue, orange, green, yellow) where the guideline caps at 4; flip frame is dense (labels, arrows, boxes, =? in one 1.2s pause)",
+   "fix": "line flip/ans: drop yellow or merge green into blue; cut the per-term 'החליף' arrows to one cue"
+  },
+  "9ד": {
+   "level": "full",
+   "evidence": "x^3 blue and constant orange kept in f(-x), -f(x), ans",
+   "fix": ""
+  },
+  "9ו": {
+   "level": "full",
+   "evidence": "complex why/flip/ans marked, flip pause 1.2, explanatory sentence on flip",
+   "fix": ""
+  }
+ },
+ "notes": "ת-thresholds passed in review; 2ב half only due to trap format having no task sentence"
+}
