@@ -1808,6 +1808,22 @@
       },
       "title": "מסלולים: שטח",
       "ready": true
+    },
+    "math/u08-e11": {
+      "platforms": {
+        "youtube": {
+          "status": "staged",
+          "date": "2027-01-02",
+          "at": "2027-01-02T08:08:12Z",
+          "sent_at": "2027-01-02T08:08:12Z",
+          "id": "UF78kNA-lM8",
+          "url": "https://youtube.com/shorts/UF78kNA-lM8",
+          "sha256": "be93acb6c4d2f38836cf2f2064254f7bed484fb4f353469e81a33f29a0a1883d",
+          "note": "uploaded private, waits for its turn in course order"
+        }
+      },
+      "title": "ריצוף: כמה אריחים",
+      "ready": true
     }
   }
 }

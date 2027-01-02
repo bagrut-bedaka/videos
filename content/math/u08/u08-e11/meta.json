@@ -61,5 +61,11 @@
   "bytes": 43275563,
   "sha256": "be93acb6c4d2f38836cf2f2064254f7bed484fb4f353469e81a33f29a0a1883d"
  },
- "published": null
+ "published": null,
+ "youtube_staged": {
+  "url": "https://youtube.com/shorts/UF78kNA-lM8",
+  "id": "UF78kNA-lM8",
+  "uploaded_at": "2027-01-02T08:08:12Z",
+  "sha256": "be93acb6c4d2f38836cf2f2064254f7bed484fb4f353469e81a33f29a0a1883d"
+ }
 }

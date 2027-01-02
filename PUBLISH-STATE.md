@@ -126,6 +126,7 @@
 | `math/u08-e07` | מרובעים: טרפז, מעוין ודלתון | [✅](https://youtube.com/shorts/yTVpTvq_q3g) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e08` | צורה מורכבת: היקף ושטח | [✅](https://youtube.com/shorts/o689Sqeu60Y) | ⬜ | ⬜ | youtube: staged private earlier, made public by the cloud workflow |
 | `math/u08-e10` | מסלולים: שטח | [staged](https://youtube.com/shorts/-Ng1ZLsL2uE) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
+| `math/u08-e11` | ריצוף: כמה אריחים | [staged](https://youtube.com/shorts/UF78kNA-lM8) | ⬜ | ⬜ | youtube: uploaded private, waits for its turn in course order |
 | `math/u90-e01` | ניסוי פורמט: איפה הכדור הכי גבוה (גרסה חדשה של 4.0) | [✅](https://youtube.com/shorts/n1bpU3SDeg0) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e02` | הסתברות מותנית: חידת המטבעות (פיילוט) | [✅](https://youtube.com/shorts/bvx5oayhPsk) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
 | `math/u90-e03` | סדרה הנדסית: חידת העוגה (פיילוט) | [✅](https://youtube.com/shorts/_ZxJVNIAPJY) | ⬜ | ⬜ | youtube: uploaded by the cloud workflow |
